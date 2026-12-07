@@ -156,7 +156,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <a href="#/portfolio">محفظتي</a>
       <a href="#/about">المنهجية</a>
     </nav>
-    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:28 ص</span></div>
+    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:30 ص</span></div>
   </div>
 </header>
 
@@ -232,9 +232,18 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     <div class="pcard">
       <label class="capin">رأس المال (جنيه)<input type="number" id="capital" value="450000" step="5000" inputmode="numeric"></label>
       <p class="note">الـ450 ألف دي رأس مال التداول. مدخرات الطوارئ (ذهب ودولار وأرض) منفصلة وبرّه الحساب ده، ومفيش جزء منها محسوب هنا.</p>
+      <label class="capin">قواعد التوزيع<select id="pmode">
+        <option value="five" selected>5 أسهم — القواعد الجديدة (30% للسهم، 40% للقطاع، 3 قطاعات)</option>
+        <option value="eight">8 أسهم — القواعد القديمة (للمقارنة)</option>
+      </select></label>
       <div class="rules" id="rules"></div>
       <div id="portout"></div>
       <div id="portwarn"></div>
+      <div id="commcard">
+        <label class="capin">نسبة العمولة لكل أمر % <input type="number" id="comm-rate" value="0.13" step="0.01" min="0" inputmode="decimal"></label>
+        <div id="commout"></div>
+        <p class="note">ده تقدير مش فاتورة. النسبة الافتراضية 0.13% = عمولة سمسرة 0.10% (ثاندر، محدّث أبريل 2024) + رسوم البورصة المصرية 0.01% (قرار رئيس الوزراء 3674 لسنة 2023) + مصر للمقاصة 0.01% + الرقابة المالية 0.005% + تأمين ضد المخاطر 0.005%. وسيط أحمد ممكن يكون مختلف (عمولة السمسرة بتوصل 0.25% عند بعض الوسطاء) — عدّل النسبة فوق لو عارف نسبة وسيطك. في 2 جنيه ثابتة على كل أمر محسوبة جوه التقدير، ومصاريف الحيازة أو الحفظ مش محسوبة.</p>
+      </div>
       <label class="toggle"><input type="checkbox" id="alt-toggle"> بدون تطهير فقط — توزيع بديل من الأسهم اللي نسبة تطهيرها 0٪ (اختياري، مش بيغيّر التوزيع الأساسي)</label>
       <div id="altout"></div>
       <h3 class="h3">خطة خروج الألمنيوم وتمويل مراحل الشراء</h3>
@@ -453,20 +462,41 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   });
 
   /* ---------------- portfolio ---------------- */
-  var MAXW=0.20, MAXSEC=0.35, LIQCAP=0.20, MINN=5, MAXN=8;
-  $('#rules').innerHTML = [
-    ['حد أقصى للسهم','20% من رأس المال'],
-    ['حد أقصى للقطاع','35% من رأس المال'],
-    ['حد السيولة','وزن السهم ≤ 20% من متوسط سيولته اليومية'],
-    ['عدد الأسهم','بين 5 و8 أسهم']
-  ].map(function(r){return '<div class="rule"><b>'+r[1]+'</b>'+r[0]+'</div>';}).join('');
+  var LIQCAP=0.20, MINW=0.03;
+  var RULES={
+    five:{MINN:4,MAXN:5,MAXW:0.30,MAXSEC:0.40,MINSEC:3,MAXPERSEC:2},
+    eight:{MINN:5,MAXN:8,MAXW:0.20,MAXSEC:0.35,MINSEC:0,MAXPERSEC:0}
+  };
+  function curRules(){ var el=$('#pmode'); var v=el?el.value:'five'; return RULES[v]||RULES.five; }
+  function rulesCard(R){
+    $('#rules').innerHTML=[
+      ['عدد الأسهم', (R.MINN===R.MAXN? R.MAXN : ('بين '+R.MINN+' و'+R.MAXN))+' أسهم'],
+      ['حد أقصى للسهم', Math.round(R.MAXW*100)+'% من رأس المال'],
+      ['حد أقصى للقطاع', Math.round(R.MAXSEC*100)+'% من رأس المال'],
+      ['حد السيولة', 'وزن السهم ≤ 20% من متوسط سيولته اليومية (20 يوم)'],
+      ['القطاعات', R.MINSEC? (R.MINSEC+' قطاعات مختلفة على الأقل'+(R.MAXPERSEC?('، وبحد أقصى '+R.MAXPERSEC+' سهم من نفس القطاع'):'')) : 'من غير حد أدنى للقطاعات']
+    ].map(function(r){return '<div class="rule"><b>'+r[1]+'</b>'+r[0]+'</div>';}).join('');
+  }
 
   function candidates(){
     return D.filter(function(r){ return r.sc!=null && r.p>0 && r.to>0 && !r.cf && !r.tst; })
             .sort(function(a,b){ return b.sc-a.sc; });
   }
-  function allocate(picks, capital){
-    var cap = picks.map(function(r){ return Math.min(MAXW*capital, LIQCAP*(r.to||0)); });
+  /* اختيار أعلى تقييم مع احترام القطاعات: بحد أقصى R.MAXPERSEC سهم من القطاع، وبعدد قطاعات R.MINSEC على الأقل */
+  function pickDiverse(cand, n, R){
+    var picks=[], sec={};
+    for(var i=0;i<cand.length && picks.length<n;i++){
+      var r=cand[i];
+      if(R.MAXPERSEC && (sec[r.s]||0)>=R.MAXPERSEC) continue;
+      var remain=n-picks.length-1;
+      var after=Object.keys(sec).length+(sec[r.s]?0:1);
+      if(Math.max(0,(R.MINSEC||0)-after)>remain) continue;
+      picks.push(r); sec[r.s]=(sec[r.s]||0)+1;
+    }
+    return picks;
+  }
+  function allocate(picks, capital, R){
+    var cap = picks.map(function(r){ return Math.min(R.MAXW*capital, LIQCAP*(r.to||0)); });
     var base = Math.min.apply(null, picks.map(function(r){ return r.sc||0; })) - 8;
     var raw = picks.map(function(r){ return Math.max(1, (r.sc||0) - base); });
     var rawSum = raw.reduce(function(a,b){return a+b;},0);
@@ -486,7 +516,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       picks.forEach(function(r,i){ bySec[r.s]=(bySec[r.s]||0)+w[i]; });
       var changed=false;
       Object.keys(bySec).forEach(function(s){
-        var lim=MAXSEC*capital;
+        var lim=R.MAXSEC*capital;
         if(bySec[s]>lim+1){
           var scale=lim/bySec[s];
           picks.forEach(function(r,i){ if(r.s===s) w[i]*=scale; });
@@ -504,13 +534,36 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     }
     return w;
   }
-  function feasible(picks, capital){
-    var caps = picks.map(function(r){ return Math.min(MAXW*capital, LIQCAP*(r.to||0)); });
+  function feasible(picks, capital, R){
+    var caps = picks.map(function(r){ return Math.min(R.MAXW*capital, LIQCAP*(r.to||0)); });
     var bySec={};
     picks.forEach(function(r,i){ bySec[r.s]=(bySec[r.s]||0)+caps[i]; });
-    var eff = Object.keys(bySec).reduce(function(a,s){ return a+Math.min(bySec[s], MAXSEC*capital); },0);
+    var eff = Object.keys(bySec).reduce(function(a,s){ return a+Math.min(bySec[s], R.MAXSEC*capital); },0);
     return eff >= capital-1;
   }
+  function buildAllocation(cand, capital, R){
+    for(var n=R.MAXN;n>=R.MINN;n--){
+      var picks=pickDiverse(cand,n,R);
+      if(picks.length<n) continue;
+      if(feasible(picks,capital,R)) return {picks:picks, weights:allocate(picks,capital,R), infeasible:false};
+    }
+    var fb=pickDiverse(cand,R.MINN,R);
+    if(fb.length<R.MINN) return null;
+    return {picks:fb, weights:allocate(fb,capital,R), infeasible:true};
+  }
+  function trimSmall(chosen, weights, cand, R, capital){
+    for(var it=0; it<6 && chosen.length>R.MINN; it++){
+      var small = weights.some(function(w){ return w < MINW*capital; });
+      if(!small) break;
+      var keep = chosen.filter(function(r,i){ return weights[i] >= MINW*capital; });
+      var extra = cand.filter(function(r){ return keep.indexOf(r)<0; }).slice(0, Math.max(0, R.MAXN-keep.length));
+      var next = keep.concat(extra);
+      if(next.length===chosen.length) break;
+      chosen = next; weights = allocate(chosen, capital, R);
+    }
+    return {chosen:chosen, weights:weights};
+  }
+  function sectorCount(rows){ var m={}; rows.forEach(function(x){ m[x.r.s]=1; }); return Object.keys(m).length; }
   function sectorMax(rows){
     var m={}; rows.forEach(function(x){ m[x.r.s]=(m[x.r.s]||0)+x.w; });
     return Math.max.apply(null, Object.keys(m).map(function(k){return m[k];}).concat([0]));
@@ -523,30 +576,54 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     if(r.gr&&r.gr.indexOf('مختلط')>-1) s+=' · تطهير '+esc(r.pur);
     return s;
   }
+  function commRate(){ var el=$('#comm-rate'); var v=el?parseFloat(el.value):NaN; return (isNaN(v)||v<0)?0:v/100; }
+  function purPct(r){ var v=String(r.pur==null?'':r.pur).replace('٪','').replace('%','').trim(); var f=parseFloat(v); return (v===''||isNaN(f))?null:f; }
+  function commissionHtml(rows, capital){
+    var rate=commRate(), n=rows.length, fixed=2*n;
+    var base=rows.reduce(function(a,x){return a+x.real;},0);
+    var comm=base*rate, tot=comm+fixed, rt=tot*2;
+    var purOk=true, pur=0;
+    rows.forEach(function(x){
+      var p=purPct(x.r), dy=x.r.dy;
+      if(p==null){ purOk=false; return; }
+      if(p===0) return;
+      if(dy==null||isNaN(dy)){ purOk=false; return; }
+      pur += x.real*(dy/100)*(p/100);
+    });
+    var h='<h3 class="h3">تقدير العمولة والتطهير</h3>'
+      +'<div class="kv"><span>قيمة الشراء</span><b>'+fint(base)+' جنيه</b></div>'
+      +'<div class="kv"><span>عمولة الشراء ('+f2(rate*100,2)+'% + 2 جنيه لكل أمر)</span><b>'+fint(tot)+' جنيه ('+f2(capital>0?tot/capital*100:0,2)+'% من رأس المال)</b></div>'
+      +'<div class="kv"><span>شراء وخروج كامل (شراء + بيع)</span><b>'+fint(rt)+' جنيه ('+f2(capital>0?rt/capital*100:0,2)+'%)</b></div>'
+      +'<div class="kv"><span>تقدير التطهير السنوي</span><b>'+(purOk? fint(pur)+' جنيه' : '—')+'</b></div>';
+    if(!purOk) h+='<p class="note">تقدير التطهير مش محسوب بالكامل: فيه سهم في التوزيع نسبة تطهيره أكبر من صفر وعائده المعلن مش متاح، فالسطر «—» بدل رقم ناقص.</p>';
+    return h;
+  }
+  function allocTable(rows){
+    var h='<div style="overflow-x:auto"><table class="tbl2 alloc"><thead><tr><th>السهم</th><th class="hidesm">القطاع</th><th>الوزن</th><th>المبلغ</th><th>الأسهم</th><th>السبب</th></tr></thead><tbody>';
+    rows.forEach(function(x){
+      h+='<tr><td><a href="#/s/'+x.r.t+'">'+esc(x.r.n)+'<br><span class="mut" style="font-size:11px">'+x.r.t+'</span></a></td>'
+        +'<td class="hidesm">'+esc(x.r.s)+'</td><td class="num">'+f2(x.w,1)+'%</td>'
+        +'<td class="num">'+fint(x.real)+'</td><td class="num">'+fint(x.sh)+'</td>'
+        +'<td style="white-space:normal;font-size:12px">'+reason(x.r)+'</td></tr>';
+    });
+    return h+'</tbody></table></div>';
+  }
 
   function portRender(){
     var capital = parseFloat($('#capital').value)||0;
-    var out = $('#portout'), warn = $('#portwarn'), risk=$('#riskout');
-    if(!(capital>0)){ out.innerHTML='<p class="note">اكتب رأس مال صحيح.</p>'; return; }
-    var MINW = 0.03; /* أي سهم أقل من 3% من رأس المال بيتشال من التوزيع */
-    var cand = candidates().filter(function(r){ return Math.min(MAXW*capital, LIQCAP*(r.to||0)) >= MINW*capital; });
-    var chosen=null, weights=null;
-    for(var n=MAXN;n>=MINN;n--){
-      if(cand.length<n) continue;
-      var picks=cand.slice(0,n);
-      if(feasible(picks, capital)){ chosen=picks; weights=allocate(picks, capital); break; }
-    }
-    var infeasible=false;
-    if(!chosen){ chosen=cand.slice(0,MINN); weights=allocate(chosen, capital); infeasible=true; }
-    /* لو سهم طلع وزنه ضئيل، نشيله ونجيب اللي بعده */
-    for(var it=0; it<6 && chosen.length>MINN; it++){
-      var small = weights.some(function(w){ return w < MINW*capital; });
-      if(!small) break;
-      var keep = chosen.filter(function(r,i){ return weights[i] >= MINW*capital; });
-      var extra = cand.filter(function(r){ return keep.indexOf(r)<0; }).slice(0, Math.min(MAXN-keep.length, 2));
-      var next = keep.concat(extra);
-      if(next.length===chosen.length) break;
-      chosen = next; weights = allocate(chosen, capital);
+    var R = curRules();
+    rulesCard(R);
+    var out = $('#portout'), warn = $('#portwarn'), risk=$('#riskout'), comm=$('#commout');
+    if(!(capital>0)){ out.innerHTML='<p class="note">اكتب رأس مال صحيح.</p>'; warn.innerHTML=''; if(comm)comm.innerHTML=''; if(risk)risk.innerHTML=''; altRender(); return; }
+    var cand = candidates().filter(function(r){ return Math.min(R.MAXW*capital, LIQCAP*(r.to||0)) >= MINW*capital; });
+    var res = buildAllocation(cand, capital, R);
+    var chosen=null, weights=null, infeasible=false;
+    if(res){
+      chosen=res.picks; weights=res.weights; infeasible=res.infeasible;
+      var tr=trimSmall(chosen, weights, cand, R, capital);
+      chosen=tr.chosen; weights=tr.weights;
+    } else {
+      chosen=cand.slice(0,R.MINN); weights=allocate(chosen,capital,R); infeasible=true;
     }
 
     var rows = chosen.map(function(r,i){
@@ -557,29 +634,24 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     var cash = capital-invested;
 
     var html='<h3 class="h3">التوزيع المقترح ('+rows.length+' أسهم)</h3>';
-    html+='<div style="overflow-x:auto"><table class="tbl2 alloc"><thead><tr><th>السهم</th><th class="hidesm">القطاع</th><th>الوزن</th><th>المبلغ</th><th>الأسهم</th><th>السبب</th></tr></thead><tbody>';
-    rows.forEach(function(x){
-      html+='<tr><td><a href="#/s/'+x.r.t+'">'+esc(x.r.n)+'<br><span class="mut" style="font-size:11px">'+x.r.t+'</span></a></td>'
-        +'<td class="hidesm">'+esc(x.r.s)+'</td><td class="num">'+f2(x.w,1)+'%</td>'
-        +'<td class="num">'+fint(x.real)+'</td><td class="num">'+fint(x.sh)+'</td>'
-        +'<td style="white-space:normal;font-size:12px">'+reason(x.r)+'</td></tr>';
-    });
-    D.filter(function(r){ return r.tst && r.sc!=null && r.p>0 && !r.cf; }).forEach(function(r){
-      html+='<tr class="mut"><td><a href="#/s/'+r.t+'">'+esc(r.n)+'<br><span class="mut" style="font-size:11px">'+r.t+'</span></a></td>'
-        +'<td class="hidesm">'+esc(r.s)+'</td><td colspan="4" style="white-space:normal;font-size:12px">مستبعد — سيولة قديمة ('+esc(r.tod||'—')+')</td></tr>';
-    });
-    html+='</tbody></table></div>';
+    html+=allocTable(rows);
     html+='<p class="note">المستثمر: '+fint(invested)+' جنيه · نقد غير موزّع: '+fint(cash)+' جنيه (تقريب لأسهم صحيحة).</p>';
     out.innerHTML=html;
 
+    if(comm) comm.innerHTML=commissionHtml(rows, capital);
+
     var msgs=[];
-    if(infeasible) msgs.push('<div class="warn"><b>القواعد مش قابلة للتحقق بالكامل:</b> بحد السيولة 20% من متوسط التداول اليومي، مفيش 5 أسهم تستوعب '+fint(capital)+' جنيه من غير كسر القواعد. اللي فوق أفضل توزيع ممكن، وفيه '+fint(cash)+' جنيه مش موزّعين.</div>');
-    else msgs.push('<div class="ok">كل القواعد محققة: '+rows.length+' أسهم، أقصى وزن '+f2(Math.max.apply(null,rows.map(function(x){return x.w;})),1)+'%، أقصى قطاع '+f2(sectorMax(rows),1)+'%.</div>');
+    if(infeasible) msgs.push('<div class="warn"><b>القواعد مش قابلة للتحقق بالكامل:</b> بالقيود الحالية مفيش '+R.MINN+' أسهم تستوعب '+fint(capital)+' جنيه من غير كسر حد السيولة أو حد السهم أو حد القطاع. اللي فوق أفضل محاولة.</div>');
+    else {
+      var sc2=sectorCount(rows);
+      msgs.push('<div class="ok">كل القواعد محققة: '+rows.length+' أسهم في '+sc2+' قطاعات، أقصى وزن '+f2(Math.max.apply(null,rows.map(function(x){return x.w;})),1)+'%، أقصى قطاع '+f2(sectorMax(rows),1)+'%.</div>');
+      if(R.MINSEC && sc2<R.MINSEC) msgs.push('<div class="warn">كسر قاعدة قطاعات: '+sc2+' قطاع بس والمطلوب '+R.MINSEC+'.</div>');
+    }
     rows.forEach(function(x){
-      if(x.w>MAXW*100+0.01) msgs.push('<div class="warn">كسر قاعدة: وزن '+x.r.t+' '+f2(x.w,1)+'% أكبر من 20%.</div>');
+      if(x.w>R.MAXW*100+0.01) msgs.push('<div class="warn">كسر قاعدة: وزن '+x.r.t+' '+f2(x.w,1)+'% أكبر من '+Math.round(R.MAXW*100)+'%.</div>');
       if(x.r.to && x.real > LIQCAP*x.r.to) msgs.push('<div class="warn">كسر قاعدة سيولة: مبلغ '+x.r.t+' '+fint(x.real)+' أكبر من 20% من متوسط تداوله.</div>');
     });
-    if(sectorMax(rows)>MAXSEC*100+0.01) msgs.push('<div class="warn">كسر قاعدة قطاع: أعلى قطاع '+f2(sectorMax(rows),1)+'% أكبر من 35%.</div>');
+    if(sectorMax(rows)>R.MAXSEC*100+0.01) msgs.push('<div class="warn">كسر قاعدة قطاع: أعلى قطاع '+f2(sectorMax(rows),1)+'% أكبر من '+Math.round(R.MAXSEC*100)+'%.</div>');
     warn.innerHTML=msgs.join('');
 
     var worst = rows.reduce(function(a,b){return (b.real>a.real)?b:a;},{real:0,r:{t:'—'}});
@@ -590,11 +662,10 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       +'<div class="kv"><span>القيمة بعد النزول</span><b>'+fint(invested*0.8)+'</b></div>'
       +'<p class="note" style="margin:8px 0 0">افتراض معلن: بيتا 1 لكل الأسهم. الأسهم الصغيرة تقلبها أعلى عادة.</p></div>'
       +'<div class="panel"><h3>أكبر خسارة في سهم واحد</h3>'
-      +'<div class="kv"><span>أكبر مركز</span><b>'+esc(worst.r.t)+'</b></div>'
-      +'<div class="kv"><span>قيمته</span><b>'+fint(worst.real)+'</b></div>'
-      +'<div class="kv"><span>لو نزل 20%</span><b class="dn">-'+fint(worst.real*0.2)+'</b></div>'
+      +'<div class="kv"><span>أكبر مركز</span><b>'+worst.r.t+'</b></div>'
+      +'<div class="kv"><span>المبلغ</span><b>'+fint(worst.real)+'</b></div>'
       +'<div class="kv"><span>لو نزل 35%</span><b class="dn">-'+fint(worst.real*0.35)+'</b></div>'
-      +'<p class="note" style="margin:8px 0 0">حد 20% للسهم بيمنع أي مركز منفرد إنه يبقى خطر كبير.</p></div></div>';
+      +'<p class="note" style="margin:8px 0 0">حد '+Math.round(R.MAXW*100)+'% للسهم بيمنع أي مركز منفرد إنه يبقى خطر كبير.</p></div></div>';
     altRender();
   }
   /* ---- توزيع بديل: بدون تطهير فقط ---- */
@@ -602,14 +673,14 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     var box=$('#altout'); if(!box) return;
     var tog=$('#alt-toggle'); if(!tog || !tog.checked){ box.innerHTML=''; return; }
     var capital=parseFloat($('#capital').value)||0;
-    var MINW=0.03;
+    var R=curRules();
     var h='<h3 class="h3">توزيع بديل — بدون تطهير فقط</h3>';
     if(!(capital>0)){ box.innerHTML=h+'<p class="note">اكتب رأس مال صحيح.</p>'; return; }
     var all=D.filter(purZero);
     var c={}; all.forEach(function(r){ var k=gradeBucket(r.gr); c[k]=(c[k]||0)+1; });
     h+='<p class="note">'+all.length+' سهم نسبة تطهيرهم 0٪ (نقي '+(c['نقي']||0)+' · شبه نقي '+(c['شبه نقي']||0)+' · مختلط '+(c['مختلط']||0)+'). ده توزيع إضافي، والتوزيع الأساسي فوق زي ما هو.</p>';
-    if(all.length<MINN){
-      h+='<div class="warn"><b>عدد الأسهم أقل من 5:</b> فيه '+all.length+' سهم بس بدون تطهير، والقواعد بتطلب 5 على الأقل، فمفيش توزيع ممكن.</div>';
+    if(all.length<R.MINN){
+      h+='<div class="warn"><b>عدد الأسهم أقل من '+R.MINN+':</b> فيه '+all.length+' سهم بس بدون تطهير، والقواعد بتطلب '+R.MINN+' على الأقل، فمفيش توزيع ممكن.</div>';
       box.innerHTML=h; return;
     }
     var rej=[];
@@ -620,56 +691,39 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       else if(r.cf) why='سعر متعارض ⚠';
       else if(r.tst) why='سيولة قديمة ('+(r.tod||'—')+')';
       else if(!(r.to>0)) why='بدون سيولة';
-      else if(Math.min(MAXW*capital, LIQCAP*r.to) < MINW*capital) why='سيولة أقل من الحد';
+      else if(Math.min(R.MAXW*capital, LIQCAP*r.to) < MINW*capital) why='سيولة أقل من الحد';
       if(why){ rej.push(r.t+' ('+why+')'); return false; }
       return true;
     }).sort(function(a,b){ return b.sc-a.sc; });
     h+='<p class="note">منهم <b>'+cand.length+'</b> سهم سيولتهم كافية لرأس المال ده ('+fint(capital)+' جنيه).</p>';
     if(rej.length) h+='<p class="note">مش داخل التوزيع البديل: '+esc(rej.join(' · '))+'</p>';
-    if(cand.length<MINN){
-      h+='<div class="warn"><b>عدد الأسهم أقل من 5:</b> الأسهم بدون تطهير اللي سيولتهم كافية '+cand.length+' بس، والقواعد بتطلب 5 على الأقل، فمفيش توزيع مطابق للقواعد.</div>';
+    if(cand.length<R.MINN){
+      h+='<div class="warn"><b>عدد الأسهم أقل من '+R.MINN+':</b> الأسهم بدون تطهير اللي سيولتهم كافية '+cand.length+' بس، والقواعد بتطلب '+R.MINN+' على الأقل، فمفيش توزيع مطابق للقواعد.</div>';
       box.innerHTML=h; return;
     }
-    var chosen=null, weights=null;
-    for(var n=MAXN;n>=MINN;n--){
-      if(cand.length<n) continue;
-      var picks=cand.slice(0,n);
-      if(feasible(picks,capital)){ chosen=picks; weights=allocate(picks,capital); break; }
-    }
-    var infeasible=false;
-    if(!chosen){ chosen=cand.slice(0,MINN); weights=allocate(chosen,capital); infeasible=true; }
-    for(var it=0; it<6 && chosen.length>MINN; it++){
-      var small=weights.some(function(w){ return w<MINW*capital; });
-      if(!small) break;
-      var keep=chosen.filter(function(r,i){ return weights[i]>=MINW*capital; });
-      var extra=cand.filter(function(r){ return keep.indexOf(r)<0; }).slice(0,Math.min(MAXN-keep.length,2));
-      var next=keep.concat(extra);
-      if(next.length===chosen.length) break;
-      chosen=next; weights=allocate(chosen,capital);
-    }
+    var res=buildAllocation(cand, capital, R);
+    var chosen=res.picks, weights=res.weights, infeasible=res.infeasible;
+    var tr=trimSmall(chosen, weights, cand, R, capital);
+    chosen=tr.chosen; weights=tr.weights;
     if(infeasible){
-      h+='<div class="warn"><b>السيولة مش كافية لـ'+fint(capital)+' جنيه:</b> بحد 20% من متوسط التداول اليومي وحد 20% للسهم، مفيش 5 أسهم بدون تطهير تستوعب المبلغ من غير كسر القواعد. اللي تحت أفضل محاولة، مش توزيع مطابق للقواعد.</div>';
+      h+='<div class="warn"><b>السيولة مش كافية لـ'+fint(capital)+' جنيه:</b> بالقيود الحالية مفيش '+R.MINN+' أسهم بدون تطهير تستوعب المبلغ من غير كسر القواعد. اللي تحت أفضل محاولة، مش توزيع مطابق للقواعد.</div>';
     }
     var rows=chosen.map(function(r,i){ var amt=weights[i], sh=Math.floor(amt/(r.p||1)); return {r:r,w:weights[i]/capital*100,amt:amt,sh:sh,real:sh*(r.p||0)}; });
     var invested=rows.reduce(function(a,b){return a+b.real;},0);
-    h+='<div style="overflow-x:auto"><table class="tbl2 alloc"><thead><tr><th>السهم</th><th class="hidesm">القطاع</th><th>الوزن</th><th>المبلغ</th><th>الأسهم</th><th>السبب</th></tr></thead><tbody>';
-    rows.forEach(function(x){
-      h+='<tr><td><a href="#/s/'+x.r.t+'">'+esc(x.r.n)+'<br><span class="mut" style="font-size:11px">'+x.r.t+'</span></a></td>'
-        +'<td class="hidesm">'+esc(x.r.s)+'</td><td class="num">'+f2(x.w,1)+'%</td>'
-        +'<td class="num">'+fint(x.real)+'</td><td class="num">'+fint(x.sh)+'</td>'
-        +'<td style="white-space:normal;font-size:12px">'+reason(x.r)+'</td></tr>';
-    });
-    h+='</tbody></table></div>';
+    h+=allocTable(rows);
     h+='<p class="note">المستثمر: '+fint(invested)+' جنيه · نقد غير موزّع: '+fint(capital-invested)+' جنيه (تقريب لأسهم صحيحة).</p>';
+    h+=commissionHtml(rows, capital);
     if(!infeasible){
-      var smax=sectorMax(rows), wmax=Math.max.apply(null,rows.map(function(x){return x.w;}));
-      h+='<div class="ok">كل القواعد محققة: '+rows.length+' أسهم، أقصى وزن '+f2(wmax,1)+'%، أقصى قطاع '+f2(smax,1)+'%.</div>';
+      var sc2=sectorCount(rows);
+      h+='<div class="ok">كل القواعد محققة: '+rows.length+' أسهم في '+sc2+' قطاعات، أقصى وزن '+f2(Math.max.apply(null,rows.map(function(x){return x.w;})),1)+'%، أقصى قطاع '+f2(sectorMax(rows),1)+'%.</div>';
     }
     box.innerHTML=h;
   }
   window.__portRender = portRender;
   $('#capital').addEventListener('input', portRender);
   $('#alt-toggle').addEventListener('change', altRender);
+  $('#comm-rate').addEventListener('input', portRender);
+  $('#pmode').addEventListener('change', portRender);
 
   /* ---------------- exit plan ---------------- */
   var STAGES=[
