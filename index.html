@@ -147,7 +147,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <a href="#/portfolio">محفظتي</a>
       <a href="#/about">المنهجية</a>
     </nav>
-    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:09 ص</span></div>
+    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:11 ص</span></div>
   </div>
 </header>
 
@@ -276,7 +276,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     ['عدد الأسهم', D.length],
     ['متوسط التقييم', avg?f2(avg,1):'—'],
     ['سيولة يومية إجمالية', fmoney(totalTo)+' جنيه'],
-    ['آخر تحديث', LAST]
+    ['آخر فرز شرعي', LAST]
   ].map(function(x){return '<div class="qs"><b>'+x[1]+'</b><span>'+x[0]+'</span></div>';}).join('');
 
   var sectors = Array.from(new Set(D.map(function(r){return r.s;}))).filter(Boolean).sort(function(a,b){return a.localeCompare(b,'ar');});
