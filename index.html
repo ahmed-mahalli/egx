@@ -233,6 +233,36 @@ img,svg,table{max-width:100%}
 .step .pct{display:block;text-align:center}
 .alertbox>div{min-width:0}
 
+/* ---- news tab ---- */
+.bnav{grid-template-columns:repeat(5,1fr)}
+.bnav button{font-size:10px;padding:8px 1px}
+.bnav button span{font-size:10px;line-height:1.1}
+.newsfilter{display:flex;align-items:center;gap:8px;margin:6px 0 12px}
+.newsfilter label{font-size:13px;color:var(--mut);white-space:nowrap}
+.newsfilter select{flex:1;min-width:0;background:var(--card2,#131a24);color:var(--txt,#e2e8f0);border:1px solid var(--line,#24303f);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;min-height:44px}
+.newscard{display:block;background:var(--card2,#131a24);border:1px solid var(--line,#1e2836);border-radius:14px;padding:12px 14px;margin:0 0 10px;text-decoration:none;color:inherit}
+.newscard:active{background:#172030}
+.nc-top{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.nc-tk{font-size:11px;font-weight:700;color:#2dd4bf;background:rgba(45,212,191,.12);border-radius:6px;padding:2px 6px}
+.nc-cat{font-size:11px;padding:2px 8px;border-radius:6px;background:#1b2532;color:#9fb0c4}
+.nc-cat.c-results{background:rgba(45,212,191,.14);color:#5eead4}
+.nc-cat.c-dividends{background:rgba(250,204,21,.14);color:#fde68a}
+.nc-cat.c-decisions{background:rgba(129,140,248,.16);color:#c7d2fe}
+.nc-title{font-size:15px;line-height:1.55;color:var(--txt,#e6edf5);margin-bottom:8px}
+.nc-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:#8296ab}
+.nc-co{color:#64748b}
+
+.nc-top .nc-co{font-size:12px;color:#8296ab;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:52%}
+.nc-cat{margin-inline-start:auto;flex:none}
+.nc-tk{flex:none}
+
+.newscard{display:block}
+.nc-title{display:block;text-decoration:none}
+.nc-pubs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;color:#7f93a8;margin-top:6px}
+.nc-pub{color:#93c5fd;text-decoration:none;border-bottom:1px dotted rgba(147,197,253,.4)}
+.nc-dot{color:#3f4d5f}
+.nc-via{color:#64748b;font-size:11px}
+
 </style>
 </head>
 <body>
@@ -242,12 +272,13 @@ img,svg,table{max-width:100%}
       <img class="logo" src="assets/icon.svg" alt="">
       <span>
         <span class="brand">أسهم البورصة المصرية</span>
-        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:51 ص</span></span>
+        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 9:12 ص</span></span>
       </span>
     </a>
     <nav class="tabs">
       <a href="#/" data-tab="home">الرئيسية</a>
       <a href="#/stocks" data-tab="stocks">الأسهم</a>
+      <a href="#/news" data-tab="news">الأخبار</a>
       <a href="#/portfolio" data-tab="port">محفظتي</a>
       <a href="#/about" data-tab="about">المنهجية</a>
     </nav>
@@ -348,6 +379,14 @@ img,svg,table{max-width:100%}
     </div>
   </section>
 
+  <section id="view-news" hidden>
+    <div class="sec-title">أخبار الشركات</div>
+    <p class="note" id="newsmeta">بيتحمّل…</p>
+    <div class="chiprow" id="newscats"></div>
+    <div class="newsfilter"><label for="newsco">الشركة</label><select id="newsco"></select></div>
+    <div id="newslist"></div>
+    <p class="note" id="newsfoot"></p>
+  </section>
   <section id="view-about" hidden>
     <div id="aboutout"></div>
   </section>
@@ -359,6 +398,7 @@ img,svg,table{max-width:100%}
 <nav class="bnav" id="bnav">
   <button data-tab="home" aria-label="الرئيسية"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.8V21h14V9.8"></path></svg><span>الرئيسية</span></button>
   <button data-tab="stocks" aria-label="الأسهم"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"></path></svg><span>الأسهم</span></button>
+  <button data-tab="news" aria-label="الأخبار"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H4z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2h-1"></path><path d="M7 8h7M7 11h7M7 14h4"></path></svg><span>الأخبار</span></button>
   <button data-tab="port" aria-label="محفظتي"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><path d="M3 12h18"></path></svg><span>محفظتي</span></button>
   <button data-tab="about" aria-label="المنهجية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5"></path><path d="M12 7.6v.6"></path></svg><span>المنهجية</span></button>
 </nav>
@@ -576,12 +616,13 @@ img,svg,table{max-width:100%}
   });
 
   /* nav + home */
-  var TABS={home:'#/', stocks:'#/stocks', port:'#/portfolio', about:'#/about'};
+  var TABS={home:'#/', stocks:'#/stocks', news:'#/news', port:'#/portfolio', about:'#/about'};
   function showView(v){
-    ['home','stocks','port','about'].forEach(function(k){ var el=$('#view-'+k); if(el) el.hidden = (k!==v); });
+    ['home','stocks','news','port','about'].forEach(function(k){ var el=$('#view-'+k); if(el) el.hidden = (k!==v); });
     $$('.bnav button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-tab')===v); });
     $$('.appbar .tabs a').forEach(function(a){ a.classList.toggle('active', a.getAttribute('data-tab')===v); });
     if(v==='home') homeRender();
+    else if(v==='news') newsRender();
     else if(v==='port') portRender();
     else if(v==='about'){ var ao=$('#aboutout'); if(ao && !ao.innerHTML) ao.innerHTML = ABOUT.replace('<a class="back" href="#/">← رجوع للوحة</a>',''); }
   }
@@ -1071,6 +1112,79 @@ img,svg,table{max-width:100%}
     +'<li>البيانات متأخرة عن السوق في العادة (إغلاق يوم سابق أو أكثر)، والتاريخ مذكور دايمًا.</li></ul></div>'
     +'<a class="back" href="#/">← رجوع للوحة</a>';
 
+
+  /* ---------------- news ---------------- */
+  var NEWS=null, newsErr=null, newsCat='all', newsCo='', newsWired=false;
+  var NCATS=[['all','الكل'],['company','أخبار الشركة'],['results','نتائج'],['dividends','توزيعات'],['decisions','قرارات'],['market','أخبار السوق']];
+  var NCATNAME={company:'أخبار الشركة',results:'نتائج',dividends:'توزيعات',decisions:'قرارات',market:'أخبار السوق'};
+  function dmy(s){ if(!s) return '—'; var p=String(s).split('-'); return p.length===3 ? (p[2]+'/'+p[1]+'/'+p[0]) : String(s); }
+  function newsLoad(){
+    if(NEWS||newsErr) return;
+    fetch('news.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+      .then(function(d){ NEWS=d; newsRender(); })
+      .catch(function(e){ newsErr=(e&&e.message)||'خطأ'; newsRender(); });
+  }
+  function newsWire(){
+    if(newsWired) return; newsWired=true;
+    var ch=$('#newscats');
+    if(ch){
+      ch.addEventListener('click', function(e){
+        var b=e.target.closest('button[data-cat]'); if(!b) return;
+        newsCat=b.getAttribute('data-cat');
+        $$('#newscats .chip').forEach(function(x){ var on=x===b; x.classList.toggle('active',on); x.setAttribute('aria-pressed',on?'true':'false'); });
+        newsRender();
+      });
+    }
+    var sel=$('#newsco');
+    if(sel) sel.addEventListener('change', function(){ newsCo=sel.value; newsRender(); });
+  }
+  function newsRender(){
+    var box=$('#newslist'); if(!box) return;
+    newsWire();
+    if(newsErr){ box.innerHTML='<div class="warn"><b>مفيش أخبار محمّلة.</b> ملف الأخبار مش راضي يفتح ('+esc(newsErr)+'). جرّب تحديث الصفحة.</div>'; return; }
+    if(!NEWS){ box.innerHTML='<p class="hint">بيتحمّل…</p>'; newsLoad(); return; }
+    var items=(NEWS.items||[]).slice();
+    var per={}; items.forEach(function(i){ per[i.t]=(per[i.t]||0)+1; });
+    var ch=$('#newscats');
+    if(ch && !ch.children.length){
+      var have={}; items.forEach(function(i){ have[i.cat]=1; });
+      ch.innerHTML=NCATS.filter(function(c){ return c[0]==='all'||have[c[0]]; }).map(function(c){
+        return '<button class="chip'+(c[0]===newsCat?' active':'')+'" data-cat="'+c[0]+'" aria-pressed="'+(c[0]===newsCat)+'">'+c[1]+'</button>';
+      }).join('');
+    }
+    var sel=$('#newsco');
+    if(sel && !sel.options.length){
+      var opts=['<option value="">كل الشركات</option>'];
+      Object.keys(per).sort(function(x,y){ return per[y]-per[x] || x.localeCompare(y); }).forEach(function(t){
+        var nm=(byT[t]&&byT[t].n)||t;
+        opts.push('<option value="'+esc(t)+'">'+esc(t)+' — '+esc(nm)+' ('+per[t]+')</option>');
+      });
+      sel.innerHTML=opts.join('');
+    }
+    var list=items.filter(function(i){ return (newsCat==='all'||i.cat===newsCat) && (!newsCo||i.t===newsCo); });
+    list.sort(function(x,y){ return (y.d||'').localeCompare(x.d||''); });
+    var meta=$('#newsmeta');
+    if(meta) meta.innerHTML=num(list.length)+' خبر · الأحدث الأول · آخر تحديث '+num(NEWS.generated_label||'—');
+    var foot=$('#newsfoot');
+    if(foot) foot.innerHTML='المصدر: '+esc(NEWS.source||'—')+' · '+esc(NEWS.source_note||'')+' · كل خبر بيحمل رابط الناشر وتاريخه زي ما هما.';
+    if(!list.length){ box.innerHTML='<p class="hint">مفيش أخبار مطابقة للفلتر ده.</p>'; return; }
+    box.innerHTML=list.map(function(i){
+      var nm=(byT[i.t]&&byT[i.t].n)||'';
+      var pubs=(i.pubs&&i.pubs.length)?i.pubs:[{n:i.pub,u:i.url,via:i.via}];
+      var pl=pubs.map(function(p){
+        return '<a class="nc-pub" href="'+esc(p.u)+'" target="_blank" rel="noopener noreferrer">'+esc(p.n||'—')+'</a>'
+          +(p.via==='gn'?' <span class="nc-via">عبر جوجل نيوز</span>':'');
+      }).join('<span class="nc-dot">·</span>');
+      return '<div class="newscard">'
+        +'<div class="nc-top"><span class="nc-tk">'+esc(i.t)+'</span><span class="nc-co">'+esc(nm)+'</span>'
+        +'<span class="nc-cat c-'+esc(i.cat)+'">'+esc(NCATNAME[i.cat]||'خبر')+'</span></div>'
+        +'<a class="nc-title" href="'+esc(i.url)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a>'
+        +'<div class="nc-meta"><span>'+num(dmy(i.d))+'</span>'+(pubs.length>1?'<span>'+num(pubs.length)+' ناشر</span>':'')+'</div>'
+        +'<div class="nc-pubs">'+pl+'</div>'
+        +'</div>';
+    }).join('');
+  }
+
   /* ---------------- router ---------------- */
   var dash = document.getElementById('dash');
   var det = document.getElementById('detail');
@@ -1084,7 +1198,7 @@ img,svg,table{max-width:100%}
       window.scrollTo(0,0); return;
     }
     det.hidden = true; dash.hidden = false;
-    var v = (h==='#/stocks')?'stocks':((h==='#/portfolio')?'port':((h==='#/about')?'about':'home'));
+    var v = (h==='#/stocks')?'stocks':((h==='#/news')?'news':((h==='#/portfolio')?'port':((h==='#/about')?'about':'home')));
     showView(v);
     window.scrollTo(0,0);
   }
@@ -1097,4 +1211,4 @@ img,svg,table{max-width:100%}
 
 </script>
 </body>
-</html>
+  </html>
