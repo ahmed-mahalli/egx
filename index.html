@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0e14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="البورصة">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <title>لوحة أسهم البورصة المصرية — المتوافق شرعياً</title>
 <meta name="description" content="لوحة أسهم البورصة المصرية — الأسهم المتوافقة شرعياً حسب كاشف، بفلاتر وتقييم 0-100 ونموذج توزيع محفظة">
 <style>
@@ -16,7 +24,7 @@
   --acc:#0d9488; --up:#059669; --dn:#dc2626; --amber:#b45309;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;font-size:15px;line-height:1.6}
 a{color:var(--acc);text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 14px}
@@ -145,37 +153,128 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
 .toggle{display:flex;gap:8px;align-items:flex-start;margin:12px 0 6px;font-size:13px;color:var(--txt);cursor:pointer;line-height:1.5}
 .toggle input{margin-top:3px;width:16px;height:16px;accent-color:var(--acc)}
 
+/* ================= app shell (PWA) ================= */
+:root{--nav-h:64px}
+body{padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px));overflow-x:hidden}
+img,svg,table{max-width:100%}
+.appbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.appbar .bar{display:flex;align-items:center;gap:10px;padding:9px 14px;min-height:56px}
+.brandwrap{display:flex;align-items:center;gap:9px;min-width:0}
+.logo{width:34px;height:34px;border-radius:9px;flex:0 0 auto;display:block}
+.brand{font-weight:700;font-size:15px;line-height:1.2;color:var(--txt)}
+.appbar .stamp{margin:2px 0 0;font-size:11px;line-height:1.35;width:auto}
+.appbar .stamp .smain{display:block;font-size:11.5px;font-weight:600;color:var(--txt)}
+.appbar .stamp .ssync{display:block;font-size:10.5px;color:var(--mut)}
+.appbar .tabs{display:none}
+.bnav{position:fixed;inset-inline:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(4,1fr);background:color-mix(in srgb,var(--card) 97%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.bnav button{background:none;border:0;color:var(--mut);font:inherit;font-size:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:8px 2px;min-height:var(--nav-h);cursor:pointer;position:relative}
+.bnav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bnav button.active{color:var(--acc)}
+.bnav button.active:after{content:"";position:absolute;top:0;inset-inline:26%;height:2px;border-radius:2px;background:var(--acc)}
+.hero-card{background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 15%,var(--card)),var(--card) 70%);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0 10px}
+.hero-card .lab{font-size:12px;color:var(--mut)}
+.hero-card .big{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15;margin-top:2px}
+.hero-card .big small{font-size:13px;font-weight:500;color:var(--mut)}
+.hrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.hbox{background:var(--card2);border-radius:12px;padding:10px 11px}
+.hbox .lab{font-size:11px;display:block}
+.hbox b{display:block;font-size:16px;margin-top:2px;font-variant-numeric:tabular-nums}
+.alertbox{display:flex;gap:10px;align-items:flex-start;background:color-mix(in srgb,var(--amber) 14%,var(--card));border:1px solid color-mix(in srgb,var(--amber) 45%,transparent);border-radius:14px;padding:12px;margin:10px 0;font-size:13.5px;line-height:1.5}
+.alertbox.crit{background:color-mix(in srgb,var(--dn) 12%,var(--card));border-color:color-mix(in srgb,var(--dn) 45%,transparent)}
+.alertbox b{display:block;margin-bottom:2px;font-size:14px}
+.alertbox .ic{font-size:18px;line-height:1}
+.steps{display:grid;gap:8px;margin-top:4px}
+.step{display:flex;align-items:center;gap:10px;background:var(--card2);border-radius:12px;padding:10px 11px}
+.step .pct{font-weight:700;font-size:15px;min-width:42px;font-variant-numeric:tabular-nums}
+.step .mid{flex:1;min-width:0}
+.step .mid .t{font-size:13px;line-height:1.35}
+.step .mid .s{font-size:11px;color:var(--mut);line-height:1.4}
+.step .st{font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.step .st.now{color:#06201d;background:var(--amber);border-color:var(--amber);font-weight:600}
+.step .st.done{color:#06201d;background:var(--up);border-color:var(--up);font-weight:600}
+.minilist{display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}
+.mini{display:flex;align-items:center;gap:10px;padding:9px 11px;background:var(--card2);border-radius:11px;color:inherit}
+.mini .tk{font-size:12px;color:var(--mut);min-width:46px;letter-spacing:.4px}
+.mini .nm{flex:1;min-width:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .w{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.quickact{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.bigbtn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--txt);font:inherit;font-weight:600;font-size:14px;cursor:pointer}
+.bigbtn.primary{background:var(--acc);border-color:var(--acc);color:#06201d}
+.searchbar{position:relative;margin:12px 0 8px}
+.searchbar input{height:48px;padding-inline-start:42px;padding-inline-end:40px;border-radius:14px;font-size:15px;margin:0}
+.searchbar .ic{position:absolute;inset-inline-start:13px;top:14px;color:var(--mut);pointer-events:none}
+.searchbar .clr{position:absolute;inset-inline-end:8px;top:8px;width:32px;height:32px;border-radius:10px;border:0;background:var(--card2);color:var(--mut);font-size:16px;cursor:pointer;display:none}
+.searchbar.has .clr{display:block}
+.chiprow{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
+.chiprow::-webkit-scrollbar{display:none}
+.chiprow .chip{flex:0 0 auto;min-height:40px;display:inline-flex;align-items:center;gap:5px;padding:8px 13px;font-size:13px}
+.chip.ghost{background:transparent;border-style:dashed;color:var(--mut)}
+.card{min-height:84px;padding:13px}
+.fbtn{min-height:48px}
+.h3{font-size:15px;margin:18px 0 8px}
+.sec-title{display:flex;align-items:center;justify-content:space-between;margin:18px 0 8px}
+.sec-title h3{margin:0;font-size:15px}
+.sec-title a{font-size:12px}
+@media(min-width:900px){
+  .bnav{display:none}
+  body{padding-bottom:0}
+  .appbar .tabs{display:flex;gap:4px;margin-inline-start:auto}
+  .appbar .tabs a{padding:8px 12px;border-radius:10px;color:var(--mut);font-size:14px}
+  .appbar .tabs a.active,.appbar .tabs a:hover{background:var(--card2);color:var(--txt)}
+  .hrow{grid-template-columns:repeat(4,1fr)}
+}
+
+.brandwrap{min-height:44px}
+.tbl2 td.num,.tbl td.num{font-variant-numeric:tabular-nums}
+
+.step .mid{display:block}
+.step .mid .t{display:block}
+.step .mid .s{display:block}
+.step .pct{display:block;text-align:center}
+.alertbox>div{min-width:0}
+
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#/">لوحة البورصة المصرية</a>
+<header class="appbar">
+  <div class="wrap bar">
+    <a class="brandwrap" href="#/">
+      <img class="logo" src="assets/icon.svg" alt="">
+      <span>
+        <span class="brand">أسهم البورصة المصرية</span>
+        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:51 ص</span></span>
+      </span>
+    </a>
     <nav class="tabs">
-      <a href="#/">الأسهم</a>
-      <a href="#/portfolio">محفظتي</a>
-      <a href="#/about">المنهجية</a>
+      <a href="#/" data-tab="home">الرئيسية</a>
+      <a href="#/stocks" data-tab="stocks">الأسهم</a>
+      <a href="#/portfolio" data-tab="port">محفظتي</a>
+      <a href="#/about" data-tab="about">المنهجية</a>
     </nav>
-    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:37 ص</span></div>
   </div>
 </header>
 
 <div id="dash">
 <main class="wrap">
-  <section class="hero">
-    <h1>لوحة أسهم البورصة المصرية</h1>
-    <p class="sub">91 سهم متوافق شرعياً حسب فرز كاشف — غير المتوافق والبنوك مش موجودين في اللوحة خالص.</p>
-    <div class="quickstats" id="qs"></div>
+  <section id="view-home" hidden>
+    <div id="homeout"></div>
   </section>
 
-  <div class="viewtabs" role="tablist">
-    <button class="vtab active" data-view="stocks">الأسهم</button>
-    <button class="vtab" data-view="port">محفظتي</button>
-  </div>
-
-  <section id="view-stocks">
+  <section id="view-stocks" hidden>
+    <div class="searchbar" id="searchwrap">
+      <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      <input id="q" type="search" placeholder="ابحث باسم السهم أو الكود" autocomplete="off" enterkeyhint="search">
+      <button class="clr" id="qclr" aria-label="مسح البحث">✕</button>
+    </div>
+    <div class="chiprow">
+      <button class="chip" id="chip-pur0">بدون تطهير <span class="cnum" id="pur0count"></span></button>
+      <button class="chip" id="chip-value">قيمة</button>
+      <button class="chip" id="chip-trend">اتجاه صاعد</button>
+      <button class="chip ghost" id="chip-more">كل الفلاتر</button>
+    </div>
+    <p class="chipnote" id="chipnote"></p>
     <div class="filters">
-      <button class="fbtn" id="fbtn">الفلاتر <span class="fcount" id="fcnt"></span></button>
+      <button class="fbtn" id="fbtn" hidden>الفلاتر <span class="fcount" id="fcnt"></span></button>
       <div class="fpanel" id="fpanel">
         <div class="fgrid">
           <label>القطاع<select id="f-sector"><option value="">كل القطاعات</option></select></label>
@@ -207,15 +306,9 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
           <label>RSI من<input type="number" id="f-rmin" placeholder="0" inputmode="decimal"></label>
           <label>RSI إلى<input type="number" id="f-rmax" placeholder="100" inputmode="decimal"></label>
           <label>أقل تقييم (0–100)<input type="number" id="f-score" placeholder="0" inputmode="decimal"></label>
-          <label>بحث بالاسم أو الكود<input type="search" id="f-q" placeholder="مثال: السويدي أو SWDY"></label>
         </div>
         <button class="reset" id="freset">مسح الفلاتر</button>
       </div>
-    </div>
-
-    <div class="chips">
-      <button class="chip" id="chip-pur0" aria-pressed="false">بدون تطهير <span class="cnum" id="pur0count"></span></button>
-      <span class="chipnote" id="chipnote"></span>
     </div>
 
     <div class="countbar"><span id="rescount"></span>
@@ -254,10 +347,21 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <div id="riskout"></div>
     </div>
   </section>
+
+  <section id="view-about" hidden>
+    <div id="aboutout"></div>
+  </section>
 </main>
 </div>
 <div id="detail" hidden></div>
 
+
+<nav class="bnav" id="bnav">
+  <button data-tab="home" aria-label="الرئيسية"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.8V21h14V9.8"></path></svg><span>الرئيسية</span></button>
+  <button data-tab="stocks" aria-label="الأسهم"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"></path></svg><span>الأسهم</span></button>
+  <button data-tab="port" aria-label="محفظتي"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><path d="M3 12h18"></path></svg><span>محفظتي</span></button>
+  <button data-tab="about" aria-label="المنهجية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5"></path><path d="M12 7.6v.6"></path></svg><span>المنهجية</span></button>
+</nav>
 <footer class="foot"><div class="wrap">
 <p>الفرز الشرعي: كاشف — <a href="https://kasheif.com/" target="_blank" rel="noopener">kasheif.com</a>، تاريخ الفرز 7 ديسمبر 2026. ده رأي كاشف مش إجماع.</p>
 <p>الأسعار والأساسيات من ستوك أناليسيس وياهو فاينانس وإيجي إكس بوت، وكل رقم مذكور جنبه مصدره وتاريخه. الناقص بيتعرض «—» مش صفر.</p>
@@ -270,6 +374,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   var $ = function(s,r){return (r||document).querySelector(s);};
   var $$ = function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
   var LAST = '7 ديسمبر 2026';
+  var DATADATE = '6 ديسمبر 2026';
 
   try{
     var saved = localStorage.getItem('egx-theme');
@@ -283,7 +388,8 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     if(a>=1e6) return f2(v/1e6,1)+' مليون';
     if(a>=1e3) return f2(v/1e3,0)+' ألف';
     return f2(v,0); }
-  function sgn(v){ if(v===null||v===undefined||isNaN(v)) return '—'; return (v>0?'+':'')+f2(v,2)+'%'; }
+  function sgn(v){ if(v===null||v===undefined||isNaN(v)) return '—'; return num((v>0?'+':'')+f2(v,2)+'%'); }
+  function num(s){ return '<bdi dir="ltr">'+s+'</bdi>'; }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function gradeBadge(g){
     if(g==='نقي') return '<span class="b b-g">نقي</span>';
@@ -307,7 +413,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   var withScore = D.filter(function(r){return r.sc!=null;});
   var avg = withScore.length? withScore.reduce(function(a,b){return a+b.sc;},0)/withScore.length : null;
   var totalTo = D.reduce(function(a,b){return a+(b.to||0);},0);
-  $('#qs').innerHTML = [
+  var qsHtml = [
     ['عدد الأسهم', D.length],
     ['متوسط التقييم', avg?f2(avg,1):'—'],
     ['سيولة يومية إجمالية', fmoney(totalTo)+' جنيه'],
@@ -343,19 +449,28 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     if(k==='dn3') return p!=null&&m50!=null&&m200!=null&&p<m50&&p<m200&&(r.m100==null||p<r.m100);
     return true;
   }
+  function valuePct(r){
+    var c=(r.comp||[]).filter(function(x){return x[0]==='value';})[0];
+    return c? c[1] : null;
+  }
   function readFilters(){
     return { sec:$('#f-sector').value, grade:$('#f-grade').value, liq:$('#f-liq').value, trend:$('#f-trend').value,
       pmin:parseFloat($('#f-pmin').value), pmax:parseFloat($('#f-pmax').value),
       pe:parseFloat($('#f-pe').value), dy:parseFloat($('#f-dy').value),
       rmin:parseFloat($('#f-rmin').value), rmax:parseFloat($('#f-rmax').value),
-      score:parseFloat($('#f-score').value), q:($('#f-q').value||'').trim().toUpperCase(),
-      pur0:$('#chip-pur0').classList.contains('active') };
+      score:parseFloat($('#f-score').value),
+      q:((($('#q')||{}).value||($('#f-q')||{}).value||'')+'').trim().toUpperCase(),
+      pur0:$('#chip-pur0').classList.contains('active'),
+      val:$('#chip-value').classList.contains('active'),
+      tr:$('#chip-trend').classList.contains('active') };
   }
   function apply(){
     var f = readFilters();
     return D.filter(function(r){
       if(f.sec && r.s!==f.sec) return false;
       if(f.pur0 && !purZero(r)) return false;
+      if(f.val && !(valuePct(r)!=null && valuePct(r)>=70)) return false;
+      if(f.tr && !(r.p!=null && r.m200!=null && r.p>r.m200)) return false;
       if(f.grade==='pure' && !(r.gr==='نقي'||r.gr==='شبه نقي')) return false;
       if(f.grade==='mixed' && !(r.gr&&r.gr.indexOf('مختلط')>-1)) return false;
       if(!inLiq(r.to,f.liq)) return false;
@@ -400,7 +515,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
         + '<div>السعر <b class="'+c+'">'+(r.p==null?'—':f2(r.p))+'</b></div>'
         + '<div class="'+c+'">'+sgn(r.c)+'</div>'
         + '<div>P/E <b>'+f2(r.pe,1)+'</b></div>'
-        + '<div>عائد <b>'+(r.dy==null?'—':f2(r.dy,2)+'%')+'</b></div>'
+        + '<div>عائد <b>'+(r.dy==null?'—':num(f2(r.dy,2)+'%'))+'</b></div>'
         + '<div>سيولة <b>'+fmoney(r.to)+'</b></div>'
         + '<div>RSI <b>'+f2(r.rsi,0)+'</b></div>'
         + '<div>'+gradeBadge(r.gr)+'</div></div></a>';
@@ -436,29 +551,42 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   ['f-sector','f-grade','f-liq','f-trend','f-pmin','f-pmax','f-pe','f-dy','f-rmin','f-rmax','f-score'].forEach(function(id){
     var el=$('#'+id); if(el){ el.addEventListener('input', render); el.addEventListener('change', render); }
   });
-  $('#f-q').addEventListener('input', render);
+  (function(){
+    var q=$('#q');
+    if(q) q.addEventListener('input', function(){ var w=$('#searchwrap'); if(w) w.classList.toggle('has', !!this.value); render(); });
+    var qc=$('#qclr');
+    if(qc) qc.addEventListener('click', function(){ var qq=$('#q'); if(qq){qq.value='';} var w=$('#searchwrap'); if(w) w.classList.remove('has'); render(); if(qq) qq.focus(); });
+    ['chip-value','chip-trend'].forEach(function(id){
+      var b=$('#'+id); if(b) b.addEventListener('click', function(){ this.classList.toggle('active'); render(); });
+    });
+    var cm=$('#chip-more'); if(cm) cm.addEventListener('click', function(){ var f=$('#fpanel'); if(f) f.classList.toggle('open'); });
+  })();
   $('#sortsel').addEventListener('change', function(){ state.sort=this.value; state.dir=(this.value==='n'||this.value==='t')?1:-1; render(); });
   $('#chip-pur0').addEventListener('click', function(){
     var on = this.classList.toggle('active');
     this.setAttribute('aria-pressed', on?'true':'false');
     render();
   });
-  $('#fbtn').addEventListener('click', function(){ $('#fpanel').classList.toggle('open'); });
+  (function(){ var fb=$('#fbtn'); if(fb) fb.addEventListener('click', function(){ $('#fpanel').classList.toggle('open'); }); })();
   $('#freset').addEventListener('click', function(){
-    ['f-sector','f-grade','f-liq','f-trend','f-pmin','f-pmax','f-pe','f-dy','f-rmin','f-rmax','f-score','f-q'].forEach(function(id){ $('#'+id).value=''; });
-    $('#chip-pur0').classList.remove('active'); $('#chip-pur0').setAttribute('aria-pressed','false');
+    ['f-sector','f-grade','f-liq','f-trend','f-pmin','f-pmax','f-pe','f-dy','f-rmin','f-rmax','f-score','f-q'].forEach(function(id){ var el=$('#'+id); if(el) el.value=''; });
+    ['chip-pur0','chip-value','chip-trend'].forEach(function(id){ var b=$('#'+id); if(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); } });
+    var q=$('#q'); if(q) q.value=''; var w=$('#searchwrap'); if(w) w.classList.remove('has');
     render();
   });
 
-  $$('.vtab').forEach(function(b){
-    b.onclick = function(){
-      $$('.vtab').forEach(function(x){x.classList.remove('active');});
-      b.classList.add('active');
-      var v = b.getAttribute('data-view');
-      $('#view-stocks').hidden = v!=='stocks';
-      $('#view-port').hidden = v!=='port';
-      if(v==='port') portRender();
-    };
+  /* nav + home */
+  var TABS={home:'#/', stocks:'#/stocks', port:'#/portfolio', about:'#/about'};
+  function showView(v){
+    ['home','stocks','port','about'].forEach(function(k){ var el=$('#view-'+k); if(el) el.hidden = (k!==v); });
+    $$('.bnav button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-tab')===v); });
+    $$('.appbar .tabs a').forEach(function(a){ a.classList.toggle('active', a.getAttribute('data-tab')===v); });
+    if(v==='home') homeRender();
+    else if(v==='port') portRender();
+    else if(v==='about'){ var ao=$('#aboutout'); if(ao && !ao.innerHTML) ao.innerHTML = ABOUT.replace('<a class="back" href="#/">← رجوع للوحة</a>',''); }
+  }
+  $$('.bnav button').forEach(function(b){
+    b.addEventListener('click', function(){ var k=b.getAttribute('data-tab'); location.hash = TABS[k]||'#/'; });
   });
 
   /* ---------------- portfolio ---------------- */
@@ -573,10 +701,11 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     var comps=(r.compKeys||[]).slice(0,2).map(function(k){return map[k]||k;});
     var s='تقييم '+f2(r.sc,0);
     if(comps.length) s+=' · '+comps.join(' + ');
-    if(r.gr&&r.gr.indexOf('مختلط')>-1) s+=' · تطهير '+esc(r.pur);
+    var _pp=purPct(r); if(_pp!==null&&_pp>0) s+=' · تطهير '+purTxt(r.pur);
     return s;
   }
   function commRate(){ var el=$('#comm-rate'); var v=el?parseFloat(el.value):NaN; return (isNaN(v)||v<0)?0:v/100; }
+  function purTxt(v){ if(v==null||v==='') return '—'; var t=String(v).replace('٪','%').trim(); if(t.charAt(0)!=='%'&&t.indexOf('%')<0) t+='%'; return '<bdi dir="ltr">'+esc(t)+'</bdi>'; }
   function purPct(r){ var v=String(r.pur==null?'':r.pur).replace('٪','').replace('%','').trim(); var f=parseFloat(v); return (v===''||isNaN(f))?null:f; }
   function commissionHtml(rows, capital){
     var rate=commRate(), n=rows.length, fixed=2*n;
@@ -602,7 +731,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     var h='<div style="overflow-x:auto"><table class="tbl2 alloc"><thead><tr><th>السهم</th><th class="hidesm">القطاع</th><th>الوزن</th><th>المبلغ</th><th>الأسهم</th><th>السبب</th></tr></thead><tbody>';
     rows.forEach(function(x){
       h+='<tr><td><a href="#/s/'+x.r.t+'">'+esc(x.r.n)+'<br><span class="mut" style="font-size:11px">'+x.r.t+'</span></a></td>'
-        +'<td class="hidesm">'+esc(x.r.s)+'</td><td class="num">'+f2(x.w,1)+'%</td>'
+        +'<td class="hidesm">'+esc(x.r.s)+'</td><td class="num">'+num(f2(x.w,1)+'%')+'</td>'
         +'<td class="num">'+fint(x.real)+'</td><td class="num">'+fint(x.sh)+'</td>'
         +'<td style="white-space:normal;font-size:12px">'+reason(x.r)+'</td></tr>';
     });
@@ -761,6 +890,69 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   exitRender();
   render();
 
+  /* ---------------- home (ملخص) ---------------- */
+  function modelAlloc(){
+    var capEl=$('#capital');
+    var capital=parseFloat(capEl?capEl.value:0)||450000;
+    var R=RULES.five;
+    var cand=candidates().filter(function(r){ return Math.min(R.MAXW*capital, LIQCAP*(r.to||0)) >= MINW*capital; });
+    var res=buildAllocation(cand, capital, R);
+    if(!res) return {capital:capital, rows:[], invested:0};
+    var tr=trimSmall(res.picks, res.weights, cand, R, capital);
+    var rows=tr.chosen.map(function(r,i){
+      var amt=tr.weights[i], sh=Math.floor(amt/(r.p||1));
+      return {r:r, w:tr.weights[i]/capital*100, real:sh*(r.p||0)};
+    });
+    return {capital:capital, rows:rows, invested:rows.reduce(function(a,b){return a+b.real;},0)};
+  }
+  function stepRow(pct, title, sub, cls, tag){
+    return '<div class="step"><span class="pct">'+pct+'</span><span class="mid"><span class="t">'+title+'</span><span class="s">'+sub+'</span></span><span class="st '+(cls||'')+'">'+tag+'</span></div>';
+  }
+  function egalCard(p){
+    if(p==null) return '<div class="alertbox"><span class="ic">i</span><div><b>سعر الألمنيوم مش متاح في البيانات</b>خطة ٤٠/٣٠/٣٠ محتاجة آخر سعر لإظهار الحالة.</div></div>';
+    var s1='now', t1='مستحق الآن', s2='wait', t2='في انتظار 305', s3='wait', t3='في انتظار';
+    var cls='', icon='▲', title='', body='';
+    if(p>=315){ s2='done'; t2='فات النطاق'; title='الألمنيوم فوق نطاق المرحلة 2'; body='السعر '+f2(p)+' فوق 315. لو لسه مابعتش الـ30% التانية، راجع تنفيذها على السعر الحالي.'; }
+    else if(p>=305){ s2='now'; t2='داخل النطاق'; title='الألمنيوم دخل نطاق المرحلة 2'; body='السعر '+f2(p)+' بين 305 و315 — ده وقت بيع الـ30% التانية.'; }
+    else if(p<=285.32){ s3='now'; t3='حماية مفعّلة'; cls='crit'; icon='⚠'; title='الألمنيوم تحت مستوى الحماية'; body='السعر '+f2(p)+' تحت 285.32 — خطة الحماية بتنادي بيع الـ30% الأخيرة، أو الاحتفاظ لو الألومنيوم العالمي رجع فوق 3000 دولار وكسر 3100.'; }
+    else { title='المرحلة 1 مستحقة عند السعر الحالي'; body='السعر '+f2(p)+' — الـ40% بتتباع على السعر الحالي. المرحلة 2 بتستنى 305–315، والحماية تحت 285.32.'; }
+    var h='<div class="alertbox '+cls+'"><span class="ic">'+icon+'</span><div><b>'+title+'</b>'+body+'</div></div>';
+    h+='<div class="sec-title"><h3>خطة الألمنيوم ٤٠/٣٠/٣٠</h3><a href="#/portfolio">التفاصيل ←</a></div>';
+    h+='<div class="steps">'
+      +stepRow('40%','البيع على السعر الحالي','السعر '+num('291.50')+' · المبلغ '+num('179,856')+' جنيه (على أساس 450 ألف)',s1,t1)
+      +stepRow('30%','من 305 إلى 315','المبلغ من '+num('140,910')+' إلى '+num('145,530')+' جنيه',s2,t2)
+      +stepRow('30%','حماية تحت 285.32','إغلاق تحت '+num('285.32')+'، أو احتفاظ لو الألومنيوم العالمي فوق 3000 دولار وكسر 3100',s3,t3)
+      +'</div>';
+    return h;
+  }
+  function homeRender(){
+    var el=$('#homeout'); if(!el) return;
+    var m=modelAlloc();
+    var chg=0, wsum=0;
+    m.rows.forEach(function(x){ if(x.r.c!=null){ chg += x.w*x.r.c; wsum += x.w; } });
+    var chgPct = wsum>0 ? chg/wsum : null;
+    var chgEgp = chgPct!=null ? m.invested*chgPct/100 : null;
+    var eg = byT['EGAL'];
+    var h='<div class="hero-card"><span class="lab">قيمة المحفظة (نموذج ٥ أسهم)</span>'
+      +'<div class="big">'+fint(m.capital)+' <small>جنيه</small></div>'
+      +'<div class="hrow">'
+      +'<div class="hbox"><span class="lab">حركة اليوم (تقديرية)</span><b class="'+(chgPct==null?'mut':(chgPct>0?'up':(chgPct<0?'dn':'mut')))+'">'+(chgPct==null?'—':num((chgPct>0?'+':'')+f2(chgPct,2)+'%'))+'</b></div>'
+      +'<div class="hbox"><span class="lab">التغيير بالجنيه</span><b class="'+(chgEgp==null?'mut':(chgEgp>0?'up':(chgEgp<0?'dn':'mut')))+'">'+(chgEgp==null?'—':num((chgEgp>0?'+':'')+fint(chgEgp)))+'</b></div>'
+      +'<div class="hbox"><span class="lab">مستثمر</span><b>'+num(fint(m.invested))+'</b></div>'
+      +'<div class="hbox"><span class="lab">نقد غير موزّع</span><b>'+num(fint(m.capital-m.invested))+'</b></div>'
+      +'</div></div>';
+    h+=egalCard(eg?eg.p:null);
+    h+='<div class="sec-title"><h3>توزيع الخمسة</h3><a href="#/portfolio">محفظتي ←</a></div><div class="minilist">';
+    m.rows.forEach(function(x){
+      h+='<a class="mini" href="#/s/'+x.r.t+'"><span class="tk">'+x.r.t+'</span><span class="nm">'+esc(x.r.n)+'</span><span class="w">'+num(f2(x.w,1)+'%')+'</span></a>';
+    });
+    h+='</div>';
+    h+='<div class="quickact"><a class="bigbtn primary" href="#/stocks">الأسهم ('+D.length+')</a><a class="bigbtn" href="#/portfolio">محفظتي</a></div>';
+    h+='<div class="quickstats">'+qsHtml+'</div>';
+    h+='<p class="note">الأرقام دي على نموذج التوزيع مش على مركزك الفعلي. آخر إغلاق في البيانات: '+(DATADATE||'—')+' · الفرز الشرعي: '+LAST+'.</p>';
+    el.innerHTML=h;
+  }
+
   /* ---------------- detail view ---------------- */
   function chart(series){
     if(!series || series.length<5) return '<div class="nochart">مفيش سلسلة أسعار يومية متاحة للسهم ده من المصدر.</div>';
@@ -790,7 +982,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
           +'<div class="bar"><i style="width:'+Math.min(100,c[1]).toFixed(0)+'%"></i></div>'
           +'<div class="d">'+esc(c[3])+'</div></div>';
       }).join('');
-      var pen = r.pen? '<div class="comp"><div class="t"><span>خصم التطهير ('+esc(r.pur)+')</span><b style="color:#f87171">-'+f2(r.pen,1)+'</b></div><div class="d">نسبة التطهير × 4، بحد أقصى 20 نقطة.</div></div>':'';
+      var pen = r.pen? '<div class="comp"><div class="t"><span>خصم التطهير</span><b style="color:#f87171">'+num('-'+f2(r.pen,1))+' نقطة</b></div><div class="d">نسبة التطهير '+purTxt(r.pur)+' × 4 = '+num(f2(r.pen,1))+' نقطة (بحد أقصى 20).</div></div>':'';
       var miss = (4-(r.comp||[]).length);
       sc='<div class="panel"><h3>التقييم — '+f2(r.sc,1)+' من 100</h3>'+comps+pen
         +(miss>0?'<p class="note">مكوّن ناقص بياناته ('+miss+' من 4) — التقييم اتحسب على المتاح بس.</p>':'')
@@ -804,7 +996,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     tech+=kv('RSI (14)', f2(r.rsi,1))+kv('52 أسبوع', f2(r.lo)+' – '+f2(r.hi));
 
     var fund = kv('مكرر الربحية P/E', f2(r.pe,2))+kv('مضاعف الدفترية P/B', f2(r.pb,2))
-      +kv('عائد التوزيع', r.dy==null?'—':f2(r.dy,2)+'%')
+      +kv('عائد التوزيع', r.dy==null?'—':num(f2(r.dy,2)+'%'))
       +kv('القيمة السوقية', r.mc?fmoney(r.mc)+' جنيه':'—')
       +kv('السيولة اليومية', r.to?fmoney(r.to)+' جنيه':'—')
       +kv('العائد على حقوق الملكية', r.roe==null?'—':f2(r.roe,1)+'%')
@@ -812,7 +1004,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       +kv('مديونية / حقوق ملكية', f2(r.de,2));
 
     var sharia = '<div class="panel"><h3>الفرز الشرعي — كاشف</h3>'
-      +kv('التصنيف', gradeBadge(r.gr))+kv('نسبة التطهير', esc(r.pur||'—'))
+      +kv('التصنيف', gradeBadge(r.gr))+kv('نسبة التطهير', purTxt(r.pur))
       +kv('آخر قوائم مالية', esc(r.stmt||'—'))
       +'<p class="note">المصدر: كاشف، فرز '+LAST+'. ده رأي كاشف مش إجماع — '
       +'<a href="https://kasheif.com/stocks/'+r.t+'" target="_blank" rel="noopener">صفحة السهم على كاشف</a>.</p></div>';
@@ -887,15 +1079,17 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
     if(h.indexOf('#/s/')===0){
       var r = byT[h.slice(4)];
       det.innerHTML = r ? detail(r) : '<p class="hint">السهم مش موجود.</p>';
-      det.hidden = false; dash.hidden = true; window.scrollTo(0,0); return;
-    }
-    if(h==='#/about'){
-      det.innerHTML = ABOUT;
-      det.hidden = false; dash.hidden = true; window.scrollTo(0,0); return;
+      det.hidden = false; dash.hidden = true;
+      $$('.bnav button').forEach(function(b){ b.classList.remove('active'); });
+      window.scrollTo(0,0); return;
     }
     det.hidden = true; dash.hidden = false;
-    if(h==='#/portfolio'){ var pb = document.querySelector('.vtab[data-view="port"]'); if(pb) pb.click(); }
+    var v = (h==='#/stocks')?'stocks':((h==='#/portfolio')?'port':((h==='#/about')?'about':'home'));
+    showView(v);
     window.scrollTo(0,0);
+  }
+  if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('./sw.js').catch(function(){}); });
   }
   route();
   window.addEventListener('hashchange', route);
@@ -903,4 +1097,4 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
 
 </script>
 </body>
-  </html>
+</html>
