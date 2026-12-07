@@ -156,7 +156,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <a href="#/portfolio">محفظتي</a>
       <a href="#/about">المنهجية</a>
     </nav>
-    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:30 ص</span></div>
+    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:37 ص</span></div>
   </div>
 </header>
 
@@ -247,8 +247,8 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <label class="toggle"><input type="checkbox" id="alt-toggle"> بدون تطهير فقط — توزيع بديل من الأسهم اللي نسبة تطهيرها 0٪ (اختياري، مش بيغيّر التوزيع الأساسي)</label>
       <div id="altout"></div>
       <h3 class="h3">خطة خروج الألمنيوم وتمويل مراحل الشراء</h3>
-      <p class="note">نفس مستويات خطة التنويع المسلّمة. النسب على المركز الحالي، والمبالغ بتتحسب على عدد الأسهم اللي تكتبه.</p>
-      <label class="capin">عدد أسهم الألمنيوم عندك (اختياري)<input type="number" id="egalqty" placeholder="—" inputmode="numeric"></label>
+      <p class="note">الخطة المعدّلة اللي وافق عليها أحمد: 40% على السعر الحالي، 30% في نطاق 305–315، و30% حماية تحت 285.32 أو احتفاظ لو الألومنيوم العالمي رجع فوق 3000 دولار وكسر 3100.</p>
+      <label class="capin">عدد أسهم الألمنيوم عندك (اختياري — الافتراضي 450 ألف جنيه على 291.50)<input type="number" id="egalqty" placeholder="—" inputmode="numeric"></label>
       <div id="exitout"></div>
       <h3 class="h3">لوحة المخاطر</h3>
       <div id="riskout"></div>
@@ -726,24 +726,35 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   $('#pmode').addEventListener('change', portRender);
 
   /* ---------------- exit plan ---------------- */
+  var EGAL_BASE_PRICE=291.5, EGAL_BASE_VALUE=450000;
   var STAGES=[
-    ['المرحلة 1','25%','305.75','إغلاق فوق المقاومة القريبة (أعلى قمة آخر 5 جلسات 306.20)'],
-    ['المرحلة 2','25%','315.13','إغلاق فوق متوسط 50 يوم'],
-    ['المرحلة 3','25%','331.80','إغلاق فوق قمة 20 جلسة'],
-    ['المرحلة 4','25%','وقف متحرك','بيتحرك مع كل قمة جديدة، من غير مستوى ثابت']
+    {name:'المرحلة 1', pct:0.40, cond:'البيع على السعر الحالي ~291.50', p1:291.5, p2:null,
+     why:'تخفيض فوري لتقليل التركيز بدل ما المركز كله يفضل في سهم واحد'},
+    {name:'المرحلة 2', pct:0.30, cond:'نطاق 305 – 315', p1:305, p2:315,
+     why:'بيع جزء عند مستوى أعلى بـ5–8% من السعر الحالي'},
+    {name:'المرحلة 3', pct:0.30, cond:'حماية: إغلاق تحت 285.32 → بيع. أو احتفاظ لو الألومنيوم العالمي رجع فوق 3000 دولار وكسر 3100', p1:285.32, p2:null,
+     why:'حماية رأس المال لو الاتجاه اتكسر، والاحتفاظ لو السوق العالمي اتحسن'}
   ];
   function exitRender(){
     var q=parseFloat($('#egalqty').value), hasQ=!isNaN(q)&&q>0;
-    var h='<div style="overflow-x:auto"><table class="tbl2"><thead><tr><th>المرحلة</th><th>النسبة</th><th>المستوى (جنيه)</th><th>الشرط</th><th>الأسهم</th><th>التمويل (جنيه)</th></tr></thead><tbody>';
-    STAGES.forEach(function(s){
-      var lvl=parseFloat(s[2]), sh=hasQ?Math.round(q*0.25):null, amt=(hasQ&&!isNaN(lvl))?sh*lvl:null;
-      h+='<tr><td>'+s[0]+'</td><td class="num">'+s[1]+'</td><td class="num">'+s[2]+'</td>'
-        +'<td style="white-space:normal;font-size:12px">'+s[3]+'</td>'
-        +'<td class="num">'+(sh==null?'—':fint(sh))+'</td><td class="num">'+(amt==null?'—':fint(amt))+'</td></tr>';
+    var total = hasQ ? Math.round(q) : Math.floor(EGAL_BASE_VALUE/EGAL_BASE_PRICE);
+    var h='<div style="overflow-x:auto"><table class="tbl2"><thead><tr><th>المرحلة</th><th>النسبة</th><th>الشرط السعري</th><th>المبلغ المتوقع (جنيه)</th><th>الأسهم</th><th>ليه</th></tr></thead><tbody>';
+    var used=0, first=null;
+    STAGES.forEach(function(st,i){
+      var sh = (i===STAGES.length-1) ? (total-used) : Math.floor(total*st.pct);
+      used += sh;
+      var amt1 = sh*st.p1;
+      var amt = (st.p2!=null) ? (fint(amt1)+' – '+fint(sh*st.p2)) : fint(amt1);
+      if(i===0) first=amt1;
+      h+='<tr><td>'+st.name+'</td><td class="num">'+Math.round(st.pct*100)+'%</td>'
+        +'<td style="white-space:normal;font-size:12px">'+esc(st.cond)+'</td>'
+        +'<td class="num">'+amt+'</td><td class="num">'+fint(sh)+'</td>'
+        +'<td style="white-space:normal;font-size:12px">'+esc(st.why)+'</td></tr>';
     });
     h+='</tbody></table></div>';
-    h+='<p class="note">كل مرحلة تموّل شريحة شراء لما السعر يوصل مستواها. من غير عدد أسهم، المبالغ بتظهر «—».</p>';
-    h+='<div class="warn"><b>خطة الحماية:</b> لو أغلق تحت 285.32 جلستين ورا بعض، يتم تخفيض 50% من المركز قبل أي مرحلة تانية، والباقي وقف عند 275. المسافة من 291.50 لـ285.32 هي 2.1% بس.</div>';
+    h+='<p class="note">الأرقام على أساس مركز قيمته '+fint(EGAL_BASE_VALUE)+' جنيه بسعر '+f2(EGAL_BASE_PRICE)+' ('+fint(total)+' سهم، تقريب لأسهم صحيحة). لو كتبت عدد أسهمك فوق، الجدول كله بيتحسب على عددك.</p>';
+    h+='<p class="note"><b>التمويل:</b> أول 40% اللي بتتباع على السعر الحالي (≈'+fint(first)+' جنيه) هي اللي بتموّل أول شريحة شراء من توزيع الخمسة، مش آخر مرحلة.</p>';
+    h+='<div class="warn"><b>سيناريو مش توصية:</b> دي خطة سيناريو بمستويات معلنة، والقرار والتنفيذ لأحمد من وسيطه. المستوى 285.32 يبعد 2.1% تحت السعر الحالي.</div>';
     $('#exitout').innerHTML=h;
   }
   $('#egalqty').addEventListener('input', exitRender);
