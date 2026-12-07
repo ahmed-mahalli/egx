@@ -136,6 +136,15 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
 .stamp .smain{display:block;font-size:13.5px;font-weight:600;color:var(--txt)}
 .stamp .ssync{display:block;font-size:11px;color:var(--mut)}
 
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 2px}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--txt);font:inherit;font-size:13px;padding:7px 12px;border-radius:999px;cursor:pointer}
+.chip .cnum{color:var(--acc);font-weight:600}
+.chip.active{background:var(--acc);border-color:var(--acc);color:#06201d}
+.chip.active .cnum{color:#06201d}
+.chipnote{font-size:12px;color:var(--mut)}
+.toggle{display:flex;gap:8px;align-items:flex-start;margin:12px 0 6px;font-size:13px;color:var(--txt);cursor:pointer;line-height:1.5}
+.toggle input{margin-top:3px;width:16px;height:16px;accent-color:var(--acc)}
+
 </style>
 </head>
 <body>
@@ -147,7 +156,7 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <a href="#/portfolio">محفظتي</a>
       <a href="#/about">المنهجية</a>
     </nav>
-    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:18 ص</span></div>
+    <div class="stamp"><b class="smain">آخر إغلاق في البيانات: 6 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 7 ديسمبر 8:28 ص</span></div>
   </div>
 </header>
 
@@ -204,6 +213,11 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       </div>
     </div>
 
+    <div class="chips">
+      <button class="chip" id="chip-pur0" aria-pressed="false">بدون تطهير <span class="cnum" id="pur0count"></span></button>
+      <span class="chipnote" id="chipnote"></span>
+    </div>
+
     <div class="countbar"><span id="rescount"></span>
       <span class="sortwrap">ترتيب: <select id="sortsel"></select></span>
     </div>
@@ -221,6 +235,8 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       <div class="rules" id="rules"></div>
       <div id="portout"></div>
       <div id="portwarn"></div>
+      <label class="toggle"><input type="checkbox" id="alt-toggle"> بدون تطهير فقط — توزيع بديل من الأسهم اللي نسبة تطهيرها 0٪ (اختياري، مش بيغيّر التوزيع الأساسي)</label>
+      <div id="altout"></div>
       <h3 class="h3">خطة خروج الألمنيوم وتمويل مراحل الشراء</h3>
       <p class="note">نفس مستويات خطة التنويع المسلّمة. النسب على المركز الحالي، والمبالغ بتتحسب على عدد الأسهم اللي تكتبه.</p>
       <label class="capin">عدد أسهم الألمنيوم عندك (اختياري)<input type="number" id="egalqty" placeholder="—" inputmode="numeric"></label>
@@ -268,6 +284,16 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   }
   var byT = {}; D.forEach(function(r){ byT[r.t]=r; });
 
+  /* ---- بدون تطهير (نسبة التطهير = 0٪) ---- */
+  function purZero(r){ var v=String(r.pur==null?'':r.pur).replace('٪','').replace('%','').trim(); return v!=='' && parseFloat(v)===0; }
+  function gradeBucket(g){ if(g==='نقي')return 'نقي'; if(g==='شبه نقي')return 'شبه نقي'; if(g&&g.indexOf('مختلط')>-1)return 'مختلط'; return 'غير مصنف'; }
+  var ZP = D.filter(purZero);
+  (function(){
+    var c={}; ZP.forEach(function(r){ var k=gradeBucket(r.gr); c[k]=(c[k]||0)+1; });
+    var el=$('#pur0count'); if(el) el.textContent='('+ZP.length+')';
+    var n=$('#chipnote'); if(n) n.textContent = ZP.length ? ('منهم: نقي '+(c['نقي']||0)+' · شبه نقي '+(c['شبه نقي']||0)+' · مختلط '+(c['مختلط']||0)) : '';
+  })();
+
   /* ---------------- dashboard ---------------- */
   var withScore = D.filter(function(r){return r.sc!=null;});
   var avg = withScore.length? withScore.reduce(function(a,b){return a+b.sc;},0)/withScore.length : null;
@@ -313,12 +339,14 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       pmin:parseFloat($('#f-pmin').value), pmax:parseFloat($('#f-pmax').value),
       pe:parseFloat($('#f-pe').value), dy:parseFloat($('#f-dy').value),
       rmin:parseFloat($('#f-rmin').value), rmax:parseFloat($('#f-rmax').value),
-      score:parseFloat($('#f-score').value), q:($('#f-q').value||'').trim().toUpperCase() };
+      score:parseFloat($('#f-score').value), q:($('#f-q').value||'').trim().toUpperCase(),
+      pur0:$('#chip-pur0').classList.contains('active') };
   }
   function apply(){
     var f = readFilters();
     return D.filter(function(r){
       if(f.sec && r.s!==f.sec) return false;
+      if(f.pur0 && !purZero(r)) return false;
       if(f.grade==='pure' && !(r.gr==='نقي'||r.gr==='شبه نقي')) return false;
       if(f.grade==='mixed' && !(r.gr&&r.gr.indexOf('مختلط')>-1)) return false;
       if(!inLiq(r.to,f.liq)) return false;
@@ -401,9 +429,15 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   });
   $('#f-q').addEventListener('input', render);
   $('#sortsel').addEventListener('change', function(){ state.sort=this.value; state.dir=(this.value==='n'||this.value==='t')?1:-1; render(); });
+  $('#chip-pur0').addEventListener('click', function(){
+    var on = this.classList.toggle('active');
+    this.setAttribute('aria-pressed', on?'true':'false');
+    render();
+  });
   $('#fbtn').addEventListener('click', function(){ $('#fpanel').classList.toggle('open'); });
   $('#freset').addEventListener('click', function(){
     ['f-sector','f-grade','f-liq','f-trend','f-pmin','f-pmax','f-pe','f-dy','f-rmin','f-rmax','f-score','f-q'].forEach(function(id){ $('#'+id).value=''; });
+    $('#chip-pur0').classList.remove('active'); $('#chip-pur0').setAttribute('aria-pressed','false');
     render();
   });
 
@@ -561,9 +595,81 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
       +'<div class="kv"><span>لو نزل 20%</span><b class="dn">-'+fint(worst.real*0.2)+'</b></div>'
       +'<div class="kv"><span>لو نزل 35%</span><b class="dn">-'+fint(worst.real*0.35)+'</b></div>'
       +'<p class="note" style="margin:8px 0 0">حد 20% للسهم بيمنع أي مركز منفرد إنه يبقى خطر كبير.</p></div></div>';
+    altRender();
+  }
+  /* ---- توزيع بديل: بدون تطهير فقط ---- */
+  function altRender(){
+    var box=$('#altout'); if(!box) return;
+    var tog=$('#alt-toggle'); if(!tog || !tog.checked){ box.innerHTML=''; return; }
+    var capital=parseFloat($('#capital').value)||0;
+    var MINW=0.03;
+    var h='<h3 class="h3">توزيع بديل — بدون تطهير فقط</h3>';
+    if(!(capital>0)){ box.innerHTML=h+'<p class="note">اكتب رأس مال صحيح.</p>'; return; }
+    var all=D.filter(purZero);
+    var c={}; all.forEach(function(r){ var k=gradeBucket(r.gr); c[k]=(c[k]||0)+1; });
+    h+='<p class="note">'+all.length+' سهم نسبة تطهيرهم 0٪ (نقي '+(c['نقي']||0)+' · شبه نقي '+(c['شبه نقي']||0)+' · مختلط '+(c['مختلط']||0)+'). ده توزيع إضافي، والتوزيع الأساسي فوق زي ما هو.</p>';
+    if(all.length<MINN){
+      h+='<div class="warn"><b>عدد الأسهم أقل من 5:</b> فيه '+all.length+' سهم بس بدون تطهير، والقواعد بتطلب 5 على الأقل، فمفيش توزيع ممكن.</div>';
+      box.innerHTML=h; return;
+    }
+    var rej=[];
+    var cand=all.filter(function(r){
+      var why=null;
+      if(r.sc==null) why='بدون تقييم';
+      else if(!(r.p>0)) why='بدون سعر';
+      else if(r.cf) why='سعر متعارض ⚠';
+      else if(r.tst) why='سيولة قديمة ('+(r.tod||'—')+')';
+      else if(!(r.to>0)) why='بدون سيولة';
+      else if(Math.min(MAXW*capital, LIQCAP*r.to) < MINW*capital) why='سيولة أقل من الحد';
+      if(why){ rej.push(r.t+' ('+why+')'); return false; }
+      return true;
+    }).sort(function(a,b){ return b.sc-a.sc; });
+    h+='<p class="note">منهم <b>'+cand.length+'</b> سهم سيولتهم كافية لرأس المال ده ('+fint(capital)+' جنيه).</p>';
+    if(rej.length) h+='<p class="note">مش داخل التوزيع البديل: '+esc(rej.join(' · '))+'</p>';
+    if(cand.length<MINN){
+      h+='<div class="warn"><b>عدد الأسهم أقل من 5:</b> الأسهم بدون تطهير اللي سيولتهم كافية '+cand.length+' بس، والقواعد بتطلب 5 على الأقل، فمفيش توزيع مطابق للقواعد.</div>';
+      box.innerHTML=h; return;
+    }
+    var chosen=null, weights=null;
+    for(var n=MAXN;n>=MINN;n--){
+      if(cand.length<n) continue;
+      var picks=cand.slice(0,n);
+      if(feasible(picks,capital)){ chosen=picks; weights=allocate(picks,capital); break; }
+    }
+    var infeasible=false;
+    if(!chosen){ chosen=cand.slice(0,MINN); weights=allocate(chosen,capital); infeasible=true; }
+    for(var it=0; it<6 && chosen.length>MINN; it++){
+      var small=weights.some(function(w){ return w<MINW*capital; });
+      if(!small) break;
+      var keep=chosen.filter(function(r,i){ return weights[i]>=MINW*capital; });
+      var extra=cand.filter(function(r){ return keep.indexOf(r)<0; }).slice(0,Math.min(MAXN-keep.length,2));
+      var next=keep.concat(extra);
+      if(next.length===chosen.length) break;
+      chosen=next; weights=allocate(chosen,capital);
+    }
+    if(infeasible){
+      h+='<div class="warn"><b>السيولة مش كافية لـ'+fint(capital)+' جنيه:</b> بحد 20% من متوسط التداول اليومي وحد 20% للسهم، مفيش 5 أسهم بدون تطهير تستوعب المبلغ من غير كسر القواعد. اللي تحت أفضل محاولة، مش توزيع مطابق للقواعد.</div>';
+    }
+    var rows=chosen.map(function(r,i){ var amt=weights[i], sh=Math.floor(amt/(r.p||1)); return {r:r,w:weights[i]/capital*100,amt:amt,sh:sh,real:sh*(r.p||0)}; });
+    var invested=rows.reduce(function(a,b){return a+b.real;},0);
+    h+='<div style="overflow-x:auto"><table class="tbl2 alloc"><thead><tr><th>السهم</th><th class="hidesm">القطاع</th><th>الوزن</th><th>المبلغ</th><th>الأسهم</th><th>السبب</th></tr></thead><tbody>';
+    rows.forEach(function(x){
+      h+='<tr><td><a href="#/s/'+x.r.t+'">'+esc(x.r.n)+'<br><span class="mut" style="font-size:11px">'+x.r.t+'</span></a></td>'
+        +'<td class="hidesm">'+esc(x.r.s)+'</td><td class="num">'+f2(x.w,1)+'%</td>'
+        +'<td class="num">'+fint(x.real)+'</td><td class="num">'+fint(x.sh)+'</td>'
+        +'<td style="white-space:normal;font-size:12px">'+reason(x.r)+'</td></tr>';
+    });
+    h+='</tbody></table></div>';
+    h+='<p class="note">المستثمر: '+fint(invested)+' جنيه · نقد غير موزّع: '+fint(capital-invested)+' جنيه (تقريب لأسهم صحيحة).</p>';
+    if(!infeasible){
+      var smax=sectorMax(rows), wmax=Math.max.apply(null,rows.map(function(x){return x.w;}));
+      h+='<div class="ok">كل القواعد محققة: '+rows.length+' أسهم، أقصى وزن '+f2(wmax,1)+'%، أقصى قطاع '+f2(smax,1)+'%.</div>';
+    }
+    box.innerHTML=h;
   }
   window.__portRender = portRender;
   $('#capital').addEventListener('input', portRender);
+  $('#alt-toggle').addEventListener('change', altRender);
 
   /* ---------------- exit plan ---------------- */
   var STAGES=[
