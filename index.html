@@ -429,7 +429,10 @@ input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
   }
   function allocate(picks, capital){
     var cap = picks.map(function(r){ return Math.min(MAXW*capital, LIQCAP*(r.to||0)); });
-    var w = picks.map(function(){ return capital/picks.length; });
+    var base = Math.min.apply(null, picks.map(function(r){ return r.sc||0; })) - 8;
+    var raw = picks.map(function(r){ return Math.max(1, (r.sc||0) - base); });
+    var rawSum = raw.reduce(function(a,b){return a+b;},0);
+    var w = raw.map(function(x){ return capital*x/rawSum; });
     for(var it=0; it<200; it++){
       var over = w.map(function(x,i){ return Math.max(0, x-cap[i]); });
       var excess = over.reduce(function(a,b){return a+b;},0);
