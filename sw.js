@@ -1,8 +1,7 @@
 /* خدمة العمل بدون اتصال: الصفحة نفسها بتتجاب من الشبكة الأول (عشان بيانات اليوم توصل)،
    والملفات الثابتة بتتخزن وتتخدم من الكاش. */
 var CACHE = 'egx-v1';
-var ASSETS = ['./', './index.html', './manifest.webmanifest',
-  './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png'];
+var ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/icon.svg'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
