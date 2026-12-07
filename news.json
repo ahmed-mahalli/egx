@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-07T09:12:27+0200",
- "generated_label": "07/12/2026 09:12",
+ "generated": "2026-12-07T18:04:52+0200",
+ "generated_label": "07/12/2026 18:04",
  "source": "Google News RSS (ar, EG)",
  "source_note": "العنوان واسم الناشر والتاريخ زي ما هما من الخبر. الأخبار اللي هي قصة واحدة اتجمّعت في كارت واحد وكل ناشر جنبه رابطه. التصنيف تقريبي بكلمات مفتاحية.",
  "window_days": 30,
  "companies": 91,
  "refreshed_this_run": 0,
- "count": 171,
- "raw_count": 226,
+ "count": 170,
+ "raw_count": 225,
  "items": [
   {
    "t": "SPMD",
@@ -2796,22 +2796,6 @@
    ]
   },
   {
-   "t": "EGCH",
-   "cat": "company",
-   "title": "بقيمة 818 مليون دولار من أول 2026.. إيطاليا أكبر مستورد للصناعات الكيماوية المصرية - بوابة الأهرام",
-   "d": "2026-11-10",
-   "pub": "بوابة الأهرام",
-   "url": "https://gate.ahram.org.eg/daily/News/205767/136/1035171/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%A8%D9%82%D9%8A%D9%85%D8%A9--%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D8%A3%D9%88%D9%84---%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%B1%D8%AF-.aspx",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "بوابة الأهرام",
-     "u": "https://gate.ahram.org.eg/daily/News/205767/136/1035171/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%A8%D9%82%D9%8A%D9%85%D8%A9--%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D8%A3%D9%88%D9%84---%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%B1%D8%AF-.aspx",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "CAED",
    "cat": "company",
    "title": "القاهرة للخدمات التعليمية تقفز 7.46% وتقود ارتفاعات قطاع التعليم بالبورصة - جريدة المال",
@@ -2860,6 +2844,37 @@
     {
      "n": "Mubasher",
      "u": "https://www.mubasher.info/news/21585794/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%85%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D9%82%D9%81%D8%B2-262-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGCH",
+   "cat": "company",
+   "title": "818 مليون دولار صادرات الصناعات الكيماوية المصرية إلى إيطاليا خلال 9 أشهر - جريدة البورصة",
+   "d": "2026-11-09",
+   "pub": "جريدة البورصة",
+   "url": "https://alborsaanews.com/2026/11/09/2004996",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة البورصة",
+     "u": "https://alborsaanews.com/2026/11/09/2004996",
+     "via": "direct"
+    },
+    {
+     "n": "أموال الغد",
+     "u": "https://amwalalghad.com/2026/11/09/818-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A/",
+     "via": "direct"
+    },
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/2146041/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AC%D9%84/",
+     "via": "direct"
+    },
+    {
+     "n": "بوابة الأهرام",
+     "u": "https://gate.ahram.org.eg/daily/News/205767/136/1035171/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%A8%D9%82%D9%8A%D9%85%D8%A9--%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D8%A3%D9%88%D9%84---%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B3%D8%AA%D9%88%D8%B1%D8%AF-.aspx",
      "via": "direct"
     }
    ]
@@ -2950,32 +2965,6 @@
     {
      "n": "آراب فاينانس",
      "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D9%8B%D8%A7-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "EGCH",
-   "cat": "company",
-   "title": "333 مليون دولار صادرات الصناعات الكيماوية المصرية إلى فرنسا خلال 9 أشهر - جريدة البورصة",
-   "d": "2026-11-07",
-   "pub": "جريدة البورصة",
-   "url": "https://alborsaanews.com/2026/11/07/2004522",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة البورصة",
-     "u": "https://alborsaanews.com/2026/11/07/2004522",
-     "via": "direct"
-    },
-    {
-     "n": "أموال الغد",
-     "u": "https://amwalalghad.com/2026/11/09/818-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A/",
-     "via": "direct"
-    },
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2146041/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AC%D9%84/",
      "via": "direct"
     }
    ]
