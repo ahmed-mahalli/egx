@@ -1,7 +1,8 @@
-/* خدمة العمل بدون اتصال: الصفحة نفسها بتتجاب من الشبكة الأول (عشان بيانات اليوم توصل)،
+/* خدمة العمل بدون اتصال: الصفحة وملف الأخبار بيتجابوا من الشبكة الأول (عشان بيانات اليوم توصل)،
    والملفات الثابتة بتتخزن وتتخدم من الكاش. */
-var CACHE = 'egx-v1';
+var CACHE = 'egx-v2';
 var ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/icon.svg'];
+var DYNAMIC = ['./news.json'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
@@ -22,14 +23,18 @@ self.addEventListener('fetch', function (e) {
   if (url.origin !== self.location.origin) return;
 
   var isPage = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('index.html');
-  if (isPage) {
+  var isDynamic = DYNAMIC.some(function (u) { return url.pathname.endsWith(u.replace('./', '/')); });
+
+  if (isPage || isDynamic) {
     e.respondWith(
       fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        if (res && res.ok) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        }
         return res;
       }).catch(function () {
-        return caches.match(req).then(function (m) { return m || caches.match('./index.html'); });
+        return caches.match(req).then(function (m) { return m || (isPage ? caches.match('./index.html') : undefined); });
       })
     );
     return;
@@ -37,8 +42,10 @@ self.addEventListener('fetch', function (e) {
   e.respondWith(
     caches.match(req).then(function (m) {
       return m || fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        if (res && res.ok) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        }
         return res;
       });
     })
