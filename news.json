@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-08T19:32:19+0200",
- "generated_label": "08/12/2026 19:32",
+ "generated": "2026-12-09T11:35:30+0200",
+ "generated_label": "09/12/2026 11:35",
  "source": "Google News RSS (ar, EG)",
  "source_note": "العنوان واسم الناشر والتاريخ زي ما هما من الخبر. الأخبار اللي هي قصة واحدة اتجمّعت في كارت واحد وكل ناشر جنبه رابطه. التصنيف تقريبي بكلمات مفتاحية.",
  "window_days": 30,
  "companies": 91,
- "refreshed_this_run": 3,
- "count": 224,
- "raw_count": 271,
+ "refreshed_this_run": 1,
+ "count": 220,
+ "raw_count": 264,
  "items": [
   {
    "t": "RUBX",
@@ -3663,96 +3663,17 @@
    ]
   },
   {
-   "t": "MAAL",
-   "cat": "results",
-   "title": "مرسيليا المصرية الخليجية تُحقق 163.5 مليون جنيه أرباحًا مستقلة في 9 أشهر - جريدة حابي",
-   "d": "2026-11-09",
-   "pub": "جريدة حابي",
-   "url": "https://hapijournal.com/2026/11/09/%D9%85%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D9%8F%D8%AD%D9%82%D9%82-163-5-%D9%85%D9%84%D9%8A%D9%88/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة حابي",
-     "u": "https://hapijournal.com/2026/11/09/%D9%85%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D9%8F%D8%AD%D9%82%D9%82-163-5-%D9%85%D9%84%D9%8A%D9%88/",
-     "via": "direct"
-    },
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2145997/%D9%85%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D8%AD%D9%82%D9%82-163-5-%D9%85%D9%84%D9%8A%D9%88%D9%86/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MAAL",
-   "cat": "results",
-   "title": "مباشر | أرباح \"مرسيليا المصرية الخليجية\" تقفز 262% خلال 9 أشهر - Mubasher",
-   "d": "2026-11-09",
-   "pub": "Mubasher",
-   "url": "https://www.mubasher.info/news/21585794/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%85%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D9%82%D9%81%D8%B2-262-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "Mubasher",
-     "u": "https://www.mubasher.info/news/21585794/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D9%85%D8%B1%D8%B3%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D8%AA%D9%82%D9%81%D8%B2-262-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "EGCH",
    "cat": "company",
-   "title": "818 مليون دولار صادرات الصناعات الكيماوية المصرية إلى إيطاليا خلال 9 أشهر - جريدة البورصة",
+   "title": "صادرات الصناعات الكيماوية المصرية إلى إيطاليا تسجل 818 مليون دولار خلال 9 أشهر - جريدة المال",
    "d": "2026-11-09",
-   "pub": "جريدة البورصة",
-   "url": "https://alborsaanews.com/2026/11/09/2004996",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/2146041/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AC%D9%84/",
    "via": "direct",
    "pubs": [
-    {
-     "n": "جريدة البورصة",
-     "u": "https://alborsaanews.com/2026/11/09/2004996",
-     "via": "direct"
-    },
-    {
-     "n": "أموال الغد",
-     "u": "https://amwalalghad.com/2026/11/09/818-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A/",
-     "via": "direct"
-    },
     {
      "n": "جريدة المال",
      "u": "https://almalnews.com/2146041/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AC%D9%84/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "EEII",
-   "cat": "company",
-   "title": "العربية للصناعات الهندسية تقود صعود أسهم قطاع الخدمات والمنتجات الصناعية بالبورصة المصرية - جريدة المال",
-   "d": "2026-11-09",
-   "pub": "جريدة المال",
-   "url": "https://almalnews.com/2146084/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D8%AA%D9%82%D9%88%D8%AF-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A3%D8%B3%D9%87%D9%85-%D9%82%D8%B7%D8%A7%D8%B9/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2146084/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D8%AA%D9%82%D9%88%D8%AF-%D8%B5%D8%B9%D9%88%D8%AF-%D8%A3%D8%B3%D9%87%D9%85-%D9%82%D8%B7%D8%A7%D8%B9/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AXPH",
-   "cat": "dividends",
-   "title": "مباشر | البورصة تعلن نهاية حق وموعد توزيع كوبون \"الإسكندرية للأدوية\" - Mubasher",
-   "d": "2026-11-09",
-   "pub": "Mubasher",
-   "url": "https://www.mubasher.info/news/21585905/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AD%D9%82-%D9%88%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "Mubasher",
-     "u": "https://www.mubasher.info/news/21585905/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AD%D9%82-%D9%88%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9",
      "via": "direct"
     }
    ]
@@ -3774,4 +3695,4 @@
    ]
   }
  ]
-    }
+}
