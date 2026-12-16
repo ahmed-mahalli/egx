@@ -207,7 +207,7 @@ def merge_stories(rows):
 
 
 def main():
-    max_fetch = MAX_FETCH
+    max_fetch = None
     if '--max' in sys.argv:
         max_fetch = int(sys.argv[sys.argv.index('--max') + 1])
     companies = json.load(open(os.path.join(BASE, 'compliant91.json'), encoding='utf-8'))
@@ -218,6 +218,8 @@ def main():
             continue
         seen.add(t)
         comps.append({'ticker': t, 'name': c.get('name') or t})
+    if max_fetch is None:
+        max_fetch = len(comps)   # default: refresh every stock, so a cold cache fills in one run
 
     cache = {}
     if os.path.exists(CACHE):
