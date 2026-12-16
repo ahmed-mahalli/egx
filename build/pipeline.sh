@@ -803,6 +803,12 @@ h = re.sub(r"var LAST = '[^']*';", "var LAST = '__LAST__';", h)
 h = re.sub(r"DATADATE = '[^']*'", "DATADATE = '__DATADATE__'", h)
 h = re.sub(r'آخر إغلاق في البيانات: [^<]+', 'آخر إغلاق في البيانات: __DATADATE__', h, count=1)
 h = re.sub(r'آخر مزامنة: [^<]+', 'آخر مزامنة: __SYNC__', h, count=1)
+OLD_CARD = '+\'<div class="d">إغلاق \'+esc(r.pd||\'—\')+\' · \'+esc(r.ps||\'—\')+\'</div></div>\''
+BADGE = ' <span class="b b-m" style="font-size:10px">سعر قديم</span>'
+NEW_CARD = OLD_CARD.replace("'+' \u00b7 '", "'+(r.pd&&r.pd!=DATADATE?' <span class=b-m style=font-size:10px>سعر قديم</span>':'')+' \u00b7 '", 1)
+if OLD_CARD in h:
+    h = h.replace(OLD_CARD, NEW_CARD, 1)
+print('stale badge', 'ok' if NEW_CARD in h else 'MISSING')
 open('/downloads/egx/index.template.html', 'w', encoding='utf-8').write(h)
 print('template ok', {p: h.count(p) for p in ('__DATA__','__LAST__','__DATADATE__','__SYNC__')})
 PY
