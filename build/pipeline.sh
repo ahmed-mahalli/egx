@@ -754,6 +754,33 @@ fetch('https://ahmed-mahalli.github.io/mahalli/hub/prices.json',{cache:'no-store
  })
  .catch(function(){});
 </script></body></html>'''
+# ---- ملخص المحفظة في أول الشاشة (خاص بأحمد، مش بينشر على أي لينك) ----
+_prevs = [x.get('prev') for x in _pos]
+_day_html = ''
+if all(isinstance(p, (int, float)) and p and p > 0 for p in _prevs):
+    _day = sum(x['units'] * (x['last'] - x['prev']) for x in _pos)
+    _pv = tm - _day
+    _pct = (_day / _pv * 100) if _pv else 0
+    _col = '#ff6b6b' if _day < 0 else '#3ddc97'
+    _day_html = ('<div style="font-size:12px;color:#8d9aa8">حركة اليوم</div>'
+                 '<div style="font-size:15px;font-weight:700;color:%s;margin:2px 0 14px">%s جنيه · %s%%</div>'
+                 % (_col, b(f(_day)), ('%+.2f' % _pct)))
+_egal = D.get('EGAL', {}).get('p')
+_egal_txt = b(f(_egal)) if _egal else '—'
+_sum = ('<section class="card" id="sum" style="padding:14px">'
+        '<div style="font-size:12px;color:#8d9aa8;margin-bottom:12px">ملخص المحفظة — %s</div>'
+        '<div style="font-size:12px;color:#8d9aa8">قيمة المحفظة</div>'
+        '<div style="font-size:21px;font-weight:700;color:#e8eef5;margin:2px 0 12px">%s جنيه</div>'
+        '%s'
+        '<div style="border-top:1px solid #233040;padding-top:11px;margin-bottom:12px">'
+        '<div style="font-size:12.5px;color:#8d9aa8;margin-bottom:3px">خطة ٤٠/٣٠/٣٠ — خروج الألومنيوم</div>'
+        '<div style="font-size:12.5px;font-weight:700;color:#3ddc97;margin-bottom:5px">منفّذة ١٠٠٪ — مفيش مركز ألومنيوم مفتوح</div>'
+        '<div style="font-size:11.5px;color:#8d9aa8;line-height:1.9">٤٠٪ فورًا · ٣٠٪ ارتداد ٣٠٥–٣١٥<br>٣٠٪ حماية تحت ٢٨٥</div></div>'
+        '<div style="font-size:12.5px;color:#8d9aa8;margin-bottom:3px">متابعة سعر الألومنيوم</div>'
+        '<div style="font-size:12px;color:#e8eef5;line-height:1.8">EGAL %s — تحت مستوى الحماية ٢٨٥ اللي كان في الخطة. '
+        'مادام مفيش مركز مفتوح، دي متابعة سعرية مش تنبيه بيع: مفيش حاجة تتنفّذ.</div>'
+        '</section>') % (AD_AR, b(f(tm)), _day_html, _egal_txt)
+html = html.replace('<section class="card tot" id="tot"></section>', _sum + '<section class="card tot" id="tot"></section>', 1)
 html = html.replace('__DATA__', DATA_JS).replace('__TP__', repr(round(tp, 2)))
 open('/downloads/egx-private/dashboard.html', 'w', encoding='utf-8').write(html)
 print('bytes', len(html.encode('utf-8')), 'items', len(items))
