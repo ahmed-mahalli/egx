@@ -272,7 +272,7 @@ img,svg,table{max-width:100%}
       <img class="logo" src="assets/icon.svg" alt="">
       <span>
         <span class="brand">أسهم البورصة المصرية</span>
-        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 16 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 17 ديسمبر 7:55 م</span><span class="ssync" id="yhnote" style="display:block">ياهو وقف 15 رمز من ١٧ ديسمبر — أسعارهم من مصدر بديل بدون مؤشرات فنية، ومش داخلة في الترتيب</span></span>
+        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 16 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 17 ديسمبر 8:03 م</span><span class="ssync" id="yhnote" style="display:block">ياهو وقف 15 رمز من ١٧ ديسمبر — أسعارهم من مصدر بديل بدون مؤشرات فنية، ومش داخلة في الترتيب</span></span>
       </span>
     </a>
     <nav class="tabs">
@@ -523,6 +523,8 @@ img,svg,table{max-width:100%}
         + '<div class="score"><b>'+(r.sc==null?'—':f2(r.sc,0))+'</b><span>تقييم</span></div></div>'
         + '<div class="crow">'
         + '<div>السعر <b class="'+c+'">'+(r.p==null?'—':f2(r.p))+'</b></div>'
+        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':'')
+        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
         + '<div class="'+c+'">'+sgn(r.c)+'</div>'
         + '<div>P/E <b>'+f2(r.pe,1)+'</b></div>'
         + '<div>عائد <b>'+(r.dy==null?'—':num(f2(r.dy,2)+'%'))+'</b></div>'
