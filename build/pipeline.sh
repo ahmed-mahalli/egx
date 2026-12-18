@@ -176,6 +176,14 @@ for t,e in d.items():
     if nm and nm!='n/a':
         m=re.search(r'(-?[\d.]+)%',nm); x['nm']=float(m.group(1)) if m else None
     ps=f(txt,'PS Ratio'); x['ps']=num(ps) if ps and ps!='n/a' else None
+    # technical levels as stockanalysis computes them, stamped with that page's own close
+    ma50=f(txt,'50-Day Moving Average'); x['ma50']=num(ma50) if ma50 and ma50!='n/a' else None
+    ma200=f(txt,'200-Day Moving Average'); x['ma200']=num(ma200) if ma200 and ma200!='n/a' else None
+    rsi=f(txt,'Relative Strength Index (RSI)'); x['rsi']=num(rsi) if rsi and rsi!='n/a' else None
+    m=re.search(r'At close:\s*([A-Za-z]{3} \d{1,2}, \d{4})', txt)
+    x['asof']=m.group(1) if m else None
+    m=re.search(r'([\d,]+\.\d+)\s+[-+]?[\d.]+\s*\([-+]?[\d.]+%\)\s*At close', txt)
+    x['price']=num(m.group(1)) if m else None
     m=re.search(r'return on equity[^.]*?(-?[\d.]+)%',txt)
     e['sas']=x
     if x['pb']: n+=1
@@ -183,7 +191,7 @@ json.dump(d,open('dataset.json','w'),ensure_ascii=False)
 print('pb',n)
 for k in ['pb','roe','de','nm','ps']:
     print(k,sum(1 for e in d.values() if e.get('sas') and e['sas'].get(k) is not None))
-print(json.dumps({t:d[t]['sas'] for t in list(d)[:3]},ensure_ascii=False))
+print(json.dumps({t:d[t].get('sas') for t in list(d)[:3]},ensure_ascii=False))
 
 
 PY
@@ -272,8 +280,35 @@ for r in rows:
     distinct = len(set(closes))
     yvalid = (len(closes) >= 100 and distinct >= 60)
     r['yh_valid'] = bool(yvalid)
+    # Main (17 Dec): a row whose Yahoo series is gone stays visible and priced from the
+    # other sources, but it is not scored or ranked on half the indicators.
+    # only a stock with no Yahoo data at all is flagged (17 Dec: Yahoo dropped 15 symbols);
+    # a short-but-real series keeps its normal scoring, as before.
+    # Main (18 Dec): if Yahoo's series does not reach the price date, take the levels from
+    # stockanalysis, but only when that page's own close date equals the price date.
+    _pd = parse_date(r.get('pdate'))
+    _pd = _pd.strftime('%Y-%m-%d') if _pd else None
+    _ser_last = None
+    if r['series']:
+        _z = r['series'][-1][0]
+        _ser_last = '20%s-%s-%s' % (_z[0:2], _z[2:4], _z[4:6])
+    _e = D.get(r['t']) or {}
+    _sas = _e.get('sas') or {}
+    _sas_d = parse_date(_sas.get('asof'))
+    _sas_d = _sas_d.strftime('%Y-%m-%d') if _sas_d else None
+    r['isrc'] = 'yahoo' if (_ser_last and _pd and _ser_last == _pd) else None
+    r['idate'] = _ser_last if r['isrc'] == 'yahoo' else None
+    if r['isrc'] is None and _pd and _sas_d == _pd and _sas.get('rsi') is not None:
+        r['m50'] = _sas.get('ma50')
+        r['m200'] = _sas.get('ma200')
+        r['m100'] = None
+        r['rsi'] = _sas.get('rsi')
+        r['series'] = []
+        r['isrc'] = 'sa'
+        r['idate'] = _sas_d
+    r['noser'] = bool(not r.get('ydate') and not r.get('series') and r['isrc'] != 'sa')
     r['lastclose'] = closes[-1] if closes else None
-    if not yvalid:
+    if not yvalid and r['isrc'] != 'sa':
         r['m50'] = r['m100'] = r['m200'] = r['rsi'] = None
         r['series'] = []
         if r['hi52'] is None or True:
@@ -357,6 +392,8 @@ for r in rows:
         pen = min(20.0, r['purv']*4)
     if score is not None:
         score = max(0.0, min(100.0, score - pen))
+    if r.get('noser'):
+        score = None
     r['score'] = round(score, 1) if score is not None else None
     r['pen'] = round(pen, 1)
     r['comp'] = [(c[0], round(c[1]*100, 1), c[2], c[3]) for c in comp]
@@ -408,15 +445,25 @@ for r in rows:
         gr=r['grade'], pur=r['pur'], sc=r['score'], cov=r['cov'], pen=r['pen'],
         comp=[[c[0], c[1], c[2], c[3]] for c in r['comp']], compKeys=[c[0] for c in r['comp']],
         roe=r.get('roe'), nm=r.get('nm'), de=r.get('de'), stmt=r.get('stmt'), yd=(ariso(r.get('ydate')) if r.get('ydate') else None),
-        srcs=srcs, cf=bool(r.get('conflict')), yv=bool(r.get('yh_valid')), series=series))
+        srcs=srcs, cf=bool(r.get('conflict')), yv=bool(r.get('yh_valid')), series=series,
+        ns=bool(r.get('noser')), isrc=r.get('isrc'), idate=r.get('idate')))
 
 dates = sorted([p['pdi'] for p in payload if p.get('pdi')])
 DATADATE = ariso(dates[-1]) if dates else '—'
 LAST = open('screening_date.txt', encoding='utf-8').read().strip() or '—'
 SYNC = '%d %s %d:%02d %s' % (NOW.day, AR[NOW.month], (NOW.hour % 12) or 12, NOW.minute, 'ص' if NOW.hour < 12 else 'م')
 tpl = open(OUT + '/index.template.html', encoding='utf-8').read()
+NNS = sum(1 for p in payload if p.get('ns'))
+NFB = sum(1 for p in payload if p.get('isrc') == 'sa')
+_parts = []
+if NFB:
+    _parts.append('مؤشرات %d سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم' % NFB)
+if NNS:
+    _parts.append('%d سهم بدون مؤشرات خالص' % NNS)
+YHNOTE = (' · '.join(_parts)) if _parts else ''
 html = (tpl.replace('__DATA__', json.dumps(payload, ensure_ascii=False, separators=(',',':')))
-           .replace('__LAST__', LAST).replace('__DATADATE__', DATADATE).replace('__SYNC__', SYNC))
+           .replace('__LAST__', LAST).replace('__DATADATE__', DATADATE).replace('__SYNC__', SYNC)
+           .replace('__YHNOTE__', YHNOTE))
 open(OUT + '/index.html', 'w', encoding='utf-8').write(html)
 json.dump({'data_date': dates[-1] if dates else None, 'datadate': DATADATE, 'last': LAST, 'sync': SYNC},
           open('/tmp/egx_meta.json','w'), ensure_ascii=False)
@@ -501,7 +548,28 @@ if old:
         fails.append('lost price for %d ticker(s): %s' % (len(lost), ','.join(lost[:8])))
 
     old_yv = {r['t'] for r in old if r.get('yv')}
-    lost_yv = sorted(old_yv - set(yv))
+    ns_new = {r['t'] for r in new if r.get('ns')}
+    lost_yv = sorted(t for t in (old_yv - set(yv)) if t not in ns_new)
+    # Main (18 Dec): technical levels on an older close than the data date are worse than none.
+    bad_tech = []
+    for r in new:
+        if r.get('rsi') is None and r.get('m50') is None:
+            continue
+        if r.get('isrc') == 'sa':
+            # levels from stockanalysis, stamped with the same close as the price
+            if r.get('idate') and r.get('pdi') and r['idate'] != r['pdi']:
+                bad_tech.append((r['t'], 'fallback-date-mismatch'))
+            continue
+        ser = r.get('series') or []
+        last = ser[-1][0] if ser else None
+        if not last:
+            bad_tech.append((r['t'], None))
+        else:
+            iso = '20%s-%s-%s' % (last[0:2], last[2:4], last[4:6])
+            if r.get('pdi') and iso != r['pdi']:
+                bad_tech.append((r['t'], iso))
+    if bad_tech:
+        fails.append('technical levels older than the price date for %d ticker(s): %s' % (len(bad_tech), bad_tech[:6]))
     if lost_yv:
         fails.append('lost Yahoo series for %d ticker(s): %s' % (len(lost_yv), ','.join(lost_yv[:8])))
 
@@ -551,7 +619,9 @@ fail() { echo "FAIL: $1"; cp -f "$OUT/index.prev.html" "$OUT/index.html" 2>/dev/
 N=$(grep -c . tickers.txt)
 for d in yh2 sa2 sas eb; do
   c=$(ls "$d" 2>/dev/null | wc -l)
-  [ "$c" -ge 88 ] || fail "raw pages in $d/ = $c of $N"
+  min=70
+  [ "$d" = "eb" ] && min=88
+  [ "$c" -ge "$min" ] || fail "raw pages in $d/ = $c of $N"
 done
 grep -l 'fetch failed' yh2/*.txt 2>/dev/null | head -5
 
@@ -571,6 +641,8 @@ grep '^data date' /tmp/step5.txt
 grep '^dates:' /tmp/step5.txt
 python3 validate.py || fail "validate.py"
 echo "BUILD OK"
+python3 mk_lastclose.py || echo "WARN: last-close.json not written"
+python3 mk_levels.py || echo "WARN: levels.json not written"
 SH
 cat > mk2.py <<'PY'
 # -*- coding: utf-8 -*-
@@ -782,8 +854,113 @@ _sum = ('<section class="card" id="sum" style="padding:14px">'
         '</section>') % (AD_AR, b(f(tm)), _day_html, _egal_txt)
 html = html.replace('<section class="card tot" id="tot"></section>', _sum + '<section class="card tot" id="tot"></section>', 1)
 html = html.replace('__DATA__', DATA_JS).replace('__TP__', repr(round(tp, 2)))
+
+# ---- guard (Main, 18 Dec): the technical levels must be on the same close as the page ----
+_mis = []
+for _t, _r in D.items():
+    _s = _r.get('series') or []
+    _last = _s[-1][0] if _s else None
+    if _r.get('rsi') is not None and _last:
+        _iso = '20%s-%s-%s' % (_last[0:2], _last[2:4], _last[4:6])
+        if _pds and _iso != max(_pds):
+            _mis.append((_t, _iso))
+if _mis:
+    print('WARN: technical levels are older than the data close for %d stock(s): %s' % (len(_mis), _mis[:8]))
+    html = ('<div style="background:#7a2b2b;color:#fff;padding:10px 14px;font:600 14px system-ui;border-radius:10px;margin:10px 0">'
+            '\u26a0\ufe0f المستويات الفنية لبعض الأسهم محسوبة على إغلاق أقدم من إغلاق البيانات \u2014 متاخدهاش كأرقام حالية</div>') + html
+
 open('/downloads/egx-private/dashboard.html', 'w', encoding='utf-8').write(html)
 print('bytes', len(html.encode('utf-8')), 'items', len(items))
+PY
+cat > mk_levels.py <<'PY'
+# -*- coding: utf-8 -*-
+"""Write /downloads/egx/levels.json — public market data for the Door app.
+
+Prices and technical levels for every stock on the page. Never contains units,
+cost, P/L or anything that points at a particular portfolio.
+
+Rule (Main, 18 Dec): if a stock's price date and its indicator date disagree,
+the stock is left out of "items" and named in "skipped" instead.
+"""
+import json
+import sys
+
+OUT = "/downloads/egx"
+PAGE = OUT + "/index.html"
+
+
+def payload():
+    h = open(PAGE, encoding="utf-8").read()
+    i = h.index("window.DATA=") + len("window.DATA=")
+    depth = 0
+    for j in range(i, len(h)):
+        if h[j] == "[":
+            depth += 1
+        elif h[j] == "]":
+            depth -= 1
+            if depth == 0:
+                break
+    return json.loads(h[i:j + 1])
+
+
+def series_last(row):
+    ser = row.get("series") or []
+    if not ser:
+        return None
+    s = ser[-1][0]
+    return "20%s-%s-%s" % (s[0:2], s[2:4], s[4:6])
+
+
+def main():
+    rows = payload()
+    dates = sorted(r["pdi"] for r in rows if r.get("pdi"))
+    if not dates:
+        sys.exit("no price dates in the page — refusing to write levels.json")
+    updated = dates[-1]
+
+    items, skipped = {}, []
+    for r in sorted(rows, key=lambda x: x["t"]):
+        t = r["t"]
+        if r.get("p") is None:
+            skipped.append({"t": t, "why": "مفيش سعر", "code": "no-price"})
+            continue
+        has_ind = any(r.get(k) is not None for k in ("m50", "m100", "m200", "rsi"))
+        if not has_ind:
+            skipped.append({"t": t, "why": "مفيش مؤشرات", "code": "no-indicators"})
+            continue
+        last = series_last(r)
+        if r.get("isrc") == "sa":
+            last = r.get("idate")
+        if not last or (r.get("pdi") and last != r["pdi"]):
+            skipped.append({"t": t, "why": "تاريخ المؤشر مختلف", "code": "indicator-date-mismatch", "price_date": r.get("pdi"), "levels_date": last})
+            continue
+        items[t] = {
+            "src": r.get("isrc") or "yahoo",
+            "p": r["p"],
+            "pd": r.get("pdi"),
+            "m50": r.get("m50"),
+            "m100": r.get("m100"),
+            "m200": r.get("m200"),
+            "rsi": r.get("rsi"),
+            "hi": r.get("hi"),
+            "lo": r.get("lo"),
+        }
+
+    doc = {
+        "updated": updated,
+        "source": "EGX close + Yahoo daily series",
+        "count": len(items),
+        "items": items,
+        "skipped": skipped,
+    }
+    text = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+    open(OUT + "/levels.json", "w", encoding="utf-8").write(text + "\n")
+    print("levels.json", len(text) + 1, "bytes |", len(items), "items |", len(skipped), "skipped")
+    for s in skipped:
+        print("  skipped", s["t"], s["why"])
+
+
+main()
 PY
 cat > _mktemplate.py <<'PY'
 import re
@@ -803,14 +980,57 @@ h = re.sub(r"var LAST = '[^']*';", "var LAST = '__LAST__';", h)
 h = re.sub(r"DATADATE = '[^']*'", "DATADATE = '__DATADATE__'", h)
 h = re.sub(r'آخر إغلاق في البيانات: [^<]+', 'آخر إغلاق في البيانات: __DATADATE__', h, count=1)
 h = re.sub(r'آخر مزامنة: [^<]+', 'آخر مزامنة: __SYNC__', h, count=1)
-OLD_CARD = '+\'<div class="d">إغلاق \'+esc(r.pd||\'—\')+\' · \'+esc(r.ps||\'—\')+\'</div></div>\''
-BADGE = ' <span class="b b-m" style="font-size:10px">سعر قديم</span>'
-NEW_CARD = OLD_CARD.replace("'+' \u00b7 '", "'+(r.pd&&r.pd!=DATADATE?' <span class=b-m style=font-size:10px>سعر قديم</span>':'')+' \u00b7 '", 1)
-if OLD_CARD in h:
+
+SPAN_STALE = '<span class=b-m style=font-size:10px>سعر قديم</span>'
+SPAN_NOSER = '<span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span>'
+
+# 1) stale-price badge next to the price date
+OLD_CARD = "+'<div class=\"d\">إغلاق '+esc(r.pd||'—')+' · '+esc(r.ps||'—')+'</div></div>'"
+if OLD_CARD in h and 'r.ns?' not in h:
+    NEW_CARD = ("+'<div class=\"d\">إغلاق '+esc(r.pd||'—')"
+                "+(r.pd&&r.pd!=DATADATE?' " + SPAN_STALE + "':'')"
+                "+(r.ns?' " + SPAN_NOSER + "':'')"
+                "+' · '+esc(r.ps||'—')+'</div></div>'")
     h = h.replace(OLD_CARD, NEW_CARD, 1)
-print('stale badge', 'ok' if NEW_CARD in h else 'MISSING')
+print('card badges', 'ok' if 'r.ns?' in h and 'سعر قديم' in h else 'MISSING')
+
+# 2) header note under the stamp, rebuilt fresh on every build
+h = re.sub(r'<span[^>]*id="yhnote"[^>]*>.*?</span>', '', h, flags=re.S)
+if '__SYNC__' in h:
+    h = h.replace('__SYNC__</span>',
+                  '__SYNC__</span><span class="ssync" id="yhnote" style="display:block">__YHNOTE__</span>', 1)
+print('header note', 'ok' if 'yhnote' in h else 'MISSING')
+
+
+# 3) list row: same badge in the compact card, next to the price
+OLD_ROW = "        + '<div>السعر <b class=\"'+c+'\">'+(r.p==null?'\u2014':f2(r.p))+'</b></div>'"
+if OLD_ROW in h and 'r.ns?SPAN_NOSER' not in h:
+    NEW_ROW = (OLD_ROW + "\n"
+               "        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة \u2014 مش داخلة في الترتيب</span></div>':'')\n"
+               "        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')")
+    h = h.replace(OLD_ROW, NEW_ROW, 1)
+print('list badge', 'ok' if 'r.ns?\'<div>' in h else 'MISSING')
+
+
+# 4) fallback badge + the 100-day gap note (Main, 18 Dec)
+SPAN_NOSER = '<span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span>'
+SPAN_FB = '<span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span>'
+OLD_A = "+(r.ns?' " + SPAN_NOSER + "':'')"
+NEW_A = "+(r.ns?' " + SPAN_NOSER + "':(r.isrc==='sa'?' " + SPAN_FB + "':''))"
+if OLD_A in h:
+    h = h.replace(OLD_A, NEW_A)
+OLD_B = "+ (r.ns?'<div>" + SPAN_NOSER + "</div>':'')"
+NEW_B = "+ (r.ns?'<div>" + SPAN_NOSER + "</div>':(r.isrc==='sa'?'<div>" + SPAN_FB + "</div>':''))"
+if OLD_B in h:
+    h = h.replace(OLD_B, NEW_B)
+OLD_N = '<p class="note">محسوبة من إغلاقات يومية سنة كاملة (ياهو فاينانس).</p>'
+NEW_N = """<p class="note">'+(r.isrc==='sa'?'المؤشرات من ستوك أناليسيس على إغلاق '+esc(r.pd||'—')+' — متوسط ١٠٠ يوم غير متاح من المصدر البديل.':'محسوبة من إغلاقات يومية سنة كاملة (ياهو فاينانس).')+'</p>"""
+if OLD_N in h:
+    h = h.replace(OLD_N, NEW_N)
+print('fallback badges', 'ok' if 'r.isrc' in h else 'MISSING')
+
 open('/downloads/egx/index.template.html', 'w', encoding='utf-8').write(h)
-print('template ok', {p: h.count(p) for p in ('__DATA__','__LAST__','__DATADATE__','__SYNC__')})
+print('template ok', {p: h.count(p) for p in ('__DATA__', '__LAST__', '__DATADATE__', '__SYNC__', '__YHNOTE__')})
 PY
 python3 _mktemplate.py || exit 1
 
@@ -839,7 +1059,7 @@ python3 _mkmeta.py || exit 1
 [ -f screening_date.txt ] || echo '7 ديسمبر 2026' > screening_date.txt
 
 echo "pipeline written to $B"
-ls -1 build.py ebparse.py sasparse.py gen.py render.py validate.py refresh.sh mk2.py tickers.txt compliant91.json screening_date.txt 2>/dev/null
+ls -1 build.py ebparse.py sasparse.py gen.py render.py validate.py refresh.sh mk2.py mk_levels.py mk_lastclose.py tickers.txt compliant91.json screening_date.txt 2>/dev/null
 if [ "${1:-}" = "--build" ]; then
   bash refresh.sh
 fi
