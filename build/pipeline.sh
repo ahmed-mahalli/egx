@@ -239,6 +239,16 @@ def purpct(s):
     m = re.search(r'([\d.]+)', s.replace('٪',''))
     return float(m.group(1)) if m else None
 
+# Official Arabic names and sectors (Main, 19 Dec). Kasheif ships spelling errors,
+# so this fixed map wins over whatever it sends; unmapped entries pass through as-is.
+NF = {}
+try:
+    NF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names_fix.json'), encoding='utf-8'))
+except Exception:
+    NF = {}
+NAME_FIX = NF.get('names') or {}
+SECTOR_FIX = NF.get('sectors') or {}
+
 rows = []
 for t, e in D.items():
     sa, yh, eb = e.get('sa') or {}, e.get('yh') or {}, e.get('eb') or {}
@@ -255,7 +265,7 @@ for t, e in D.items():
     for d0, p0, s0, _, _ in cands:
         srcs[s0] = p0
     rows.append(dict(
-        t=t, n=e['name'].strip(), sec=(e.get('sector') or '').strip() or '—',
+        t=t, n=NAME_FIX.get(t, e['name']).strip(), sec=SECTOR_FIX.get((e.get('sector') or '').strip(), (e.get('sector') or '').strip()) or '—',
         price=price, psrc=psrc, pdate=pdate, pchg=pchg,
         pe=(sa.get('pe') if sa.get('pe') is not None else eb.get('pe')),
         pb=(e.get('sas') or {}).get('pb'),
