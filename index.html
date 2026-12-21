@@ -272,7 +272,7 @@ img,svg,table{max-width:100%}
       <img class="logo" src="assets/icon.svg" alt="">
       <span>
         <span class="brand">أسهم البورصة المصرية</span>
-        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 20 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 21 ديسمبر 7:45 ص</span><span class="ssync" id="yhnote" style="display:block">مؤشرات 78 سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم · 5 سهم بدون مؤشرات خالص</span></span>
+        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 20 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 21 ديسمبر 7:57 ص</span><span class="ssync" id="yhnote" style="display:block">مؤشرات 78 سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم · 5 سهم بدون مؤشرات خالص</span></span>
       </span>
     </a>
     <nav class="tabs">
@@ -531,6 +531,8 @@ img,svg,table{max-width:100%}
         + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
         + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
         + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
+        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
+        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
         + '<div class="'+c+'">'+sgn(r.c)+'</div>'
         + '<div>P/E <b>'+f2(r.pe,1)+'</b></div>'
         + '<div>عائد <b>'+(r.dy==null?'—':num(f2(r.dy,2)+'%'))+'</b></div>'
@@ -736,9 +738,20 @@ img,svg,table{max-width:100%}
   function dmy(s){ if(!s) return '—'; var p=String(s).split('-'); return p.length===3 ? (p[2]+'/'+p[1]+'/'+p[0]) : String(s); }
   function newsLoad(){
     if(NEWS||newsErr) return;
-    fetch('news.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-      .then(function(d){ NEWS=d; newsRender(); })
-      .catch(function(e){ newsErr=(e&&e.message)||'خطأ'; newsRender(); });
+    var files=['news-1.json','news-2.json'];
+    Promise.all(files.map(function(f){
+      return fetch(f,{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error(f+' HTTP '+r.status); return r.json(); });
+    })).then(function(ds){
+      var base={}; ds.forEach(function(d){ if(d && d.generated && (!base.generated || d.generated>base.generated)) base=d; });
+      var seen={}, items=[];
+      ds.forEach(function(d){ (d.items||[]).forEach(function(it){
+        var k=it.url||((it.t||'')+'|'+(it.title||'')+'|'+(it.d||''));
+        if(seen[k]) return; seen[k]=1; items.push(it);
+      }); });
+      items.sort(function(a,b){ return String(b.d||'').localeCompare(String(a.d||'')); });
+      NEWS={generated:base.generated, generated_label:base.generated_label, source:base.source, source_note:base.source_note, window_days:base.window_days, count:items.length, items:items};
+      newsRender();
+    }).catch(function(e){ newsErr=(e&&e.message)||'خطأ'; newsRender(); });
   }
   function newsWire(){
     if(newsWired) return; newsWired=true;
