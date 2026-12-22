@@ -54,10 +54,13 @@ def main():
             skipped.append({"t": t, "why": "مفيش مؤشرات", "code": "no-indicators"})
             continue
         last = series_last(r)
+        if r.get("isrc") == "sa":
+            last = r.get("idate")
         if not last or (r.get("pdi") and last != r["pdi"]):
             skipped.append({"t": t, "why": "تاريخ المؤشر مختلف", "code": "indicator-date-mismatch", "price_date": r.get("pdi"), "levels_date": last})
             continue
         items[t] = {
+            "src": r.get("isrc") or "yahoo",
             "p": r["p"],
             "pd": r.get("pdi"),
             "m50": r.get("m50"),
