@@ -272,7 +272,7 @@ img,svg,table{max-width:100%}
       <img class="logo" src="assets/icon.svg" alt="">
       <span>
         <span class="brand">أسهم البورصة المصرية</span>
-        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 22 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 23 ديسمبر 12:53 ص</span><span class="ssync" id="yhnote" style="display:block">مؤشرات 77 سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم · 6 سهم بدون مؤشرات خالص</span></span>
+        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 22 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 23 ديسمبر 1:05 ص</span><span class="ssync" id="yhnote" style="display:block">مؤشرات 77 سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم · 6 سهم بدون مؤشرات خالص</span></span>
       </span>
     </a>
     <nav class="tabs">
@@ -523,22 +523,6 @@ img,svg,table{max-width:100%}
         + '<div class="score"><b>'+(r.sc==null?'—':f2(r.sc,0))+'</b><span>تقييم</span></div></div>'
         + '<div class="crow">'
         + '<div>السعر <b class="'+c+'">'+(r.p==null?'—':f2(r.p))+'</b></div>'
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
-        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
-        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
         + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة — مش داخلة في الترتيب</span></div>':(r.isrc==='sa'?'<div><span class=b-m style=font-size:10px>مؤشرات من مصدر بديل — بدون ١٠٠ يوم، مش داخلة في الترتيب</span></div>':''))
         + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')
         + '<div class="'+c+'">'+sgn(r.c)+'</div>'
