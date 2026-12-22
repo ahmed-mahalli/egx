@@ -1080,7 +1080,7 @@ print('header note', 'ok' if 'yhnote' in h else 'MISSING')
 
 # 3) list row: same badge in the compact card, next to the price
 OLD_ROW = "        + '<div>السعر <b class=\"'+c+'\">'+(r.p==null?'\u2014':f2(r.p))+'</b></div>'"
-if OLD_ROW in h and 'r.ns?SPAN_NOSER' not in h:
+if OLD_ROW in h and 'r.pd&&r.pd!=DATADATE' not in h:
     NEW_ROW = (OLD_ROW + "\n"
                "        + (r.ns?'<div><span class=b-m style=font-size:10px>مؤشرات غير متاحة \u2014 مش داخلة في الترتيب</span></div>':'')\n"
                "        + (r.pd&&r.pd!=DATADATE?'<div class=m-d>'+esc(r.pd)+'</div>':'')")
