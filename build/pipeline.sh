@@ -250,6 +250,15 @@ NAME_FIX = NF.get('names') or {}
 SECTOR_FIX = NF.get('sectors') or {}
 
 rows = []
+SERIES_LOST = set()
+try:
+    for _ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'series_lost.txt'), encoding='utf-8'):
+        _p = _ln.split()
+        if _p and not _p[0].startswith('#'):
+            SERIES_LOST.add(_p[0])
+except Exception:
+    SERIES_LOST = set()
+
 for t, e in D.items():
     sa, yh, eb = e.get('sa') or {}, e.get('yh') or {}, e.get('eb') or {}
     cands = []
@@ -317,6 +326,12 @@ for r in rows:
         r['isrc'] = 'sa'
         r['idate'] = _sas_d
     r['noser'] = bool(not r.get('ydate') and not r.get('series') and r['isrc'] != 'sa')
+    if r['t'] in SERIES_LOST:
+        r['m50'] = r['m100'] = r['m200'] = r['rsi'] = None
+        r['series'] = []
+        r['isrc'] = None
+        r['idate'] = None
+        r['noser'] = True
     r['lastclose'] = closes[-1] if closes else None
     if not yvalid and r['isrc'] != 'sa':
         r['m50'] = r['m100'] = r['m200'] = r['rsi'] = None
@@ -654,6 +669,54 @@ echo "BUILD OK"
 python3 mk_lastclose.py || echo "WARN: last-close.json not written"
 python3 mk_levels.py || echo "WARN: levels.json not written"
 SH
+[ -f series_lost.txt ] || cat > series_lost.txt <<'EOF'
+# Tickers whose Yahoo series disappeared (Main, 21 Dec). Format: TICKER date-noted
+GTWL 2026-12-21
+EOF
+
+cat > mkpos.py <<'MKPOS'
+# -*- coding: utf-8 -*-
+"""Private portfolio snapshot: basis from positions.basis.json (never in the repo)."""
+import json
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASIS = os.path.join(BASE_DIR, 'positions.basis.json')
+PAGE = '/downloads/egx/index.html'
+OUT = os.path.join(BASE_DIR, 'positions.local.json')
+
+if not os.path.exists(BASIS):
+    raise SystemExit('missing %s - the holdings basis is private and never in the repo' % BASIS)
+
+basis = json.load(open(BASIS, encoding='utf-8'))
+h = open(PAGE, encoding='utf-8').read()
+i = h.index('window.DATA=') + len('window.DATA=')
+depth = 0
+for j in range(i, len(h)):
+    if h[j] == '[':
+        depth += 1
+    elif h[j] == ']':
+        depth -= 1
+        if depth == 0:
+            break
+rows = {r['t']: r for r in json.loads(h[i:j + 1])}
+
+out = []
+for b in basis:
+    t, units, avg, cost = b['t'], b['units'], b['avg'], b['cost']
+    r = rows.get(t) or {}
+    last = r.get('p')
+    if last is None:
+        raise SystemExit('no price for %s in the page' % t)
+    market = round(units * last, 2)
+    out.append({'t': t, 'units': units, 'avg': avg, 'cost': cost, 'last': last,
+                'prev': r.get('pdi'), 'market': market, 'pl': round(market - cost, 2)})
+    print(t, units, last, market, round(market - cost, 2))
+
+json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('market', round(sum(p['market'] for p in out), 2), 'cost', round(sum(p['cost'] for p in out), 2))
+MKPOS
+
 cat > mk2.py <<'PY'
 # -*- coding: utf-8 -*-
 # يبني داشبورد الأسهم المحلي (تاب «داشبورد الأسهم» جوه التطبيق)
@@ -711,7 +774,10 @@ for t, u, a, pv, mv, pl, lp in rows:
     yd = r['yd'].translate(AR)
     avgs = []
     for k, n in (('m50', '٥٠'), ('m100', '١٠٠'), ('m200', '٢٠٠')):
-        m = r[k]
+        m = r.get(k)
+        if m is None:
+            avgs.append("المتوسط %s يوم: — (مش متاح)" % n)
+            continue
         avgs.append("المتوسط %s يوم: %s، السعر %s" % (n, b(f(m)), "فوقه" if lp > m else "تحته"))
     rs = r['rsi']
     z = "تشبّع شراء (فوق ٧٠)" if rs >= 70 else "تشبّع بيع (تحت ٣٠)" if rs <= 30 else "محايد (٣٠–٧٠)"
