@@ -1,12 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the private portfolio snapshot from the published page.
-
-The holdings basis (units, average price, cost) is PRIVATE and never lives in this
-repo: keep it in /downloads/egx/build/positions.basis.json, shaped as
-  [{"t": "ETEL", "units": 600, "avg": 134.40057, "cost": 80640.34}, ...]
-This script reads that file plus the built index.html and writes positions.local.json
-next to it. Nothing here contains a number of its own.
-"""
+"""Private portfolio snapshot: basis from positions.basis.json (never in the repo)."""
 import json
 import os
 
@@ -16,7 +9,7 @@ PAGE = '/downloads/egx/index.html'
 OUT = os.path.join(BASE_DIR, 'positions.local.json')
 
 if not os.path.exists(BASIS):
-    raise SystemExit('missing %s — the holdings basis is private and never in the repo' % BASIS)
+    raise SystemExit('missing %s - the holdings basis is private and never in the repo' % BASIS)
 
 basis = json.load(open(BASIS, encoding='utf-8'))
 h = open(PAGE, encoding='utf-8').read()
