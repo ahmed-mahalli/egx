@@ -334,6 +334,16 @@ def main():
         'raw_count': len(rows),
         'items': items,
     }
+    half = (len(items) + 1) // 2
+    parts = [items[:half], items[half:]]
+    for n, part in enumerate(parts, 1):
+        pdoc = dict(doc)
+        pdoc['items'] = part
+        pdoc['count'] = len(part)
+        pdoc['part'] = n
+        pdoc['parts'] = 2
+        with open(os.path.join(ROOT, 'news-%d.json' % n), 'w', encoding='utf-8') as f:
+            json.dump(pdoc, f, ensure_ascii=False, indent=1)
     with open(os.path.join(ROOT, 'news.json'), 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
     per = {}
