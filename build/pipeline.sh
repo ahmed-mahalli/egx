@@ -8,12 +8,15 @@
 #   bash build/pipeline.sh            # write scripts + metadata only
 #   bash build/pipeline.sh --build    # ... and run refresh.sh
 #
+# Set EGX_DIR to build somewhere else (default /downloads/egx).
+#
 # Raw pages expected in build/{yh2,sa2,sas,eb}/<TICKER>.txt (fetch.sh pulls them
 # from the tools box). Nothing here contains personal data.
 # ============================================================================
 set -u
-B=/downloads/egx/build
-OUT=/downloads/egx
+EGX=${EGX_DIR:-/downloads/egx}
+B=$EGX/build
+OUT=$EGX
 mkdir -p "$B"
 cd "$B" || exit 1
 cat > build.py <<'PY'
@@ -635,8 +638,9 @@ cat > refresh.sh <<'SH'
 # Exit 0 = /downloads/egx/index.html is fresh and safe to publish.
 # Exit 1 = nothing to publish; the previous index.html is put back as it was.
 set -u
-B=/downloads/egx/build
-OUT=/downloads/egx
+EGX=${EGX_DIR:-/downloads/egx}
+B=$EGX/build
+OUT=$EGX
 cd "$B" || { echo "FAIL: build dir missing"; exit 1; }
 
 fail() { echo "FAIL: $1"; cp -f "$OUT/index.prev.html" "$OUT/index.html" 2>/dev/null; exit 1; }
@@ -1105,11 +1109,27 @@ if OLD_N in h:
     h = h.replace(OLD_N, NEW_N)
 print('fallback badges', 'ok' if 'r.isrc' in h else 'MISSING')
 
+# 4b) collapse duplicated badge/date lines left by older runs (keep the first pair only)
+lines = h.split('\n')
+out_lines = []
+seen_pair = False
+i = 0
+while i < len(lines):
+    if (lines[i].startswith("        + (r.ns?'<div>")
+            and i + 1 < len(lines) and lines[i + 1].startswith("        + (r.pd&&r.pd!=DATADATE?")):
+        if not seen_pair:
+            out_lines.append(lines[i]); out_lines.append(lines[i + 1]); seen_pair = True
+        i += 2
+        continue
+    out_lines.append(lines[i]); i += 1
+removed = len(lines) - len(out_lines)
+h = '\n'.join(out_lines)
+if removed:
+    print('dedup removed', removed, 'duplicate lines')
+
 open('/downloads/egx/index.template.html', 'w', encoding='utf-8').write(h)
 print('template ok', {p: h.count(p) for p in ('__DATA__', '__LAST__', '__DATADATE__', '__SYNC__', '__YHNOTE__')})
 PY
-python3 _mktemplate.py || exit 1
-
 cat > _mkmeta.py <<'PY'
 import json, re
 h = open('/downloads/egx/index.html', encoding='utf-8').read()
@@ -1131,8 +1151,18 @@ if not re.search(r'\S', open('screening_date.txt').read() if __import__('os').pa
     open('screening_date.txt', 'w', encoding='utf-8').write('7 ديسمبر 2026\n')
 print('meta ok', len(comp), 'tickers')
 PY
-python3 _mkmeta.py || exit 1
 [ -f screening_date.txt ] || echo '7 ديسمبر 2026' > screening_date.txt
+
+# --- paths: rewrite the default root inside the generated scripts if EGX_DIR differs
+case "$EGX" in
+  *'#'*|*'&'*) echo "FAIL: EGX_DIR must not contain # or &"; exit 1;;
+esac
+if [ "$EGX" != "/downloads/egx" ]; then
+  for f in "$B"/*.py; do sed -i "s#/downloads/egx#$EGX#g" "$f"; done
+  echo "paths rewritten to $EGX"
+fi
+python3 _mktemplate.py || exit 1
+python3 _mkmeta.py || exit 1
 
 echo "pipeline written to $B"
 ls -1 build.py ebparse.py sasparse.py gen.py render.py validate.py refresh.sh mk2.py mk_levels.py mk_lastclose.py tickers.txt compliant91.json screening_date.txt 2>/dev/null
