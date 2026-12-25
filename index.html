@@ -272,7 +272,7 @@ img,svg,table{max-width:100%}
       <img class="logo" src="assets/icon.svg" alt="">
       <span>
         <span class="brand">أسهم البورصة المصرية</span>
-        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 24 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 25 ديسمبر 8:41 ص</span><span class="ssync" id="yhnote" style="display:block">مؤشرات 77 سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم · 6 سهم بدون مؤشرات خالص</span></span>
+        <span class="stamp"><b class="smain">آخر إغلاق في البيانات: 24 ديسمبر 2026</b><span class="ssync">آخر مزامنة: 25 ديسمبر 8:48 ص</span><span class="ssync" id="yhnote" style="display:block">مؤشرات 77 سهم من ستوك أناليسيس على نفس إغلاق البيانات (سلسلة ياهو اليوم مش واصلة) — بدون متوسط ١٠٠ يوم · 6 سهم بدون مؤشرات خالص</span></span>
       </span>
     </a>
     <nav class="tabs">
@@ -542,7 +542,7 @@ img,svg,table{max-width:100%}
       return '<tr>'
         + '<td><a href="#/s/'+r.t+'">'+r.t+'</a></td>'
         + '<td>'+esc(r.n)+warnIcon(r)+'</td><td>'+esc(r.s)+'</td>'
-        + '<td>'+(r.p==null?'—':f2(r.p))+'</td>'
+        + '<td>'+(r.p==null?'—':f2(r.p))+(r.pd&&r.pdi&&r.pd!=DATADATE?'<span style="font-size:10px;color:#e3b44b;margin-inline-start:4px">'+r.pdi.slice(8,10)+'/'+r.pdi.slice(5,7)+'</span>':'')+'</td>'
         + '<td class="'+c+'">'+sgn(r.c)+'</td>'
         + '<td><b>'+(r.sc==null?'—':f2(r.sc,0))+'</b></td>'
         + '<td>'+f2(r.pe,1)+'</td><td>'+f2(r.pb,2)+'</td>'
