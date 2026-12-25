@@ -775,7 +775,19 @@ rows = sorted(P, key=lambda p: -p[4])
 items = []
 for t, u, a, pv, mv, pl, lp in rows:
     r = D[t]
-    yd = r['yd'].translate(AR)
+    _iso = None
+    if r.get('isrc') == 'sa' and r.get('idate'):
+        _iso = r['idate']
+    else:
+        _s = r.get('series') or []
+        if _s:
+            _x = _s[-1][0]
+            _iso = '20%s-%s-%s' % (_x[0:2], _x[2:4], _x[4:6])
+    if _iso:
+        _d2 = _dt.date.fromisoformat(_iso)
+        yd = '%s %s %s' % (str(_d2.day).translate(_tr), _m[_d2.month], str(_d2.year).translate(_tr))
+    else:
+        yd = r['yd'].translate(AR)
     avgs = []
     for k, n in (('m50', '٥٠'), ('m100', '١٠٠'), ('m200', '٢٠٠')):
         m = r.get(k)
@@ -786,10 +798,12 @@ for t, u, a, pv, mv, pl, lp in rows:
     rs = r['rsi']
     z = "تشبّع شراء (فوق ٧٠)" if rs >= 70 else "تشبّع بيع (تحت ٣٠)" if rs <= 30 else "محايد (٣٠–٧٠)"
     pos = (lp - r['lo']) / (r['hi'] - r['lo']) * 100
+    _stale = bool(_iso and _pds and _iso != max(_pds))
+    _ydb = ('<b style="color:#e3b44b">%s</b> \u2014 أقدم من إغلاق البيانات' % yd) if _stale else yd
     tech_html = ('<h3>مستويات فنية <small>(من إغلاق %s)</small></h3><ul>%s'
                  '<li>مؤشر القوة النسبية RSI(14) = %s، %s</li>'
                  '<li>أعلى ٥٢ أسبوع %s، أدنى %s، السعر في %s من النطاق</li></ul>'
-                 ) % (yd, "".join("<li>%s</li>" % x for x in avgs), b(f(rs, 1)), z,
+                 ) % (_ydb, "".join("<li>%s</li>" % x for x in avgs), b(f(rs, 1)), z,
                       b(f(r['hi'])), b(f(r['lo'])), b(f(pos, 0) + '%'))
     fund_rows = [("مكرر الربحية", b(f(r['pe'], 1))),
                  ("مضاعف الدفترية", b(f(r['pb'], 2))),
@@ -946,8 +960,12 @@ for _t, _r in D.items():
             _mis.append((_t, _iso))
 if _mis:
     print('WARN: technical levels are older than the data close for %d stock(s): %s' % (len(_mis), _mis[:8]))
-    html = ('<div style="background:#7a2b2b;color:#fff;padding:10px 14px;font:600 14px system-ui;border-radius:10px;margin:10px 0">'
-            '\u26a0\ufe0f المستويات الفنية لبعض الأسهم محسوبة على إغلاق أقدم من إغلاق البيانات \u2014 متاخدهاش كأرقام حالية</div>') + html
+    _posset = set(x[0] for x in P)
+    _mis = [x for x in _mis if x[0] in _posset]
+if _mis:
+    _names = '\u060c '.join('%s (%s)' % (t, iso[8:10] + '/' + iso[5:7].lstrip('0')) for t, iso in _mis[:8])
+    html = ('<div style="background:#1d2635;border:1px solid #3b4a63;color:#dfe7f3;padding:10px 14px;font:600 13px system-ui;border-radius:10px;margin:10px 0">'
+            'المستويات الفنية لبعض الأسهم محسوبة على إغلاق أقدم من إغلاق البيانات \u2014 التاريخ مكتوب جنب كل سهم: %s</div>' % _names) + html
 
 open('/downloads/egx-private/dashboard.html', 'w', encoding='utf-8').write(html)
 print('bytes', len(html.encode('utf-8')), 'items', len(items))
@@ -1126,6 +1144,15 @@ removed = len(lines) - len(out_lines)
 h = '\n'.join(out_lines)
 if removed:
     print('dedup removed', removed, 'duplicate lines')
+
+# 5) table row: show the price date next to the price when it is not the data close (Main, 25 Dec)
+OLD_TD = "        + '<td>'+(r.p==null?'\u2014':f2(r.p))+'</td>'"
+if OLD_TD in h and 'pdi.slice(8,10)' not in h:
+    NEW_TD = ("        + '<td>'+(r.p==null?'\u2014':f2(r.p))"
+              "+(r.pd&&r.pdi&&r.pd!=DATADATE?'<span style=\"font-size:10px;color:#e3b44b;margin-inline-start:4px\">'+r.pdi.slice(8,10)+'/'+r.pdi.slice(5,7)+'</span>':'')"
+              "+'</td>'")
+    h = h.replace(OLD_TD, NEW_TD, 1)
+print('price date badge', 'ok' if 'pdi.slice(8,10)' in h else 'MISSING')
 
 open('/downloads/egx/index.template.html', 'w', encoding='utf-8').write(h)
 print('template ok', {p: h.count(p) for p in ('__DATA__', '__LAST__', '__DATADATE__', '__SYNC__', '__YHNOTE__')})
