@@ -1,26 +1,548 @@
 {
- "generated": "2026-12-30T11:04:45+0200",
- "generated_label": "30/12/2026 11:04",
+ "generated": "2027-01-01T09:56:02+0200",
+ "generated_label": "01/01/2027 09:56",
  "source": "Google News RSS (ar, EG)",
  "source_note": "العنوان واسم الناشر والتاريخ زي ما هما من الخبر. الأخبار اللي هي قصة واحدة اتجمّعت في كارت واحد وكل ناشر جنبه رابطه. التصنيف تقريبي بكلمات مفتاحية.",
  "window_days": 30,
  "companies": 91,
- "refreshed_this_run": 2,
- "count": 141,
- "raw_count": 385,
+ "refreshed_this_run": 1,
+ "count": 152,
+ "raw_count": 410,
  "items": [
   {
-   "t": "UEFM",
+   "t": "SPMD",
    "cat": "company",
-   "title": "مطاحن مصر العليا تنظم ندوة التغذية الصحية وسلامة الغذاء - النيل 24",
-   "d": "2026-12-30",
-   "pub": "النيل 24",
-   "url": "https://elnile24.com/%D9%85%D8%B7%D8%A7%D8%AD%D9%86-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D9%86%D8%B8%D9%85-%D9%86%D8%AF%D9%88%D8%A9-%D8%A7%D9%84%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5/",
+   "title": "شركة سبيد ميديكال (SPMD) - حركة السعر | مباشر - مباشر",
+   "d": "2027-01-01",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/SPMD/price-movement",
    "via": "direct",
    "pubs": [
     {
-     "n": "النيل 24",
-     "u": "https://elnile24.com/%D9%85%D8%B7%D8%A7%D8%AD%D9%86-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D9%86%D8%B8%D9%85-%D9%86%D8%AF%D9%88%D8%A9-%D8%A7%D9%84%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5/",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/SPMD/price-movement",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "NEDA",
+   "cat": "company",
+   "title": "نيوداب تتحول للخسائر خلال 9 أشهر - آراب فاينانس",
+   "d": "2027-01-01",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D9%86%D9%8A%D9%88%D8%AF%D8%A7%D8%A8-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D9%84%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D9%86%D9%8A%D9%88%D8%AF%D8%A7%D8%A8-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D9%84%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-9-%D8%A3%D8%B4%D9%87%D8%B1",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "BONY",
+   "cat": "decisions",
+   "title": "البورصة تعلن تنفيذ آلية استقرار سعر سهم بنيان بـ 68.5 مليون جنيه - آراب فاينانس",
+   "d": "2027-01-01",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/en/news/29221",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/en/news/29221",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AMII",
+   "cat": "company",
+   "title": "سعر سهم العربية للصناعات المعدنية والاستثمارات الصناعية - معلومات مباشر - مباشر",
+   "d": "2027-01-01",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/AMII",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/AMII",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "SWDY",
+   "cat": "company",
+   "title": "عجال يدعو إلى تسريع مشروع الشراكة بين سونلغاز و\"السويدي إلكتريك\" - خبر برس",
+   "d": "2026-12-31",
+   "pub": "خبر برس",
+   "url": "https://khabarpress.dz/article/%D8%B9%D8%AC%D8%A7%D9%84-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D9%86%D9%84%D8%BA%D8%A7%D8%B2-%D9%88-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D9%8A-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%8A%D9%83",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "خبر برس",
+     "u": "https://khabarpress.dz/article/%D8%B9%D8%AC%D8%A7%D9%84-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B3%D9%88%D9%86%D9%84%D8%BA%D8%A7%D8%B2-%D9%88-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D9%8A-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%8A%D9%83",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "SPMD",
+   "cat": "company",
+   "title": "سبيد ميديكال تقلص خسائرها السنوية - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%B3%D8%A8%D9%8A%D8%AF-%D9%85%D9%8A%D8%AF%D9%8A%D9%83%D8%A7%D9%84-%D8%AA%D9%82%D9%84%D8%B5-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A%D8%A9",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%B3%D8%A8%D9%8A%D8%AF-%D9%85%D9%8A%D8%AF%D9%8A%D9%83%D8%A7%D9%84-%D8%AA%D9%82%D9%84%D8%B5-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A%D8%A9",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "SKPC",
+   "cat": "dividends",
+   "title": "«سيدي كرير للبتروكيماويات» تصرف 50 قرشًا للسهم كوبونًا نقديًا اعتبارًا من 31 ديسمبر | أموال الغد - اخبارك نت",
+   "d": "2026-12-31",
+   "pub": "اخبارك نت",
+   "url": "http://akhbarak.net/news/details/49633740/4/%D8%B3%D9%8A%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B1-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B5%D8%B1%D9%81-50-%D9%82%D8%B1%D8%B4-%D8%A7-%D9%84%D9%84%D8%B3%D9%87%D9%85-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7-%D9%86%D9%82%D8%AF%D9%8A-%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7-%D9%85%D9%86-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "اخبارك نت",
+     "u": "http://akhbarak.net/news/details/49633740/4/%D8%B3%D9%8A%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B1-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B5%D8%B1%D9%81-50-%D9%82%D8%B1%D8%B4-%D8%A7-%D9%84%D9%84%D8%B3%D9%87%D9%85-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7-%D9%86%D9%82%D8%AF%D9%8A-%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7-%D9%85%D9%86-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ROTO",
+   "cat": "company",
+   "title": "وزارة السياحة تتأهب لإطلاق المرحلة الثالثة لبرنامج \"معسكر رواد السياحة\" - صحيفة مال",
+   "d": "2026-12-31",
+   "pub": "صحيفة مال",
+   "url": "https://maaal.com/news/details/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%AA%D8%AA%D8%A3%D9%87%D8%A8-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "صحيفة مال",
+     "u": "https://maaal.com/news/details/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%AA%D8%AA%D8%A3%D9%87%D8%A8-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85/",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "OCPH",
+   "cat": "results",
+   "title": "39% نموًا في أرباح أكتوبر فارما خلال 2023 - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/12825",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/12825",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "NDRL",
+   "cat": "results",
+   "title": "أرباح الحفر الوطنية - جريدة المال",
+   "d": "2026-12-31",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/tag/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D9%81%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/tag/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D9%81%D8%B1-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9/1/",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MPCO",
+   "cat": "decisions",
+   "title": "العنوان : المنصورة للدواجن (MPCO.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 01/05/2024اسم الشركة : المنصورة للدواجنكود الترقيم الدولي : EGS | مباشر - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/eg/now/announcements/1608981/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-MPCO-CA-%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%A8%D8%AC%D9%84%D8%B3%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%82%D8%AF%D8%A9-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-01-05-2024%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/eg/now/announcements/1608981/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-MPCO-CA-%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%A8%D8%AC%D9%84%D8%B3%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%82%D8%AF%D8%A9-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-01-05-2024%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MILS",
+   "cat": "company",
+   "title": "تأجيل محاكمة موظفين بـ«مطاحن شمال القاهرة» لاتهامهما باختلاس عهدة عملهما لـ 6 فبراير2027 - المصري اليوم",
+   "d": "2026-12-31",
+   "pub": "المصري اليوم",
+   "url": "https://www.almasryalyoum.com/news/details/4453272",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "المصري اليوم",
+     "u": "https://www.almasryalyoum.com/news/details/4453272",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MILS",
+   "cat": "company",
+   "title": "مطاحن شمال القاهرة تحقق فائضًا بـ 10 ملايين جنيه بنهاية سبتمبر 2023 - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/8760",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/8760",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ISMA",
+   "cat": "company",
+   "title": "العنوان : الاسماعيلية مصر للدواجن (ISMA.CA) بيان من الشركةاسم الشركة : الاسماعيلية مصر للدواجنكود الترقيم الدولي : EGS02021C011كود رويت - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/eg/now/announcements/4201675/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-ISMA-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS02021C011%D9%83%D9%88%D8%AF-%D8%B1%D9%88%D9%8A%D8%AA",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/eg/now/announcements/4201675/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-ISMA-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS02021C011%D9%83%D9%88%D8%AF-%D8%B1%D9%88%D9%8A%D8%AA",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "HBCO",
+   "cat": "results",
+   "title": "أرباح «هيبكو للاستثمارات التجارية» تقفز 94.3% في 9 أشهر - جريدة المال",
+   "d": "2026-12-31",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/2157606/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%C2%AB%D9%87%D9%8A%D8%A8%D9%83%D9%88-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%C2%BB-%D8%AA%D9%82%D9%81%D8%B2-94-3/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/2157606/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%C2%AB%D9%87%D9%8A%D8%A8%D9%83%D9%88-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%C2%BB-%D8%AA%D9%82%D9%81%D8%B2-94-3/",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "HBCO",
+   "cat": "company",
+   "title": "تم ايقاف الورقة المالية - EGS23OD1C015 - هيبكو للاستثمارات التجارية والتنمية العقارية لمدة 10 دقائق لتجاوزها نسبة 5% - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/sa/now/announcements/4201654/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS23OD1C015-%D9%87%D9%8A%D8%A8%D9%83%D9%88-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-5",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/sa/now/announcements/4201654/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS23OD1C015-%D9%87%D9%8A%D8%A8%D9%83%D9%88-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-5",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "GSSC",
+   "cat": "company",
+   "title": "تم ايقاف الورقة المالية - EGS30441C017 - العامة للصوامع والتخزين لمدة 10 دقائق لتجاوزها نسبة 10 % - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/sa/now/announcements/4201257/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS30441C017-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-10",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/sa/now/announcements/4201257/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS30441C017-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-10",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "FNAR",
+   "cat": "decisions",
+   "title": "الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد والتصدير (FNAR) - الإدارة | مباشر - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/FNAR/management",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/FNAR/management",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "FNAR",
+   "cat": "decisions",
+   "title": "تم ايقاف الورقة المالية - EGS221U1C016 - الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد لمدة 10 دقائق لتجاوزها نسبة 5% - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://news.google.com/rss/articles/CBMi9gZBVV95cUxNcTJJY3h4X2MwWlVVVGE4ZmNsdHpnZzVIRzRwS01HellnSjg1Mm9RNDFfcGJodC1BMjBiVEVfNTFYQi1kNlRaVC1sSjZPTjFpMDdUaXJUSXlTWlh1eVpjcERDX2hWaDBpaUZ1OEtwTnFtQ1NoUFlZTFRSVGc5OWpzZ19JUHVlLUhyYUNGa3ZTd0M2dERSOGZnOTJHS2R2c1ZxekJiUFdqWVJDNmxtXzRKVF8yYld2end6NktnUHhtSF9XNjhaQjVlNDBzZjJyWXl4THhUbWFsQW4yU283aWJqOHNOdVk5eGVsT3MyN0xwRUlrMklyMFNDRE5qc0Vid2NjYWFEcG9vWDgxSTRuYktDQkJmakxBSGx4TXdNRkNqV2FydEM4bDB1RThJN0NsS2RzdmhPREJRY1dfSGhnTkVCRVNTdHprckdzalo4ZERUS1dNQU1VZHg2cUVCZlhHaGZkYTk3THlZQVdSMGxIM2JpSS0yUi1LblRQRWYtVlZZak9WYTd3TjBwTi1YWjdja1BiOFM1Y1VZR011d1hlaXVYVTRMUU5VVkMtdDVIYU0wNXdvY3BjX3pQLWtCOGZYbWpCWHgzU3IxSUN1cDB5Q21EckJpZ3hiSTZralo4OG9WWERPVTUzeGFORUsyUXN1NjV3ZExucU96c3ZlQko2aHdKNzRPVFpsMjR6RXJWbzlzZUl5dy1IVnhJeEVrMHBRNm9pdEI3VHJ3SWxyYzRwR0dDandzNmp6SEV5TEV1MEIzLXZJMUlrQ1A0em5SejduSWhyZWpfX0tqUWFib0lINWd6UFNRMmlwcG44ZkFSNmUtb3dnU1RNYm5PTjJvdG5ERE9HV3JzRXBHS21BN2dRdnNmT0JvUlNnMF9BX1JndG5Ndjg3V19TaDVOX1lUQ1FSQTdQZ1dCS1AxRzlUTjliX3AyY085MWVpZUZTZUxfLWpPbktlXzJ6SjZxVDI1WUVlWkRJM3JNdWQwekpQdFotVXBJX0dPU2NoNlIzMUlsVTBlRmNpNllGVlpQM1ZKZ2Zncy1OWWxsWUhaaWNCMmtHYVBYOGtvdk5SWFNtWGYyWW1hVkNXc0ZqblpGa29ldFpwU1lDcVBEX3JnVTI3RllkdmlrQkhzallRdVFodHdIX29PMHhBRC0wZWVMYnVkejlEaEp1RHhGUk5R?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://news.google.com/rss/articles/CBMi9gZBVV95cUxNcTJJY3h4X2MwWlVVVGE4ZmNsdHpnZzVIRzRwS01HellnSjg1Mm9RNDFfcGJodC1BMjBiVEVfNTFYQi1kNlRaVC1sSjZPTjFpMDdUaXJUSXlTWlh1eVpjcERDX2hWaDBpaUZ1OEtwTnFtQ1NoUFlZTFRSVGc5OWpzZ19JUHVlLUhyYUNGa3ZTd0M2dERSOGZnOTJHS2R2c1ZxekJiUFdqWVJDNmxtXzRKVF8yYld2end6NktnUHhtSF9XNjhaQjVlNDBzZjJyWXl4THhUbWFsQW4yU283aWJqOHNOdVk5eGVsT3MyN0xwRUlrMklyMFNDRE5qc0Vid2NjYWFEcG9vWDgxSTRuYktDQkJmakxBSGx4TXdNRkNqV2FydEM4bDB1RThJN0NsS2RzdmhPREJRY1dfSGhnTkVCRVNTdHprckdzalo4ZERUS1dNQU1VZHg2cUVCZlhHaGZkYTk3THlZQVdSMGxIM2JpSS0yUi1LblRQRWYtVlZZak9WYTd3TjBwTi1YWjdja1BiOFM1Y1VZR011d1hlaXVYVTRMUU5VVkMtdDVIYU0wNXdvY3BjX3pQLWtCOGZYbWpCWHgzU3IxSUN1cDB5Q21EckJpZ3hiSTZralo4OG9WWERPVTUzeGFORUsyUXN1NjV3ZExucU96c3ZlQko2aHdKNzRPVFpsMjR6RXJWbzlzZUl5dy1IVnhJeEVrMHBRNm9pdEI3VHJ3SWxyYzRwR0dDandzNmp6SEV5TEV1MEIzLXZJMUlrQ1A0em5SejduSWhyZWpfX0tqUWFib0lINWd6UFNRMmlwcG44ZkFSNmUtb3dnU1RNYm5PTjJvdG5ERE9HV3JzRXBHS21BN2dRdnNmT0JvUlNnMF9BX1JndG5Ndjg3V19TaDVOX1lUQ1FSQTdQZ1dCS1AxRzlUTjliX3AyY085MWVpZUZTZUxfLWpPbktlXzJ6SjZxVDI1WUVlWkRJM3JNdWQwekpQdFotVXBJX0dPU2NoNlIzMUlsVTBlRmNpNllGVlpQM1ZKZ2Zncy1OWWxsWUhaaWNCMmtHYVBYOGtvdk5SWFNtWGYyWW1hVkNXc0ZqblpGa29ldFpwU1lDcVBEX3JnVTI3RllkdmlrQkhzallRdVFodHdIX29PMHhBRC0wZWVMYnVkejlEaEp1RHhGUk5R?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "FNAR",
+   "cat": "results",
+   "title": "الفنار للمقاولات ترتفع بأرباحها بنهاية يونيو 2025 - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGotUkt2LUlHOVc1alFiXzQzc19QcS15TEVTOTl4Ynp3Y3RBcXhqZWstVklfY0hLRFJGc1VxVmI3ZVVmYlRxemFWcXNaUzVOeG1oZ29yazV0SE40OHF5cG9uN0hFdnV3Vl9VRTBOaUh3bjB5eEFWTE1mR1lzUHE1SUpPd3lFTXNFX0d4WDNwOUM0STYtMVhMRUlnSU1aWjdHcktpTmlrZzl6LWtoN0pGQnZYZEVfRFVvaHg0czZPbTY3cTVibGRYelBWUFp2XzQtWm5pVk51RVFmc19aT1hpYl9ZaEZ1aXEwNU9hV21pLWZ4bGFqOVR1alZPYnBFUjRjZ2M0RUpNTkxJYjlPdTFNSEZBcEQ0b2Z3M0ZERGNkT1JFTHRhUlNPUlV3US1Wc1ZGaENlUXBkQVpGWEN3QkdwZ3pmeUR4QzNmVFo1c2MyVzIzQ3RqeG83RWFqSWdkaV9wb3FGQVRUZ29ZbHVJMXpYOHBIWThVeV9mUnJnYVhFZVd2ZGQtM2QybnVQeExRQzhKM1VlaFhzMzBNZmRCbW5CVA?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://news.google.com/rss/articles/CBMioANBVV95cUxORGotUkt2LUlHOVc1alFiXzQzc19QcS15TEVTOTl4Ynp3Y3RBcXhqZWstVklfY0hLRFJGc1VxVmI3ZVVmYlRxemFWcXNaUzVOeG1oZ29yazV0SE40OHF5cG9uN0hFdnV3Vl9VRTBOaUh3bjB5eEFWTE1mR1lzUHE1SUpPd3lFTXNFX0d4WDNwOUM0STYtMVhMRUlnSU1aWjdHcktpTmlrZzl6LWtoN0pGQnZYZEVfRFVvaHg0czZPbTY3cTVibGRYelBWUFp2XzQtWm5pVk51RVFmc19aT1hpYl9ZaEZ1aXEwNU9hV21pLWZ4bGFqOVR1alZPYnBFUjRjZ2M0RUpNTkxJYjlPdTFNSEZBcEQ0b2Z3M0ZERGNkT1JFTHRhUlNPUlV3US1Wc1ZGaENlUXBkQVpGWEN3QkdwZ3pmeUR4QzNmVFo1c2MyVzIzQ3RqeG83RWFqSWdkaV9wb3FGQVRUZ29ZbHVJMXpYOHBIWThVeV9mUnJnYVhFZVd2ZGQtM2QybnVQeExRQzhKM1VlaFhzMzBNZmRCbW5CVA?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "FNAR",
+   "cat": "company",
+   "title": "البورصة تقر قيد زيادة رأسمال الفنار للمقاولات إلى 32 مليون جنيه - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/21596041/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%82%D8%B1-%D9%82%D9%8A%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-32-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/21596041/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%82%D8%B1-%D9%82%D9%8A%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-32-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "«غاز مصر» تبدأ مرحلة جديدة لتطوير الأداء المؤسسي وترسيخ ثقافة الإنجاز والتميز - بترونيوز",
+   "d": "2026-12-31",
+   "pub": "بترونيوز",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE96dE5PMTFkQ21TLVhKRHBxUUpvVFJNUzN6ZThvaklGdUY0SHFTaTFMdzdiZTBHYXVOUEM3bzB5ajNyN0U?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "بترونيوز",
+     "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE96dE5PMTFkQ21TLVhKRHBxUUpvVFJNUzN6ZThvaklGdUY0SHFTaTFMdzdiZTBHYXVOUEM3bzB5ajNyN0U?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "رئيس شركة غاز مصر يتفقد مواقع غاز مصر بجنوب الصعيد لتعزيز سلامة العمليات - جريدة النهار المصرية",
+   "d": "2026-12-31",
+   "pub": "جريدة النهار المصرية",
+   "url": "https://www.alnaharegypt.com/1211426",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة النهار المصرية",
+     "u": "https://www.alnaharegypt.com/1211426",
+     "via": "direct"
+    },
+    {
+     "n": "جريدة باور نيوز الاخبارية",
+     "u": "https://powernews.cc/?p",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "غاز مصر تبحث فرص التعاون مع هيئة تنظيم البترول النيجيرية - بترونيوز",
+   "d": "2026-12-31",
+   "pub": "بترونيوز",
+   "url": "https://petro-news.com/184579",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "بترونيوز",
+     "u": "https://petro-news.com/184579",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGAL",
+   "cat": "company",
+   "title": "عمال مصنع مصر للألومنيوم - بوابة أخبار اليوم الإلكترونية",
+   "d": "2026-12-31",
+   "pub": "بوابة أخبار اليوم الإلكترونية",
+   "url": "https://akhbarelyom.com/Tags/NewsTagList/1892055/1/%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%B5%D9%86%D8%B9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "بوابة أخبار اليوم الإلكترونية",
+     "u": "https://akhbarelyom.com/Tags/NewsTagList/1892055/1/%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%B5%D9%86%D8%B9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%A3%D9%84%D9%88%D9%85%D9%86%D9%8A%D9%88%D9%85",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EEII",
+   "cat": "results",
+   "title": "العربية للصناعات الهندسية تتراجع بأرباحها في 3 شهور - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%D9%87%D8%A7-%D9%81%D9%8A-3-%D8%B4%D9%87%D9%88%D8%B1",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%D9%87%D8%A7-%D9%81%D9%8A-3-%D8%B4%D9%87%D9%88%D8%B1",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "COSG",
+   "cat": "results",
+   "title": "القاهرة للزيوت والصابون تقفز بأرباحها في 12 شهر - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%AA%D9%82%D9%81%D8%B2-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%D9%87%D8%A7-%D9%81%D9%8A-12-%D8%B4%D9%87%D8%B1",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%AA%D9%82%D9%81%D8%B2-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%D9%87%D8%A7-%D9%81%D9%8A-12-%D8%B4%D9%87%D8%B1",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AXPH",
+   "cat": "results",
+   "title": "أرباح \"الإسكندرية للأدوية\" ترتفع هامشياً إلى 229 مليون جنيه في 5 أشهر - مباشر",
+   "d": "2026-12-31",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/21595886/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D9%87%D8%A7%D9%85%D8%B4%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-229-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-5-%D8%A3%D8%B4%D9%87%D8%B1",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/21595886/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D9%87%D8%A7%D9%85%D8%B4%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-229-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-5-%D8%A3%D8%B4%D9%87%D8%B1",
+     "via": "direct"
+    },
+    {
+     "n": "أموال الغد",
+     "u": "https://amwalalghad.com/2026/12/31/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-0-2-%D8%A5%D9%84%D9%89-229-%D9%85/",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AXPH",
+   "cat": "results",
+   "title": "أرباح الإسكندرية للأدوية ترتفع 0.2% أول 5 أشهر من العام المالي الجاري - جريدة المال",
+   "d": "2026-12-31",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/2157584/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-0-2-%D8%A3%D9%88%D9%84/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/2157584/%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-0-2-%D8%A3%D9%88%D9%84/",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ACGC",
+   "cat": "results",
+   "title": "العربية لحليج الأقطان تتراجع بأرباحها الربعية بنهاية سبتمبر 2024 - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/23871",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/23871",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AALR",
+   "cat": "company",
+   "title": "العامة لاستصلاح الأراضي تتكبد خسائر بـ 3 ملايين جنيه بنهاية سبتمبر 2023 - آراب فاينانس",
+   "d": "2026-12-31",
+   "pub": "آراب فاينانس",
+   "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQYkp1Vkd5d0I2SFBLdnJzTFgtZ2ZxRUs0b1ZMZEt1LVJsRm1pMTdoMEloLWdHWVg3OFFNa0wxaEM5NklOWHlnVGctTC0tcHF3VGZneFJGeXdwY01LS21KWV96dlR5eFR3MFUxXzlVOW9Uc0ZjbWdTT2pVM2lGLXpIUTZnWUxxZm5aTjhESmRkSVFXTEdMU1gyS0tiTGYyOXhfY0FPV3U3c01wdmFPOGlBVU5Ka3U4NzlNMTJqTGZ6MThmSER1aG1tcFhQNzF4REVYa2RVa25QMzRzQUJfZWZiU0FtWENHakd3LTF6ZDdSMkNEeGhxekdzUGJteFpWWmk1VlEyXzRUZnVOMkMzUFJjVU8yWkhKRHVWSXdMMDN4eERxQS1JYXFKQ1ZfNFJKWGVLTjBZdVhhYU14czVjbXdscG5XRUl4TjQ2bk1LX1FPaElhd1RPb1UzWUJaUmxqVlBlV216RlFEM1c4WUl3V3REU08yTzhKSVR3Skc0d0RaZWI5S1k1VlhsSDNVRkdsb25nSFJ2OGI3WFNXR1lJaER0OVV5UGtNVVlrU0huYWZpVVNneFdadnR5d3dzdE5jaUNFS0tCQ29yeXExYmFSZS01Z0EtWk1XNHl0NnVsQmxJMXVBNURrd2kxZGxxOFRsajctcGwzUWdScHNHbmFCT2FRajhhWkZmZkRzX1UxZnJFME5zMmlsWXBaRm9FQ3ZrSEdRRnhBM2FMdGI?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQYkp1Vkd5d0I2SFBLdnJzTFgtZ2ZxRUs0b1ZMZEt1LVJsRm1pMTdoMEloLWdHWVg3OFFNa0wxaEM5NklOWHlnVGctTC0tcHF3VGZneFJGeXdwY01LS21KWV96dlR5eFR3MFUxXzlVOW9Uc0ZjbWdTT2pVM2lGLXpIUTZnWUxxZm5aTjhESmRkSVFXTEdMU1gyS0tiTGYyOXhfY0FPV3U3c01wdmFPOGlBVU5Ka3U4NzlNMTJqTGZ6MThmSER1aG1tcFhQNzF4REVYa2RVa25QMzRzQUJfZWZiU0FtWENHakd3LTF6ZDdSMkNEeGhxekdzUGJteFpWWmk1VlEyXzRUZnVOMkMzUFJjVU8yWkhKRHVWSXdMMDN4eERxQS1JYXFKQ1ZfNFJKWGVLTjBZdVhhYU14czVjbXdscG5XRUl4TjQ2bk1LX1FPaElhd1RPb1UzWUJaUmxqVlBlV216RlFEM1c4WUl3V3REU08yTzhKSVR3Skc0d0RaZWI5S1k1VlhsSDNVRkdsb25nSFJ2OGI3WFNXR1lJaER0OVV5UGtNVVlrU0huYWZpVVNneFdadnR5d3dzdE5jaUNFS0tCQ29yeXExYmFSZS01Z0EtWk1XNHl0NnVsQmxJMXVBNURrd2kxZGxxOFRsajctcGwzUWdScHNHbmFCT2FRajhhWkZmZkRzX1UxZnJFME5zMmlsWXBaRm9FQ3ZrSEdRRnhBM2FMdGI?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "AALR",
+   "cat": "decisions",
+   "title": "20 يناير.. عمومية \"العامة لاستصلاح الأراضي\" تناقش استمرارها وتخفيض الخسائر المرحلة - مجلة البوصلة الاقتصادية",
+   "d": "2026-12-31",
+   "pub": "مجلة البوصلة الاقتصادية",
+   "url": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/20-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%87%D8%A7-%D9%88%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-433105",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مجلة البوصلة الاقتصادية",
+     "u": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/20-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%87%D8%A7-%D9%88%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-433105",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ZEOT",
+   "cat": "results",
+   "title": "العنوان: الزيوت المستخلصة ومنتجاتها (ZEOT.CA) تعلن نتائج أعمالها عن الفترة المنتهية في 30/06/2025اسم الشركة: الزيوت المستخلصة ومنتجاتهاكود | مباشر - مباشر",
+   "d": "2026-12-30",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/eg/now/announcements/4096666/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7-ZEOT-CA-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%87%D9%8A%D8%A9-%D9%81%D9%8A-30-06-2025%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7%D9%83%D9%88%D8%AF",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/eg/now/announcements/4096666/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7-ZEOT-CA-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%87%D9%8A%D8%A9-%D9%81%D9%8A-30-06-2025%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7%D9%83%D9%88%D8%AF",
      "via": "direct"
     }
    ]
@@ -42,81 +564,509 @@
    ]
   },
   {
-   "t": "ISMA",
+   "t": "RAKT",
    "cat": "company",
-   "title": "سعر سهم الاسماعيلية مصر للدواجن (ISMA) اليوم - آراب فاينانس",
+   "title": "العامة لصناعة الورق «راكتا» - جريدة المال",
    "d": "2026-12-30",
-   "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/home/companyprofile/isma",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/tag/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%B1%D9%82-%C2%AB%D8%B1%D8%A7%D9%83%D8%AA%D8%A7%C2%BB/1/",
    "via": "direct",
    "pubs": [
     {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/home/companyprofile/isma",
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/tag/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%B1%D9%82-%C2%AB%D8%B1%D8%A7%D9%83%D8%AA%D8%A7%C2%BB/1/",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "FNAR",
-   "cat": "decisions",
-   "title": "تم ايقاف الورقة المالية - EGS221U1C016 - الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد لمدة 10 دقائق لتجاوزها نسبة 5% - مباشر",
+   "t": "OCPH",
+   "cat": "results",
+   "title": "أكتوبر فارما تصعد بأرباحها بنهاية يونيو 2025 - آراب فاينانس",
+   "d": "2026-12-30",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D9%81%D8%A7%D8%B1%D9%85%D8%A7-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%D9%87%D8%A7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D9%88-2025",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D9%81%D8%A7%D8%B1%D9%85%D8%A7-%D8%AA%D8%B5%D8%B9%D8%AF-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%D9%87%D8%A7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D9%88-2025",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MPCO",
+   "cat": "company",
+   "title": "المنصورة للدواجن تعتزم تأسيس شركة في الإمارات لإنتاج البيض والدواجن - آراب فاينانس",
+   "d": "2026-12-30",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/21310",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/21310",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MPCO",
+   "cat": "company",
+   "title": "الرقابة المالية تعلن مواعيد اكتتاب زيادة رأسمال \"المنصورة للدواجن\" - مباشر",
    "d": "2026-12-30",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/4201228/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS221U1C016-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-5",
+   "url": "https://www.mubasher.info/news/21595800/%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%83%D8%AA%D8%AA%D8%A7%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/4201228/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS221U1C016-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-5",
+     "u": "https://www.mubasher.info/news/21595800/%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%83%D8%AA%D8%AA%D8%A7%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86",
+     "via": "direct"
+    },
+    {
+     "n": "مجلة البوصلة الاقتصادية",
+     "u": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D9%86%D8%B4%D8%B1-%D8%AF%D8%B9%D9%88%D8%A9-%D8%A7%D9%83%D8%AA%D8%AA%D8%A7%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-433235",
+     "via": "direct"
+    },
+    {
+     "n": "جريدة البورصة",
+     "u": "https://alborsaanews.com/2026/12/30/2017111",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "ETRS",
+   "t": "MPCO",
    "cat": "company",
-   "title": "سعر سهم المصرية لخدمات النقل (ايجيترانس) (ETRS) اليوم - آراب فاينانس",
+   "title": "بقيمة 195 مليون جنيه.. الرقابة المالية توافق مبدئيا على زيادة رأس مال شركة المنصورة للدواجن - القاهرة 24",
+   "d": "2026-12-30",
+   "pub": "القاهرة 24",
+   "url": "https://www.cairo24.com/2556683",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "القاهرة 24",
+     "u": "https://www.cairo24.com/2556683",
+     "via": "direct"
+    },
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3-%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%A5%D9%84%D9%89-395-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MPCO",
+   "cat": "company",
+   "title": "العنوان : المنصورة للدواجن (MPCO.CA) بيان من الهيئة العامة للرقابة الماليةاسم الشركة : المنصورة للدواجنكود الترقيم الدولي : EGS02091C014 - مباشر",
+   "d": "2026-12-30",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/sa/now/announcements/4201362/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-MPCO-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS02091C014",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/sa/now/announcements/4201362/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-MPCO-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS02091C014",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "MILS",
+   "cat": "decisions",
+   "title": "قرار قضائي في محاكمة موظفين بمطاحن شمال القاهرة بتهمة اختلاس 9 أطنان قمح - المصري اليوم",
+   "d": "2026-12-30",
+   "pub": "المصري اليوم",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xdkhhNXZmSmV4eVF5Yk1WRUk2Rjc3VEZlSk5SRDlQN0p1bmZQU1ZNM1pXazFDaG5qY3hRMmE4ZnpSbTN0RzBpajBTQUxZeG1vS3RWZVZtdWJQLWVIQlpj?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "المصري اليوم",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xdkhhNXZmSmV4eVF5Yk1WRUk2Rjc3VEZlSk5SRDlQN0p1bmZQU1ZNM1pXazFDaG5qY3hRMmE4ZnpSbTN0RzBpajBTQUxZeG1vS3RWZVZtdWJQLWVIQlpj?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "MILS",
+   "cat": "company",
+   "title": "مطاحن شمال القاهرة - جريدة المال",
+   "d": "2026-12-30",
+   "pub": "جريدة المال",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTk8tbjc0ODdIZHd2TklscmwzTEJSQkVSMGNwQlFZWVZ0NFNrb0xmY0ljMkNVbThZXzREVGh0SmtsdWNDanRGcHBFa3RIOXVNTnhBTDYwaVFNWDNudnpKOVloM1llNW51cTI5SUVoMHFCX1I5bWhoUklDaDl6azF6M3VETWZRTjJTTkN2UmNKNGxMdTVNOHQwZ0lpSm5PS3VTUWtEWFk0bHBYTWxZZ1J1cFh6LTkxQkhWN2RtdFlqTS1sNk9mX2Z1ZGRuajRqejN4MTk0?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "جريدة المال",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTk8tbjc0ODdIZHd2TklscmwzTEJSQkVSMGNwQlFZWVZ0NFNrb0xmY0ljMkNVbThZXzREVGh0SmtsdWNDanRGcHBFa3RIOXVNTnhBTDYwaVFNWDNudnpKOVloM1llNW51cTI5SUVoMHFCX1I5bWhoUklDaDl6azF6M3VETWZRTjJTTkN2UmNKNGxMdTVNOHQwZ0lpSm5PS3VTUWtEWFk0bHBYTWxZZ1J1cFh6LTkxQkhWN2RtdFlqTS1sNk9mX2Z1ZGRuajRqejN4MTk0?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "HBCO",
+   "cat": "decisions",
+   "title": "هيبكو للاستثمارات التجارية والتنمية العقارية (HBCO) - إفصاحات القوائم المالية | مباشر - مباشر",
+   "d": "2026-12-30",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/HBCO/disclosures",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/HBCO/disclosures",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "GSSC",
+   "cat": "results",
+   "title": "العامة للصوامع والتخزين تتراجع بأرباحها إلى 75.5 مليون جنيه بنهاية نوفمبر 2026 - القاهرة 24",
+   "d": "2026-12-30",
+   "pub": "القاهرة 24",
+   "url": "https://www.cairo24.com/2556675",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "القاهرة 24",
+     "u": "https://www.cairo24.com/2556675",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "GOUR",
+   "cat": "company",
+   "title": "جورميه ايجيبت دوت كوم للاغذية (GOUR) - التقديرات | مباشر - مباشر",
+   "d": "2026-12-30",
+   "pub": "مباشر",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XTGJxM3NTV3daeGlrSFVna2ZvdFpsSjBweW5MQTBQVGNxYzgxZWRaQVAzTFdLbFhTRHFYMUthbGNUVS1iWWt6UWQ4WFItTWkwVV9zUWdyczRUdVZld005Q2tiRkJNdEdwaFRv?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XTGJxM3NTV3daeGlrSFVna2ZvdFpsSjBweW5MQTBQVGNxYzgxZWRaQVAzTFdLbFhTRHFYMUthbGNUVS1iWWt6UWQ4WFItTWkwVV9zUWdyczRUdVZld005Q2tiRkJNdEdwaFRv?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "GGRN",
+   "cat": "company",
+   "title": "جو جرين للاستثمار الزراعي والتنمية - جريدة المال",
+   "d": "2026-12-30",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/tag/%D8%AC%D9%88-%D8%AC%D8%B1%D9%8A%D9%86-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9/1/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/tag/%D8%AC%D9%88-%D8%AC%D8%B1%D9%8A%D9%86-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9/1/",
+     "via": "direct"
+    },
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/GGRN/investments",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ETEL",
+   "cat": "company",
+   "title": "البورصة المصرية: إيجي إكس 30 عند أعلى إغلاق منذ 8 ديسمبر والمصرية للاتصالات تقود - المتداول العربي",
+   "d": "2026-12-30",
+   "pub": "المتداول العربي",
+   "url": "https://www.arabictrader.com/ar/news/stock-market/240204/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%8A%D8%AC%D9%8A-%D8%A5%D9%83%D8%B3-30-%D8%B9%D9%86%D8%AF-%D8%A3%D8%B9%D9%84%D9%89-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B0-8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%82%D9%88%D8%AF",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "المتداول العربي",
+     "u": "https://www.arabictrader.com/ar/news/stock-market/240204/%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A5%D9%8A%D8%AC%D9%8A-%D8%A5%D9%83%D8%B3-30-%D8%B9%D9%86%D8%AF-%D8%A3%D8%B9%D9%84%D9%89-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B0-8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%82%D9%88%D8%AF",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ETEL",
+   "cat": "company",
+   "title": "«بنك مصر» و«المصرية للاتصالات WE» يتيحان استخدام تطبيق الموبايل البنكي «BM Online» مجانًا للعملاء أثناء السفر للخارج - بوابة التكنولوجيا المالية",
+   "d": "2026-12-30",
+   "pub": "بوابة التكنولوجيا المالية",
+   "url": "https://www.fintechgate.net/261457",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "بوابة التكنولوجيا المالية",
+     "u": "https://www.fintechgate.net/261457",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ETEL",
+   "cat": "company",
+   "title": "المصرية للاتصالات وCIB يتيحان لعملاء WE الدخول إلى تطبيق الموبايل البنكي مجانا أثناء السفر بالخارج - بوابة الشروق",
+   "d": "2026-12-30",
+   "pub": "بوابة الشروق",
+   "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "بوابة الشروق",
+     "u": "https://www.shorouknews.com/mobile/news/view.aspx?cdate",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ETEL",
+   "cat": "company",
+   "title": "بالتعاون مع بنك مصر.. المصرية للاتصالات تتيح لعملاء WE استخدام تطبيق BM Online دون رسوم إنترنت أثناء السفر بالخارج - الوطن",
+   "d": "2026-12-30",
+   "pub": "الوطن",
+   "url": "https://www.elwatannews.com/news/details/8428122",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "الوطن",
+     "u": "https://www.elwatannews.com/news/details/8428122",
+     "via": "direct"
+    },
+    {
+     "n": "بوابة التكنولوجيا المالية",
+     "u": "https://www.fintechgate.net/261464",
+     "via": "direct"
+    },
+    {
+     "n": "جريدة البورصة",
+     "u": "https://alborsaanews.com/2026/12/31/2017244",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "«غاز مصر»: المعاينة الفنية تؤكد سلامة شبكة الغاز الطبيعي بعقار المرج وتنفي أي علاقة لها بالحادث - جريدة باور نيوز الاخبارية",
+   "d": "2026-12-30",
+   "pub": "جريدة باور نيوز الاخبارية",
+   "url": "https://powernews.cc/?p",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة باور نيوز الاخبارية",
+     "u": "https://powernews.cc/?p",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "غاز مصر: لا علاقة للغاز الطبيعي بانفجار عقار المرج.. وفصل الغاز عن 6 عقارات احترازيًا - عالم الطاقة",
+   "d": "2026-12-30",
+   "pub": "عالم الطاقة",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4RkdNR2dyNGtFRVpCY1MydnVNQUdYOUtyX3kzUjdZazVOcklVdUN2amZLQ0lWUlRwREM0ZVY1ZXg4UnNWR1hz?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "عالم الطاقة",
+     "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4RkdNR2dyNGtFRVpCY1MydnVNQUdYOUtyX3kzUjdZazVOcklVdUN2amZLQ0lWUlRwREM0ZVY1ZXg4UnNWR1hz?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "\"غاز مصر\" تحسم الجدل: انفجار عقار المرج لا علاقة له بالغاز الطبيعي - البوابة نيوز",
+   "d": "2026-12-30",
+   "pub": "البوابة نيوز",
+   "url": "https://www.albawabhnews.com/5455173",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "البوابة نيوز",
+     "u": "https://www.albawabhnews.com/5455173",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "EGAS",
+   "cat": "company",
+   "title": "بيان من «غاز مصر» في واقعة انفجار عقار المرج - المصري اليوم",
+   "d": "2026-12-30",
+   "pub": "المصري اليوم",
+   "url": "https://www.almasryalyoum.com/news/details/4453146",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "المصري اليوم",
+     "u": "https://www.almasryalyoum.com/news/details/4453146",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "DAPH",
+   "cat": "results",
+   "title": "التعمير والاستشارات الهندسية تتراجع بأرباحها بنهاية يونيو 2025 - آراب فاينانس",
    "d": "2026-12-30",
    "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/home/companyprofile/etrs",
+   "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPQkk5SUh5VHIzVzNxaE9lVjRpc2c1ZXV3cnNrRHhjTWs4aTVfTkk1dUhZcVJoNFpXNWFtaW00NzY3MlktSHFyd0FCMzg2enBuYlMydTYzZUo3Y0Q0bEtueWZUSzdGSkJNbVhaUUxBd2pWeFVHZHlpTEx4dHVfZGRNVld6ajFkRWZmSUNsTWNsQ0ROdWtNRGh1UnpQUW1WT0FnVVdwVEFiS2tLRnR3VmlBbzRXNVNJVzJqa2xYcXlMenRQOVpyU1dVYjViWTZkM0gtZjg2eW9DUktUZlNrUVMybHVDczVLU1VPLXZPc050T0ZuVnR2cGlBRTNlcWd4bUdISGNDVHFnQ3B4Q3BMZHdQdUREd0pVdFBsSmRTNk41TG5CeGFNaWt5V0NpUkR0aTB6elBKT0ZzeWlNSkpGVEtZSnJaMF8tcTVVaVhUbDdJclI4cG1aQU5PTEVIM0F1QWptaXVUVWVldEg5SWJyZU9adkhwOGoxUnN4aTk2ell1NVBldWY4Ry1BSTNkRXJwRlZMYjRkOXJVZWIyRDVIbUg2ZjZTdVpvV0pla1FoRDhtZ3lPRDMzZG0yd2V5X0pGcnN6WVlLVURXcXJKSFladlpCT3VjODZ3QnJXVkVoVFZXYnhGd1BXRzE1V3NtRTh5bVFUa3VqQjF2WUV6UkVVU2kxTlh3?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPQkk5SUh5VHIzVzNxaE9lVjRpc2c1ZXV3cnNrRHhjTWs4aTVfTkk1dUhZcVJoNFpXNWFtaW00NzY3MlktSHFyd0FCMzg2enBuYlMydTYzZUo3Y0Q0bEtueWZUSzdGSkJNbVhaUUxBd2pWeFVHZHlpTEx4dHVfZGRNVld6ajFkRWZmSUNsTWNsQ0ROdWtNRGh1UnpQUW1WT0FnVVdwVEFiS2tLRnR3VmlBbzRXNVNJVzJqa2xYcXlMenRQOVpyU1dVYjViWTZkM0gtZjg2eW9DUktUZlNrUVMybHVDczVLU1VPLXZPc050T0ZuVnR2cGlBRTNlcWd4bUdISGNDVHFnQ3B4Q3BMZHdQdUREd0pVdFBsSmRTNk41TG5CeGFNaWt5V0NpUkR0aTB6elBKT0ZzeWlNSkpGVEtZSnJaMF8tcTVVaVhUbDdJclI4cG1aQU5PTEVIM0F1QWptaXVUVWVldEg5SWJyZU9adkhwOGoxUnN4aTk2ell1NVBldWY4Ry1BSTNkRXJwRlZMYjRkOXJVZWIyRDVIbUg2ZjZTdVpvV0pla1FoRDhtZ3lPRDMzZG0yd2V5X0pGcnN6WVlLVURXcXJKSFladlpCT3VjODZ3QnJXVkVoVFZXYnhGd1BXRzE1V3NtRTh5bVFUa3VqQjF2WUV6UkVVU2kxTlh3?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "CCAP",
+   "cat": "company",
+   "title": "القلعة للاستثمارات المالية ش م م (CCAP) - توصيات بيوت الخبرة | مباشر - مباشر",
+   "d": "2026-12-30",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/CCAP/analyst-recommendation",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/CCAP/analyst-recommendation",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "CAED",
+   "cat": "decisions",
+   "title": "الرقابة تُقر عرض سيرا للتعليم للاستحواذ على القاهرة للخدمات التعليمية - آراب فاينانس",
+   "d": "2026-12-30",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%AA%D9%8F%D9%82%D8%B1-%D8%B9%D8%B1%D8%B6-%D8%B3%D9%8A%D8%B1%D8%A7-%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
    "via": "direct",
    "pubs": [
     {
      "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/home/companyprofile/etrs",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%AA%D9%8F%D9%82%D8%B1-%D8%B9%D8%B1%D8%B6-%D8%B3%D9%8A%D8%B1%D8%A7-%D9%84%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%88%D8%A7%D8%B0-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "BONY",
+   "t": "BIOC",
    "cat": "company",
-   "title": "حريق ببناية سكنية في عين البنيان يخلف 5 مصابين بضيق في التنفس - Elmoudjaz",
+   "title": "الرئيس المصري \"السيسي\" يلتقى د.اشتية بــ مدينة جلاسكو - أمد للإعلام",
    "d": "2026-12-30",
-   "pub": "Elmoudjaz",
-   "url": "https://elmoudjaz.dz/posts/hryk-bbnay-skny-fy-aayn-albnyan-ykhlf-5-msabyn-bdyk-fy-altnfs",
+   "pub": "أمد للإعلام",
+   "url": "https://amad.ps/ar/post/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%84%D8%AA%D9%82%D9%89-%D8%AF%D8%A7%D8%B4%D8%AA%D9%8A%D8%A9-%D8%A8-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AC%D9%84%D8%A7%D8%B3%D9%83%D9%88",
    "via": "direct",
    "pubs": [
     {
-     "n": "Elmoudjaz",
-     "u": "https://elmoudjaz.dz/posts/hryk-bbnay-skny-fy-aayn-albnyan-ykhlf-5-msabyn-bdyk-fy-altnfs",
+     "n": "أمد للإعلام",
+     "u": "https://amad.ps/ar/post/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%84%D8%AA%D9%82%D9%89-%D8%AF%D8%A7%D8%B4%D8%AA%D9%8A%D8%A9-%D8%A8-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AC%D9%84%D8%A7%D8%B3%D9%83%D9%88",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "AMOC",
-   "cat": "results",
-   "title": "الإسكندرية للزيوت المعدنية تستهدف 2.55 مليار جنيه صافي ربح خلال 2027 - جريدة حابي",
+   "t": "AALR",
+   "cat": "decisions",
+   "title": "العنوان: العامة لاستصلاح الاراضي و التنمية و التعمير (AALR.CA) قرارات مجلس ادارة الشركةاسم الشركة: العامة لاستصلاح الاراضي و التنمية و التعمير - مباشر",
    "d": "2026-12-30",
-   "pub": "جريدة حابي",
-   "url": "https://hapijournal.com/2026/12/30/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-2-55-%D9%85/",
+   "pub": "مباشر",
+   "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxOUmVXWXZLS1BUNl9MaHVlWkJLTWc2VVBwVFdMR01RZlFqcmU1LWQ1WFFDMkt4LXRCanlnQW1Pcjk2NDlXT0t6LTlBR3Vwd2lfV1ptTUZvalFod1NxYmV5dTduNGhLdUhTUzFSX3E3cW83UjZGaHB4VC1JRXY1WEU4Xzgzb1hkaFcycENEejBWcW9JQzNMWVVub2pxTmk2VlJwTEI0OGRDOHoyOG41bTMycExzNXZYb011TmhlNXlBbkNPNDRJbFcxbnN5d09ieHkxUC13RjBCLWluZ3JKUHMzODFWX3pyVDUxLTl0X1pHSUF3QTlqWTNwbEZOS0NkbWh5VnF5U2ZyMEtCekpQS0lkMDRqdVlUYTJFMVBnMzN3VnRFNnNXR04yUkVGdGs4QzU0OFJWdXdFQ3Fua2FHU2hnanE3UndNUVhmZ1Z0bkxEZlc0QkVXT0RuN3dCSlc0WVhCVU9CdGwyMmVITTk4dXBTUUU3VkNJd1RiVEFIYWNjcjhmU3I3WV9sZzFIRnNieTNKZ0JRd0FuQUVFZk1hTzFFanlocUpSQ1huZkZ5TlFBRjlYbm5NamNPNjJCcWpvZXJGeEN6bjMwcnJJYk1md0VGNXhVRXNPYno3aUpTMk9LRTF0d3pLZ1R4NWRhclUwanVWaDhCSDNxUGlFUFNwVjh1UUpSMGNKQ29SM3dpWVlxTzhYMXhrOTZralE1T0VMaDNnbUw2dXNTbTUxeXFBVXQ1ZVJPcll6cVFmZkE2QnY0cGY3RVRHTU52OHh4QTBYUkpsbnBrWDlzRkZnWVNsRW5XUHdKaUljM1hqbHZzSUVtaTdPSTF1Mks2cnB0b1hqc2ZHQ05vQVJhQUdNeS1OaGI4ZVJ1VVRjZzRvVlNBeWE1OXA5VVp5YktteVZsU0VQdXo5NzRrQzVnM011cWJxX0ZQUHB5VWEwMFNmN1A1SWhZSGFWOUtQMVpmOTAxOWh2VmxMUW9vblI5VEU5MHpNVkQ1SGRwbXBmSUlsUlluOFM1Qk1VOE1GUDdUQnFGWlBfcTFyWVNXY25JU2dPMXZPWUZzMGlqbU1Wa09KTm1ycm0tZlpHamNsZlJkd2FNQ0xmbm40LXgyRmkxQkY3X2RlUEdiRzEtUnJUUnpRRGRKenVQOV84OU1vYUVYRHp3cjdlQU9SZ1R1LUlHa0dLREpOdHVQSXRNbWFBVnpvelJaMTZ6WjBMd1FvZVpYMG1xVHhQMWhlYWl2VVU3dG04REdWeGJwUTRsby1WTTM1NlZXTFM1RmlxQWRTZ0lEM3luLTUyNTB6UnlocVgxX3JGRW9XUk5JZzhqUWRkQTd6Q1VNQ0lIaHpic1JOVWo2OXJVak9BQ2JSeXN3bHhOQkE?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxOUmVXWXZLS1BUNl9MaHVlWkJLTWc2VVBwVFdMR01RZlFqcmU1LWQ1WFFDMkt4LXRCanlnQW1Pcjk2NDlXT0t6LTlBR3Vwd2lfV1ptTUZvalFod1NxYmV5dTduNGhLdUhTUzFSX3E3cW83UjZGaHB4VC1JRXY1WEU4Xzgzb1hkaFcycENEejBWcW9JQzNMWVVub2pxTmk2VlJwTEI0OGRDOHoyOG41bTMycExzNXZYb011TmhlNXlBbkNPNDRJbFcxbnN5d09ieHkxUC13RjBCLWluZ3JKUHMzODFWX3pyVDUxLTl0X1pHSUF3QTlqWTNwbEZOS0NkbWh5VnF5U2ZyMEtCekpQS0lkMDRqdVlUYTJFMVBnMzN3VnRFNnNXR04yUkVGdGs4QzU0OFJWdXdFQ3Fua2FHU2hnanE3UndNUVhmZ1Z0bkxEZlc0QkVXT0RuN3dCSlc0WVhCVU9CdGwyMmVITTk4dXBTUUU3VkNJd1RiVEFIYWNjcjhmU3I3WV9sZzFIRnNieTNKZ0JRd0FuQUVFZk1hTzFFanlocUpSQ1huZkZ5TlFBRjlYbm5NamNPNjJCcWpvZXJGeEN6bjMwcnJJYk1md0VGNXhVRXNPYno3aUpTMk9LRTF0d3pLZ1R4NWRhclUwanVWaDhCSDNxUGlFUFNwVjh1UUpSMGNKQ29SM3dpWVlxTzhYMXhrOTZralE1T0VMaDNnbUw2dXNTbTUxeXFBVXQ1ZVJPcll6cVFmZkE2QnY0cGY3RVRHTU52OHh4QTBYUkpsbnBrWDlzRkZnWVNsRW5XUHdKaUljM1hqbHZzSUVtaTdPSTF1Mks2cnB0b1hqc2ZHQ05vQVJhQUdNeS1OaGI4ZVJ1VVRjZzRvVlNBeWE1OXA5VVp5YktteVZsU0VQdXo5NzRrQzVnM011cWJxX0ZQUHB5VWEwMFNmN1A1SWhZSGFWOUtQMVpmOTAxOWh2VmxMUW9vblI5VEU5MHpNVkQ1SGRwbXBmSUlsUlluOFM1Qk1VOE1GUDdUQnFGWlBfcTFyWVNXY25JU2dPMXZPWUZzMGlqbU1Wa09KTm1ycm0tZlpHamNsZlJkd2FNQ0xmbm40LXgyRmkxQkY3X2RlUEdiRzEtUnJUUnpRRGRKenVQOV84OU1vYUVYRHp3cjdlQU9SZ1R1LUlHa0dLREpOdHVQSXRNbWFBVnpvelJaMTZ6WjBMd1FvZVpYMG1xVHhQMWhlYWl2VVU3dG04REdWeGJwUTRsby1WTTM1NlZXTFM1RmlxQWRTZ0lEM3luLTUyNTB6UnlocVgxX3JGRW9XUk5JZzhqUWRkQTd6Q1VNQ0lIaHpic1JOVWo2OXJVak9BQ2JSeXN3bHhOQkE?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "AALR",
+   "cat": "company",
+   "title": "العامة لاستصلاح الأراضي تتفاوض مع بنك مصر لإعفائها من فوائد مديونية 21.1 مليون جنيه - https://www.youlyou.com/",
+   "d": "2026-12-30",
+   "pub": "https://www.youlyou.com/",
+   "url": "https://www.youlyou.com/133844",
    "via": "direct",
    "pubs": [
     {
-     "n": "جريدة حابي",
-     "u": "https://hapijournal.com/2026/12/30/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-2-55-%D9%85/",
+     "n": "https://www.youlyou.com/",
+     "u": "https://www.youlyou.com/133844",
+     "via": "direct"
+    },
+    {
+     "n": "القاهرة 24",
+     "u": "https://www.cairo24.com/2556573",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AALR",
+   "cat": "company",
+   "title": "تبيع أراضي وتتفاوض على الديون.. خطة إنقاذ العامة لاستصلاح الأراضي - اليوم السابع",
+   "d": "2026-12-30",
+   "pub": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQY0EyUFl3M0E5N0NjNUNiY1Y4b25Ua3F4MV9yLXJuTWNlOHB2OVBqM1VDZl9adWdTQ0FhLVJRSlBQZWNFS2ZJODFkRGZuNVVXdy11X0JyNVdwNTNpa2FyV2s2WlZBSVVzLV94b2w1TndXN2NLTGNpYkluUTgzejNUWDB6RmgzRnRRY2hiTDNxa254OGVYTUNaQUdTNnk2TU9DRzV1QU1fT21ibUx6OUZrNzl6Vi1lUndSQmk0eDYyOGJramRuVGFtdmpnSGdtMEZVSTk1MVlxa3hBRjJxY1hwZDNtQ3Y3MlJ3NFdBLWs0RXBtYlZwdUxpaTlJYUJDZzhTcEdFeXpYaWpRUHZvUUhkaUF5eHBrbndjYVRRTThZNXh3c0RjdUhGQkNTdVJYWGhDX1pYSTJid3N0M0pYSlBMaC1tVnpZZ2Ytenc5QTlBZ0ZUV1kwQjZUT1RuQWNJZDZ3bzFNUGNObXI5czQyOHlzV0RsNmJyTWRhRmVCQVVjLWxhRmtPUU9Ta0R3NEZzQ0RfNFp4QzJwU1p0cVFJNFg3a25McE9XWi0xRE9DYTRzMXlFSUV4UXJreVNZS01ob19xVkNlRGVxNDdsTUVfcjJHY2p3TFRsYUxlOU1oMEZuUF9ZN1ZUeUdvOFJiMTI0YlIxTy1TQWNtX00wbzZNMldwdS1RMGVnS1lrb0Z4MHFSZEROUHUzZ0Rz0gGSBEFVX3lxTE1HOVBod0NyXzJBTmNQNVRtTXhxQmV5WFB5NkIxNGhkY3daM0wxVjFVQmN4aXBuSnNJdFpEZHJOQlQwY1RJSDhrWWZhYU4tLWkyX0djcmgza2hxRnA5c3JRQkhEaDROYk0xOVAwa2VKU1IwMDIxQjRvM2NaRjNURmFTRC05d3pfb3FlQzhEZmx0NTNQOVZXTllzRG04X0Q4T3RKZFlfYXdiSEl2NE9NSFdNdFhVSFMwWFpnZFd6VEprR1pmb2xWcS1LQ0JIUXAtNnJpTWxhaXBZcHo3Zm84bnZpVnlMRHlfTWY3Z3VKZENZUGk4ZlBEZnFfMW9JTmtydlRLempPZ0lWdGZHYzB0WVFsd3Q1eGRnNnBMNFBKUG9NeTZ0S0ZIWjBYb2g1eFFCbWhVNHB3X2hlX2tuZV9IeXVVTGU4N0pPVzBMakJsNGJVbVN0aDVfVVJRcHAwUTViSm0yd2dFMDRJaVJSdS1TdDRITlZEM0ZkblZyMjRmQUx0Q015enNndVNONGVIVkVOby1TYUotamwydHVsOFF5dWxnbXc2UHZNcmZjckpIYTlTTG0yMnhrZ2tSTWYzVVY2SjZsekJpaVhZVGd0eE8xX3VBVGlIOWZRb1czajFrQUx0TFBXSTZNdjQwQWRlNU1FZlVhTy1Md0k0NHdaUU9vSUY0S0hlUXFfbzF3OHlJam1VZjlB?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "اليوم السابع",
+     "u": "https://news.google.com/rss/articles/CBMilwRBVV95cUxQY0EyUFl3M0E5N0NjNUNiY1Y4b25Ua3F4MV9yLXJuTWNlOHB2OVBqM1VDZl9adWdTQ0FhLVJRSlBQZWNFS2ZJODFkRGZuNVVXdy11X0JyNVdwNTNpa2FyV2s2WlZBSVVzLV94b2w1TndXN2NLTGNpYkluUTgzejNUWDB6RmgzRnRRY2hiTDNxa254OGVYTUNaQUdTNnk2TU9DRzV1QU1fT21ibUx6OUZrNzl6Vi1lUndSQmk0eDYyOGJramRuVGFtdmpnSGdtMEZVSTk1MVlxa3hBRjJxY1hwZDNtQ3Y3MlJ3NFdBLWs0RXBtYlZwdUxpaTlJYUJDZzhTcEdFeXpYaWpRUHZvUUhkaUF5eHBrbndjYVRRTThZNXh3c0RjdUhGQkNTdVJYWGhDX1pYSTJid3N0M0pYSlBMaC1tVnpZZ2Ytenc5QTlBZ0ZUV1kwQjZUT1RuQWNJZDZ3bzFNUGNObXI5czQyOHlzV0RsNmJyTWRhRmVCQVVjLWxhRmtPUU9Ta0R3NEZzQ0RfNFp4QzJwU1p0cVFJNFg3a25McE9XWi0xRE9DYTRzMXlFSUV4UXJreVNZS01ob19xVkNlRGVxNDdsTUVfcjJHY2p3TFRsYUxlOU1oMEZuUF9ZN1ZUeUdvOFJiMTI0YlIxTy1TQWNtX00wbzZNMldwdS1RMGVnS1lrb0Z4MHFSZEROUHUzZ0Rz0gGSBEFVX3lxTE1HOVBod0NyXzJBTmNQNVRtTXhxQmV5WFB5NkIxNGhkY3daM0wxVjFVQmN4aXBuSnNJdFpEZHJOQlQwY1RJSDhrWWZhYU4tLWkyX0djcmgza2hxRnA5c3JRQkhEaDROYk0xOVAwa2VKU1IwMDIxQjRvM2NaRjNURmFTRC05d3pfb3FlQzhEZmx0NTNQOVZXTllzRG04X0Q4T3RKZFlfYXdiSEl2NE9NSFdNdFhVSFMwWFpnZFd6VEprR1pmb2xWcS1LQ0JIUXAtNnJpTWxhaXBZcHo3Zm84bnZpVnlMRHlfTWY3Z3VKZENZUGk4ZlBEZnFfMW9JTmtydlRLempPZ0lWdGZHYzB0WVFsd3Q1eGRnNnBMNFBKUG9NeTZ0S0ZIWjBYb2g1eFFCbWhVNHB3X2hlX2tuZV9IeXVVTGU4N0pPVzBMakJsNGJVbVN0aDVfVVJRcHAwUTViSm0yd2dFMDRJaVJSdS1TdDRITlZEM0ZkblZyMjRmQUx0Q015enNndVNONGVIVkVOby1TYUotamwydHVsOFF5dWxnbXc2UHZNcmZjckpIYTlTTG0yMnhrZ2tSTWYzVVY2SjZsekJpaVhZVGd0eE8xX3VBVGlIOWZRb1czajFrQUx0TFBXSTZNdjQwQWRlNU1FZlVhTy1Md0k0NHdaUU9vSUY0S0hlUXFfbzF3OHlJam1VZjlB?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "UEFM",
+   "cat": "company",
+   "title": "«مطاحن مصر العليا» تحصل على تسهيل ائتماني بقيمة 27 مليون جنيه من البنك الزراعي - Pioneers Misr",
+   "d": "2026-12-29",
+   "pub": "Pioneers Misr",
+   "url": "https://pioneersmisr.com/126673/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "Pioneers Misr",
+     "u": "https://pioneersmisr.com/126673/",
+     "via": "direct"
+    },
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/2157117/%D9%85%D8%B7%D8%A7%D8%AD%D9%86-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D9%82%D8%B1%D8%B1-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%B3%D9%87%D9%8A%D9%84/",
+     "via": "direct"
+    },
+    {
+     "n": "بنكي",
+     "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55UDlWa2dZbmp1MGtFSVNaNk9YZEZMNmxhVTg1UU5VWmt5MW4zRnQ3cFpnQlNveGtpR2w3c1lCSzZqUlJ1a0kw?oc=5",
+     "via": "gn"
+    },
+    {
+     "n": "اخبارك نت",
+     "u": "https://news.google.com/rss/articles/CBMi1gVBVV95cUxPREFKRnNYazdxMjUtUFNrZVlTalZkSWluT001Ulo2Z2xrRFlkRzd1emVuaC0yTEd0TkRQVzFCeVd3VlI0OS05WlJLTGw3NkhMYXVPczhXSm1HanBNbEw2YjlYWmxYV3ZjRFFtWlMydnNaMmdzZU5tbFlVeFIzVjBmMmdoU0hXdENpYm1DSERiYURrZGhDQmNvN01lcy0tMjVhbTFRRDY4QkZEdDNxLTFoYlN5dTdTZjlwdlpKUFhDdzJfVnlDdWxBTFQyb1h3QVFFVDNlUVFHNDRfVkxHVXUzRDRTeG5RSjM3RWotcTJ2U0hiM0Vya1o4UTlpejVWcWs2c0daQVZzbEJsX1hURXZRSnhjRnprbkhSb0ZVUVltRzVobVVxeHhtQjdKVk9SS3AtR3NKeFItbHZJSmczMnpmQ3ZjaGVlZjluVEdhek14UE91Szh5anRESzBLbFJ1T1lWVHk2OTRUMVVsdFl3eVRSUzhoaG1YQlJvTGl2XzF4MFNOOS1hZG5USWlpTFpwYjR4UEFqaDVOQmdQSm5SM0NsMXN5a2xZS3NQa3l3YnkzMWJRNUtHSjRveU5hd0ptWWhaZ2NNMC1JdS11S2dCZS11WjlpNmV6Ym1xcWtSeHpOSi15TGhDenBrNWhFcDBfRTRQekNXZDJrVnptS3NsV0dGOElpNTU3aU9YXzB6VUxKdGtCTk9oTHlTVzNjNkNQOC1YX1ROYlJGcnlkcXVUSlFXR2xvNVg5elplcUdjczBhWVZNRzBCU3VIanJfUTR1Vk9NVWhseDZjSlIyS2ZndDBGWEJ6UUdSUDZaQVF6R1ZmUlgyT1dVdWF1OWFMdmNHRXVQdVVHTW15SHk2Q2RtcS1IMXFXeWxyR1pXbUpSOGxMeFd1QmlzVUFSa2g4aXZCcVZkSTZ3ZzJFSlFjZXRsTElrcjNDbVZ4dG9hVzRFVENTc3Z2UWhjUFE?oc=5",
+     "via": "gn"
+    },
+    {
+     "n": "جريدة البورصة",
+     "u": "https://alborsaanews.com/2026/12/29/2016823",
+     "via": "direct"
+    },
+    {
+     "n": "العالم اليوم",
+     "u": "https://alalamelyoum.co/303562/",
      "via": "direct"
     }
    ]
@@ -139,37 +1089,6 @@
   },
   {
    "t": "UEFM",
-   "cat": "company",
-   "title": "البنك الزراعي المصري يمنح شركة «مطاحن مصر العليا» تسهيل ائتماني بـ 27 مليون جنيه - بنكي",
-   "d": "2026-12-29",
-   "pub": "بنكي",
-   "url": "https://www.bankygate.com/204673",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "بنكي",
-     "u": "https://www.bankygate.com/204673",
-     "via": "direct"
-    },
-    {
-     "n": "اخبارك نت",
-     "u": "https://akhbarak.net/news/details/49635943/4/%D9%85%D8%B7%D8%A7%D8%AD%D9%86-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%B3%D9%87%D9%8A%D9%84-%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86%D9%8A-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-27-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
-     "via": "direct"
-    },
-    {
-     "n": "جريدة الاستثمار العربى",
-     "u": "https://estsmararabe.com/%D9%85%D8%B7%D8%A7%D8%AD%D9%86-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%B3%D9%87%D9%8A%D9%84-%D8%A7%D8%A6%D8%AA%D9%85/",
-     "via": "direct"
-    },
-    {
-     "n": "العالم اليوم",
-     "u": "https://alalamelyoum.co/303562/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "UEFM",
    "cat": "decisions",
    "title": "العنوان: مطاحن مصر العليا (UEFM.CA) قرارات مجلس ادارة الشركةاسم الشركة: مطاحن مصر العلياكود الترقيم الدولي: EGS30451C016كود رويترز: UE - مباشر",
    "d": "2026-12-29",
@@ -185,33 +1104,17 @@
    ]
   },
   {
-   "t": "UEFM",
+   "t": "RREI",
    "cat": "company",
-   "title": "\"مطاحن مصر العليا\" تقرر الحصول على تسهيل ائتماني بـ27 مليون جنيه - جريدة البورصة",
+   "title": "العنوان : الاستثمار العقاري العربي - اليكو (RREI.CA) - بيان من الشركةاسم الشركة: الاستثمار العقاري العربي - اليكوكود الترقيم الدولي: EGS65 - مباشر",
    "d": "2026-12-29",
-   "pub": "جريدة البورصة",
-   "url": "https://alborsaanews.com/2026/12/29/2016823",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/kw/now/announcements/4201113/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%8A%D9%83%D9%88-RREI-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%8A%D9%83%D9%88%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS65",
    "via": "direct",
    "pubs": [
     {
-     "n": "جريدة البورصة",
-     "u": "https://alborsaanews.com/2026/12/29/2016823",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MPCO",
-   "cat": "results",
-   "title": "إيرادات المنصورة للدواجن - جريدة المال",
-   "d": "2026-12-29",
-   "pub": "جريدة المال",
-   "url": "https://almalnews.com/tag/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86/1/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/tag/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86/1/",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/kw/now/announcements/4201113/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%8A%D9%83%D9%88-RREI-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%8A%D9%83%D9%88%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS65",
      "via": "direct"
     }
    ]
@@ -249,22 +1152,6 @@
    ]
   },
   {
-   "t": "HBCO",
-   "cat": "company",
-   "title": "تم ايقاف الورقة المالية - EGS23OD1C015 - هيبكو للاستثمارات التجارية والتنمية العقارية لمدة 10 دقائق لتجاوزها نسبة 5% - مباشر",
-   "d": "2026-12-29",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/4201054/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS23OD1C015-%D9%87%D9%8A%D8%A8%D9%83%D9%88-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-5",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/4201054/%D8%AA%D9%85-%D8%A7%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-EGS23OD1C015-%D9%87%D9%8A%D8%A8%D9%83%D9%88-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%85%D8%AF%D8%A9-10-%D8%AF%D9%82%D8%A7%D8%A6%D9%82-%D9%84%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D9%87%D8%A7-%D9%86%D8%B3%D8%A8%D8%A9-5",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "GSSC",
    "cat": "dividends",
    "title": "البورصة تعلن نهاية حق وموعد توزيع كوبون \"العامة للصوامع والتخزين\" - مباشر",
@@ -282,6 +1169,22 @@
   },
   {
    "t": "GSSC",
+   "cat": "dividends",
+   "title": "العنوان : العامة للصوامع والتخزين (GSSC.CA) - كوبون نقدياسم الشركة: العامة للصوامع والتخزينكود الترقيم الدولي: EGS30441C017كود رويترز - مباشر",
+   "d": "2026-12-29",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/news/eg/now/announcements/4201100/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-GSSC-CA-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D9%86%D9%82%D8%AF%D9%8A%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS30441C017%D9%83%D9%88%D8%AF-%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/news/eg/now/announcements/4201100/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-GSSC-CA-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D9%86%D9%82%D8%AF%D9%8A%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS30441C017%D9%83%D9%88%D8%AF-%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "GSSC",
    "cat": "company",
    "title": "11 يناير.. نهاية حق الحصول على التوزيع النقدي لـ العامة للصوامع والتخزين - مجلة البوصلة الاقتصادية",
    "d": "2026-12-29",
@@ -292,38 +1195,6 @@
     {
      "n": "مجلة البوصلة الاقتصادية",
      "u": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/11-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AD%D9%82-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%8A-%D9%84%D9%80-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B5%D9%88%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-433181",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "GOUR",
-   "cat": "company",
-   "title": "سعر سهم جورميه ايجيبت دوت كوم للاغذية - معلومات مباشر - مباشر",
-   "d": "2026-12-29",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/GOUR",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/GOUR",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "FNAR",
-   "cat": "decisions",
-   "title": "سعر سهم الفنار للمقاولات العمومية والإنشاءات والتجارة والاستيراد (FNAR) اليوم - آراب فاينانس",
-   "d": "2026-12-29",
-   "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/home/companyprofile/fnar",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/home/companyprofile/fnar",
      "via": "direct"
     }
    ]
@@ -362,22 +1233,6 @@
   },
   {
    "t": "ETEL",
-   "cat": "company",
-   "title": "موعد مباراة المصرية للاتصالات وحرس الحدود الجمعة 8 يناير والتوقعات - jadwallive.com",
-   "d": "2026-12-29",
-   "pub": "jadwallive.com",
-   "url": "https://jadwallive.com/match/1594975",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "jadwallive.com",
-     "u": "https://jadwallive.com/match/1594975",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ETEL",
    "cat": "results",
    "title": "مباراة المصرية للاتصالات ضد الإنتاج الحربي : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin - winwin.com",
    "d": "2026-12-29",
@@ -388,22 +1243,6 @@
     {
      "n": "winwin.com",
      "u": "https://www.winwin.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A-2026-12-29",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ELKA",
-   "cat": "company",
-   "title": "مشارق للاستثمار العقاري ترفع حصتها بالقاهرة للإسكان إلى 33.02% - آراب فاينانس",
-   "d": "2026-12-29",
-   "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/news/21509",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/news/21509",
      "via": "direct"
     }
    ]
@@ -425,54 +1264,65 @@
    ]
   },
   {
-   "t": "EGAS",
-   "cat": "company",
-   "title": "رئيس «إيجاس» يتفقد مقر «غاز مصر» الجديد بالعبور ويؤكد: سلامة المواطن أولوية قصوى والتوعية بالاستخدام الآمن مسؤولية مشتركة - جريدة باور نيوز الاخبارية",
+   "t": "CPCI",
+   "cat": "results",
+   "title": "%7.7 تراجعًا بأرباح القاهرة للأدوية بنهاية سبتمبر 2026 - آراب فاينانس",
    "d": "2026-12-29",
-   "pub": "جريدة باور نيوز الاخبارية",
-   "url": "https://powernews.cc/?p",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D9%8B%D8%A7-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1",
    "via": "direct",
    "pubs": [
     {
-     "n": "جريدة باور نيوز الاخبارية",
-     "u": "https://powernews.cc/?p",
-     "via": "direct"
-    },
-    {
-     "n": "أهل مصر",
-     "u": "https://ahlmasrnews.com/news/egypt-news/13513616/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D9%82%D8%B1-%D8%B4%D8%B1%D9%83%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1",
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D9%8B%D8%A7-%D8%A8%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%AF%D9%88%D9%8A%D8%A9-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "EGAS",
+   "t": "CPCI",
    "cat": "company",
-   "title": "افتتاح مقر شركة غاز مصر بالعبور - أهل مصر",
+   "title": "القيم العادلة لسهم القاهرة للادوية والصناعات الكيماوية - معلومات مباشر - مباشر",
    "d": "2026-12-29",
-   "pub": "أهل مصر",
-   "url": "https://ahlmasrnews.com/tags/1470111/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D9%82%D8%B1-%D8%B4%D8%B1%D9%83%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/CPCI/fair-values",
    "via": "direct",
    "pubs": [
     {
-     "n": "أهل مصر",
-     "u": "https://ahlmasrnews.com/tags/1470111/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D9%82%D8%B1-%D8%B4%D8%B1%D9%83%D8%A9-%D8%BA%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1-%D8%A8%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/CPCI/fair-values",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "EFID",
+   "t": "COSG",
    "cat": "company",
-   "title": "شركة «إيديتا» للصناعات الغذائية - جريدة المال",
+   "title": "القاهرة للزيوت والصابون (COSG) - مفكرة الشركات | مباشر - مباشر",
    "d": "2026-12-29",
-   "pub": "جريدة المال",
-   "url": "https://almalnews.com/tag/%D8%B4%D8%B1%D9%83%D8%A9-%C2%AB%D8%A5%D9%8A%D8%AF%D9%8A%D8%AA%D8%A7%C2%BB-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9/1/",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/COSG/calendar",
    "via": "direct",
    "pubs": [
     {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/tag/%D8%B4%D8%B1%D9%83%D8%A9-%C2%AB%D8%A5%D9%8A%D8%AF%D9%8A%D8%AA%D8%A7%C2%BB-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9/1/",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/COSG/calendar",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "BONY",
+   "cat": "company",
+   "title": "القوائم المالية بنيان للتنمية والتجارة - معلومات مباشر - مباشر",
+   "d": "2026-12-29",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/BONY/financial-statements",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/BONY/financial-statements",
      "via": "direct"
     }
    ]
@@ -490,42 +1340,21 @@
      "n": "النهار أونلاين",
      "u": "https://www.ennaharonline.com/%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-5-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D8%A5%D8%AB%D8%B1-%D9%86%D8%B4%D9%88%D8%A8-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D9%8A%D8%A9/",
      "via": "direct"
-    },
-    {
-     "n": "الحياة",
-     "u": "https://elhayat.dz/%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9-5-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D9%86%D8%A7%D9%8A%D8%A9-%D8%A8%D8%B9%D9%8A/",
-     "via": "direct"
     }
    ]
   },
   {
-   "t": "BONY",
-   "cat": "decisions",
-   "title": "البورصة تعلن تنفيذ آلية استقرار سعر سهم بنيان بـ 68.5 مليون جنيه - آراب فاينانس",
-   "d": "2026-12-29",
-   "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/news/29221",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/news/29221",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "BONY",
+   "t": "ATQA",
    "cat": "company",
-   "title": "إصابة 5 أشخاص في حريق بناية سكنية بعين البنيان - Elmoudjaz",
+   "title": "القيم العادلة لسهم مصر الوطنية للصلب ش م م (عتاقة) - معلومات مباشر - مباشر",
    "d": "2026-12-29",
-   "pub": "Elmoudjaz",
-   "url": "https://elmoudjaz.dz/posts/asab-5-ashkhas-bdyk-fy-altnfs-athr-hryk-bbnay-skny-fy-aayn-albnyan",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/ATQA/fair-values",
    "via": "direct",
    "pubs": [
     {
-     "n": "Elmoudjaz",
-     "u": "https://elmoudjaz.dz/posts/asab-5-ashkhas-bdyk-fy-altnfs-athr-hryk-bbnay-skny-fy-aayn-albnyan",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/ATQA/fair-values",
      "via": "direct"
     }
    ]
@@ -536,12 +1365,28 @@
    "title": "عتاقة تحصل على تسهيلات ائتمانية بقيمة 53.9 مليون جنيه من بنكي الإمارات دبي الوطني والإسكندرية - جريدة المال",
    "d": "2026-12-29",
    "pub": "جريدة المال",
-   "url": "https://almalnews.com/2157109/%D8%B9%D8%AA%D8%A7%D9%82%D8%A9-%D8%AA%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-53/",
-   "via": "direct",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYlpuOU1ncjExRmZtMVoydDkwZUh2VFNyVzNJMEZveXRwNEpBZnNSV2cxaUFiLVFzUVhXQldBaGkzN3hIb0NiekZMSnI4OTBjaC1XN2VmcjNpXzJ5TXlrU2UtRENIU20xS3RTWVUyblJXcWdILWRncmtTdzhPck00NGxqNWl0U0h0U1hzWVo1cFh1cm5oSm9vY3p4QnNLRTBrbVl2ZW9NOHlBRnZ6QmRZYmRGM0Z6aHJqQlJwUGlOd2lVSl9wNkljU3dPYllNNHp1bGxkaVpObG90NlFBTmd1X2o0MTF3ajVzWEFBcVBFTkJiSEsxR1hmaFRramNrbHJTY0VYVXNXYjRrRzYwdE5wLWozaUtIVTNNckJqVVhCMS1McG5sYTFEbWQyZ2lPX25uakt5T3JHSm1BaW91VkkxSW9ZTFlTeGl6NmZ6YWJCV20?oc=5",
+   "via": "gn",
    "pubs": [
     {
      "n": "جريدة المال",
-     "u": "https://almalnews.com/2157109/%D8%B9%D8%AA%D8%A7%D9%82%D8%A9-%D8%AA%D8%AD%D8%B5%D9%84-%D8%B9%D9%84%D9%89-%D8%AA%D8%B3%D9%87%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-53/",
+     "u": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOYlpuOU1ncjExRmZtMVoydDkwZUh2VFNyVzNJMEZveXRwNEpBZnNSV2cxaUFiLVFzUVhXQldBaGkzN3hIb0NiekZMSnI4OTBjaC1XN2VmcjNpXzJ5TXlrU2UtRENIU20xS3RTWVUyblJXcWdILWRncmtTdzhPck00NGxqNWl0U0h0U1hzWVo1cFh1cm5oSm9vY3p4QnNLRTBrbVl2ZW9NOHlBRnZ6QmRZYmRGM0Z6aHJqQlJwUGlOd2lVSl9wNkljU3dPYllNNHp1bGxkaVpObG90NlFBTmd1X2o0MTF3ajVzWEFBcVBFTkJiSEsxR1hmaFRramNrbHJTY0VYVXNXYjRrRzYwdE5wLWozaUtIVTNNckJqVVhCMS1McG5sYTFEbWQyZ2lPX25uakt5T3JHSm1BaW91VkkxSW9ZTFlTeGl6NmZ6YWJCV20?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "AMOC",
+   "cat": "company",
+   "title": "الدعم والمقاومة لسهم الاسكندرية للزيوت المعدنية (أموك) - معلومات مباشر - مباشر",
+   "d": "2026-12-29",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/AMOC/support-resistance",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/AMOC/support-resistance",
      "via": "direct"
     }
    ]
@@ -558,6 +1403,27 @@
     {
      "n": "آراب فاينانس",
      "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-%D8%AA%D9%82%D9%84%D8%B5-%D8%A8%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1%D9%87%D8%A7-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1-2026",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AMES",
+   "cat": "company",
+   "title": "الاسكندرية للخدمات الطبية المركز الطبي الجديد - جريدة المال",
+   "d": "2026-12-29",
+   "pub": "جريدة المال",
+   "url": "https://almalnews.com/tag/%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF/1/",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/tag/%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF/1/",
+     "via": "direct"
+    },
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/AMES/price-movement",
      "via": "direct"
     }
    ]
@@ -600,22 +1466,6 @@
    ]
   },
   {
-   "t": "SPMD",
-   "cat": "company",
-   "title": "شركة سبيد ميديكال (SPMD) - حركة السعر | مباشر - مباشر",
-   "d": "2026-12-28",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/SPMD/price-movement",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/SPMD/price-movement",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "SKPC",
    "cat": "dividends",
    "title": "اليوم.. نهاية الحق في كوبون \"سيدي كرير للبتروكيماويات\" - مباشر",
@@ -648,33 +1498,81 @@
    ]
   },
   {
-   "t": "SKPC",
-   "cat": "dividends",
-   "title": "«سيدي كرير للبتروكيماويات» تصرف 50 قرشًا للسهم كوبونًا نقديًا اعتبارًا من 31 ديسمبر | أموال الغد - اخبارك نت",
+   "t": "SIPC",
+   "cat": "company",
+   "title": "سبأ الدولية للأدوية والصناعات الكيماوية (SIPC) - التقارير البحثية | مباشر - مباشر",
    "d": "2026-12-28",
-   "pub": "اخبارك نت",
-   "url": "http://akhbarak.net/news/details/49633740/4/%D8%B3%D9%8A%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B1-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B5%D8%B1%D9%81-50-%D9%82%D8%B1%D8%B4-%D8%A7-%D9%84%D9%84%D8%B3%D9%87%D9%85-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7-%D9%86%D9%82%D8%AF%D9%8A-%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7-%D9%85%D9%86-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/SIPC/research-reports",
    "via": "direct",
    "pubs": [
     {
-     "n": "اخبارك نت",
-     "u": "http://akhbarak.net/news/details/49633740/4/%D8%B3%D9%8A%D8%AF%D9%8A-%D9%83%D8%B1%D9%8A%D8%B1-%D9%84%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A7%D8%AA-%D8%AA%D8%B5%D8%B1%D9%81-50-%D9%82%D8%B1%D8%B4-%D8%A7-%D9%84%D9%84%D8%B3%D9%87%D9%85-%D9%83%D9%88%D8%A8%D9%88%D9%86-%D8%A7-%D9%86%D9%82%D8%AF%D9%8A-%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7-%D9%85%D9%86-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/SIPC/research-reports",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "FNAR",
-   "cat": "company",
-   "title": "​\"الفنار للمقاولات\" تتقدم بمستندات قيد أسهم مجانية لزيادة رأسمالها - مباشر",
+   "t": "ORWE",
+   "cat": "decisions",
+   "title": "النساجون الشرقيون للسجاد (ORWE) - إفصاحات القوائم المالية | مباشر - مباشر",
    "d": "2026-12-28",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/21595358/%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA-%D9%82%D9%8A%D8%AF-%D8%A3%D8%B3%D9%87%D9%85-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84%D9%87%D8%A7",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/ORWE/disclosures",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/news/21595358/%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D9%85%D8%B3%D8%AA%D9%86%D8%AF%D8%A7%D8%AA-%D9%82%D9%8A%D8%AF-%D8%A3%D8%B3%D9%87%D9%85-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84%D9%87%D8%A7",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/ORWE/disclosures",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "NIPH",
+   "cat": "company",
+   "title": "الدعم والمقاومة لسهم النيل للادوية والصناعات الكيماوية - النيل - معلومات مباشر - مباشر",
+   "d": "2026-12-28",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/NIPH/support-resistance",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/NIPH/support-resistance",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ISMA",
+   "cat": "company",
+   "title": "الاسماعيلية مصر للدواجن (ISMA) - التقارير | مباشر - مباشر",
+   "d": "2026-12-28",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/ISMA/profile/reports",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/ISMA/profile/reports",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ISMA",
+   "cat": "results",
+   "title": "إعلانات أرباح الاسماعيلية مصر للدواجن - معلومات مباشر - مباشر",
+   "d": "2026-12-28",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/ISMA/earnings",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/ISMA/earnings",
      "via": "direct"
     }
    ]
@@ -719,68 +1617,20 @@
   {
    "t": "FIRE",
    "cat": "company",
-   "title": "العنوان : الاولى للاستثمار والتنمية العقارية (FIRE.CA) بيان من الشركةاسم الشركة : الاولى للاستثمار والتنمية العقاريةكود الترقيم الدولي : EGS - مباشر",
+   "title": "تأجيل الحكم في استئنافات قضية «الأولى للاستثمار» بشأن مشروع «العز تاورز» إلى 31 ديسمبر - أموال الغد",
    "d": "2026-12-28",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/4200839/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-FIRE-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS",
+   "pub": "أموال الغد",
+   "url": "https://amwalalghad.com/2026/12/28/%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/",
    "via": "direct",
    "pubs": [
     {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/4200839/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-FIRE-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "FIRE",
-   "cat": "company",
-   "title": "تأجيل الحكم في استئنافات قضية «الأولى للاستثمار» بشأن مشروع «العز تاورز» إلى 31 ديسمبر | أموال الغد - اخبارك نت",
-   "d": "2026-12-28",
-   "pub": "اخبارك نت",
-   "url": "https://akhbarak.net/news/details/49633861/4/%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B9%D8%B2-%D8%AA%D8%A7%D9%88%D8%B1%D8%B2-%D8%A5%D9%84%D9%89-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "اخبارك نت",
-     "u": "https://akhbarak.net/news/details/49633861/4/%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A8%D8%B4%D8%A3%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%B9%D8%B2-%D8%AA%D8%A7%D9%88%D8%B1%D8%B2-%D8%A5%D9%84%D9%89-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+     "n": "أموال الغد",
+     "u": "https://amwalalghad.com/2026/12/28/%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81%D8%A7%D8%AA-%D9%82%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/",
      "via": "direct"
     },
     {
      "n": "جريدة المال",
      "u": "https://almalnews.com/2156941/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%AA%D9%85%D8%AF-%D8%A3%D8%AC%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D9%81%D9%8A-%D8%AF%D8%B9%D9%88%D9%89-%C2%AB%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ETEL",
-   "cat": "company",
-   "title": "جمال حكماً للقاء المصرية للاتصالات والإنتاج الحربي في الجولة 19 لدوري المحترفين - الاتحاد المصري لكرة القدم",
-   "d": "2026-12-28",
-   "pub": "الاتحاد المصري لكرة القدم",
-   "url": "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%85%D8%A7%D9%84-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-19-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "الاتحاد المصري لكرة القدم",
-     "u": "https://www.efa.com.eg/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D9%85%D8%A7%D9%84-%D8%AD%D9%83%D9%85%D8%A7-%D9%84%D9%84%D9%82%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-19-%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "EGAS",
-   "cat": "company",
-   "title": "لزيادة إنتاج البترول والغاز.. مصر تستهدف حفر 15 بئراً خلال الربع الأول 2027 - ايكونومي بلس",
-   "d": "2026-12-28",
-   "pub": "ايكونومي بلس",
-   "url": "https://economyplusme.com/ar/news/35132",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "ايكونومي بلس",
-     "u": "https://economyplusme.com/ar/news/35132",
      "via": "direct"
     }
    ]
@@ -802,17 +1652,17 @@
    ]
   },
   {
-   "t": "EFID",
-   "cat": "decisions",
-   "title": "العنوان : ايديتا للصناعات الغذائية (EFID.CA) - ملخص قرارات الجمعية العامة غير العاديةاسم الشركة: ايديتا للصناعات الغذائيةكود الترقيم الدو - مباشر",
+   "t": "COSG",
+   "cat": "company",
+   "title": "إحصائيات تداول القاهرة للزيوت والصابون - معلومات مباشر - مباشر",
    "d": "2026-12-28",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/4200753/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%8A%D8%AF%D9%8A%D8%AA%D8%A7-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-EFID-CA-%D9%85%D9%84%D8%AE%D8%B5-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%8A%D8%AF%D9%8A%D8%AA%D8%A7-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/COSG/volume-statistics",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/4200753/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%8A%D8%AF%D9%8A%D8%AA%D8%A7-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-EFID-CA-%D9%85%D9%84%D8%AE%D8%B5-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%8A%D8%AF%D9%8A%D8%AA%D8%A7-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/COSG/volume-statistics",
      "via": "direct"
     }
    ]
@@ -839,65 +1689,33 @@
    ]
   },
   {
-   "t": "CCAP",
-   "cat": "company",
-   "title": "القلعة للاستثمارات المالية ش م م (CCAP) - حركة السعر | مباشر - مباشر",
-   "d": "2026-12-28",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/CCAP/price-movement",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/CCAP/price-movement",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "BONY",
-   "cat": "company",
-   "title": "هزة أرضية بشدة 3.2 درجة شمال غرب عين البنيان بالعاصمة - أخبار دزاير",
-   "d": "2026-12-28",
-   "pub": "أخبار دزاير",
-   "url": "https://akhbardzair.dz/%D9%87%D8%B2%D8%A9-%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9-%D8%A8%D8%B4%D8%AF%D8%A9-3-2-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8-%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%86%D9%8A/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "أخبار دزاير",
-     "u": "https://akhbardzair.dz/%D9%87%D8%B2%D8%A9-%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9-%D8%A8%D8%B4%D8%AF%D8%A9-3-2-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8-%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D9%86%D9%8A/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "BONY",
    "cat": "company",
    "title": "رجال الأعمال يراهنون على فوري ومصر الجديدة ويتخارجون من بنيان وإم إم جروب - اليوم السابع",
    "d": "2026-12-28",
    "pub": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/12/28/%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%8A%D8%B1%D8%A7%D9%87%D9%86%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D9%81%D9%88%D8%B1%D9%8A-%D9%88%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D9%8A%D8%AA%D8%AE%D8%A7%D8%B1%D8%AC%D9%88%D9%86-%D9%85%D9%86-%D8%A8%D9%86%D9%8A%D8%A7%D9%86/7671170",
-   "via": "direct",
+   "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQbkQ1bnNESUVKWm9mMXF5NWYyM3d3cTV3NnNQTHQ0ZTFtdTJkRHU1VS1KdmctekZKdlZ3dGZiQ1RJMURBU0pVd3k4a3JuRUlDUk91NmZmMUR5eFZETWlyTm5iNEJNX19OZmpQc3J4amk5YlBYMHZhNnBNQm5sN1l4T2VnN0VNY0hrcGd3TTdjVjBraFQxdmZ2RWsxYk9NLUtZUVVXdUdMcU1FUlFUVW1TTnVXbVJGQURLNzdVQnl6UjVlM1RxMXJjSmpNbWszbi1xM05lNGdqWUM4N1FMQnpSbEhfX0RpVm1FVUlJNHpNa2tDR0liN09OY2FUc1h2N3FrUjZzd1FlQlJMYjBWNGdLRHhCS1Z5NXg1bzFYZmNpX3JRczZQQm4xclVzaXZHdUVJMVpLbWx3NEUtRmwzZlFSREdWeGJkdGtGUHhITGlpWGx0aTdXVmhJVjlDejZ6NVNBU2RXYUU3MzU4c1c2enhJdUxtSzhhbTduVF8zMm9Ubk9HVTBUMWcxbTRuWkYzVWJCQzdYX1dubk5QdjdnTC02QjBpTXhNWVh1YXBzVUc3UlRTeVhqcUl2cFpra25mdUhzZzdPT0pQNTFyeWY2a0x1eTVDRTFrMkVYMDlfVFNjdEw0NWVXN1Q3a1RldmgzT2Frc3dyeDI5U08yY2JYcG42R1FOQTV1eknSAYIEQVVfeXFMT19EM1MzUmljV1ZkLVRQSGNKaDU3RFBkVFI1UnQxMENkQmVjNjhVYmdtUE9GUHlabzJoZWRKbUlGR3Z0UENGMDJibFpSMWNzOGw5RVpGbUNZUlJRYkpDR2JYZ1lKQzZ4cUhPWFVKRzdFc1pfejJvd3VjZ1pfVlFCSFlzQm5kR1VEbkIzLW9TV1JUTjdZM29jYnlnOHg3S1VRWVRnalVjU1FiWjdFWlB5WTRPODdyYTZULW5GaGdMWUFQSV9Ba1hIRFg0WFlkQVRFWFd2T3JzdTd1YTJ1eUd0OS0weXJYR1FtcHYzbHNWNjI5R2EyX0J2N1RsYkdrWGowY2g5TG9OYUNxUnEwdmN6ZGtsY2NEQlBhRXltbkh3cWRnT3lnU3d5dGc2N2R5U25YZWhtQkJyWHpmZk5JNEZRcWNWZE80N2puR3FGUWRQNVo1VVU4ZWlzc0JnQm1VV1ZzUzBiUTVnTkljUVRFbkh4VTZwZzVVZno5Q25neHBUMVp3UDVHRlgxckVZTTRpNWV2OE12QU56cXpLcVI0TTNBMjdvV3UxLW9NWC1rM2stUHYycE9jQndsUkwzRTZTaDBwVzJSeEZ4STFBb3NRRlNycGNlcGVra3lGaWhfd3UyeWZ2QXpGSTliSXNQTU9jSDA3V1VFYm9lQnpORmlXb21RWGVwdw?oc=5",
+   "via": "gn",
    "pubs": [
     {
      "n": "اليوم السابع",
-     "u": "https://www.youm7.com/story/2026/12/28/%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%8A%D8%B1%D8%A7%D9%87%D9%86%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D9%81%D9%88%D8%B1%D9%8A-%D9%88%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D9%8A%D8%AA%D8%AE%D8%A7%D8%B1%D8%AC%D9%88%D9%86-%D9%85%D9%86-%D8%A8%D9%86%D9%8A%D8%A7%D9%86/7671170",
-     "via": "direct"
+     "u": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQbkQ1bnNESUVKWm9mMXF5NWYyM3d3cTV3NnNQTHQ0ZTFtdTJkRHU1VS1KdmctekZKdlZ3dGZiQ1RJMURBU0pVd3k4a3JuRUlDUk91NmZmMUR5eFZETWlyTm5iNEJNX19OZmpQc3J4amk5YlBYMHZhNnBNQm5sN1l4T2VnN0VNY0hrcGd3TTdjVjBraFQxdmZ2RWsxYk9NLUtZUVVXdUdMcU1FUlFUVW1TTnVXbVJGQURLNzdVQnl6UjVlM1RxMXJjSmpNbWszbi1xM05lNGdqWUM4N1FMQnpSbEhfX0RpVm1FVUlJNHpNa2tDR0liN09OY2FUc1h2N3FrUjZzd1FlQlJMYjBWNGdLRHhCS1Z5NXg1bzFYZmNpX3JRczZQQm4xclVzaXZHdUVJMVpLbWx3NEUtRmwzZlFSREdWeGJkdGtGUHhITGlpWGx0aTdXVmhJVjlDejZ6NVNBU2RXYUU3MzU4c1c2enhJdUxtSzhhbTduVF8zMm9Ubk9HVTBUMWcxbTRuWkYzVWJCQzdYX1dubk5QdjdnTC02QjBpTXhNWVh1YXBzVUc3UlRTeVhqcUl2cFpra25mdUhzZzdPT0pQNTFyeWY2a0x1eTVDRTFrMkVYMDlfVFNjdEw0NWVXN1Q3a1RldmgzT2Frc3dyeDI5U08yY2JYcG42R1FOQTV1eknSAYIEQVVfeXFMT19EM1MzUmljV1ZkLVRQSGNKaDU3RFBkVFI1UnQxMENkQmVjNjhVYmdtUE9GUHlabzJoZWRKbUlGR3Z0UENGMDJibFpSMWNzOGw5RVpGbUNZUlJRYkpDR2JYZ1lKQzZ4cUhPWFVKRzdFc1pfejJvd3VjZ1pfVlFCSFlzQm5kR1VEbkIzLW9TV1JUTjdZM29jYnlnOHg3S1VRWVRnalVjU1FiWjdFWlB5WTRPODdyYTZULW5GaGdMWUFQSV9Ba1hIRFg0WFlkQVRFWFd2T3JzdTd1YTJ1eUd0OS0weXJYR1FtcHYzbHNWNjI5R2EyX0J2N1RsYkdrWGowY2g5TG9OYUNxUnEwdmN6ZGtsY2NEQlBhRXltbkh3cWRnT3lnU3d5dGc2N2R5U25YZWhtQkJyWHpmZk5JNEZRcWNWZE80N2puR3FGUWRQNVo1VVU4ZWlzc0JnQm1VV1ZzUzBiUTVnTkljUVRFbkh4VTZwZzVVZno5Q25neHBUMVp3UDVHRlgxckVZTTRpNWV2OE12QU56cXpLcVI0TTNBMjdvV3UxLW9NWC1rM2stUHYycE9jQndsUkwzRTZTaDBwVzJSeEZ4STFBb3NRRlNycGNlcGVra3lGaWhfd3UyeWZ2QXpGSTliSXNQTU9jSDA3V1VFYm9lQnpORmlXb21RWGVwdw?oc=5",
+     "via": "gn"
     }
    ]
   },
   {
-   "t": "AXPH",
+   "t": "BIGP",
    "cat": "company",
-   "title": "العنوان: الاسكندرية للادوية والصناعات الكيماوية (AXPH.CA) - محضر إجتماع الجمعية العامة العادية المنعقدة في 29/10/2026 (موثق)اسم الشركة: الاسكندر - مباشر",
+   "title": "بى اى جى للتجارة والاستثمار (BIGP) - حركة السعر | مباشر - مباشر",
    "d": "2026-12-28",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/4200836/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AF%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-AXPH-CA-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A5%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%82%D8%AF%D8%A9-%D9%81%D9%8A-29-10-2026-%D9%85%D9%88%D8%AB%D9%82-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/BIGP/price-movement",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/4200836/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AF%D9%88%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-AXPH-CA-%D9%85%D8%AD%D8%B6%D8%B1-%D8%A5%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%82%D8%AF%D8%A9-%D9%81%D9%8A-29-10-2026-%D9%85%D9%88%D8%AB%D9%82-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/BIGP/price-movement",
      "via": "direct"
     }
    ]
@@ -920,6 +1738,22 @@
   },
   {
    "t": "AXPH",
+   "cat": "results",
+   "title": "بنمو 34.2%.. صافي أرباح الإسكندرية للأدوية يرتفع إلى 524.8 مليون جنيه خلال 2025-2026 - القاهرة 24",
+   "d": "2026-12-28",
+   "pub": "القاهرة 24",
+   "url": "https://www.cairo24.com/2555446",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "القاهرة 24",
+     "u": "https://www.cairo24.com/2555446",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AXPH",
    "cat": "company",
    "title": "انتهى عمرها على الورق وما زالت تنتج.. 168 مليون أصول مستهلكة فى الإسكندرية للأدوية - اليوم السابع",
    "d": "2026-12-28",
@@ -930,6 +1764,22 @@
     {
      "n": "اليوم السابع",
      "u": "https://www.youm7.com/story/2026/12/28/%D8%A7%D9%86%D8%AA%D9%87%D9%89-%D8%B9%D9%85%D8%B1%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%B1%D9%82-%D9%88%D9%85%D8%A7-%D8%B2%D8%A7%D9%84%D8%AA-%D8%AA%D9%86%D8%AA%D8%AC-168-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A3%D8%B5%D9%88%D9%84/7671886",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "AXPH",
+   "cat": "decisions",
+   "title": "عمومية \"الإسكندرية للأدوية\" تُقر توزيع 80 جنيهًا للسهم - جريدة البورصة",
+   "d": "2026-12-28",
+   "pub": "جريدة البورصة",
+   "url": "https://alborsaanews.com/2026/12/28/2016606",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "جريدة البورصة",
+     "u": "https://alborsaanews.com/2026/12/28/2016606",
      "via": "direct"
     }
    ]
@@ -947,111 +1797,21 @@
      "n": "مباشر",
      "u": "https://www.mubasher.info/markets/EGX/stocks/APSW/time-and-sales",
      "via": "direct"
-    },
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/tag/%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A8%D9%88%D9%84%D9%81%D8%A7%D8%B1%D8%A7-%D9%84%D9%84%D8%BA%D8%B2%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%AC/1/",
-     "via": "direct"
-    },
-    {
-     "n": "عالم المال",
-     "u": "https://alamalmal.net/tagnews/265189/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%A8%D9%88%D9%84%D9%81%D8%A7%D8%B1%D8%A7-%D9%84%D9%84%D8%BA%D8%B2%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%AC-%E2%80%93-%D9%8A%D9%88%D9%86%D9%8A%D8%B1%D8%A7%D8%A8%C2%BB/1",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AALR",
-   "cat": "decisions",
-   "title": "20 يناير.. عمومية \"العامة لاستصلاح الأراضي\" تناقش استمرارها وتخفيض الخسائر المرحلة - مجلة البوصلة الاقتصادية",
-   "d": "2026-12-28",
-   "pub": "مجلة البوصلة الاقتصادية",
-   "url": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/20-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%87%D8%A7-%D9%88%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-433105",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مجلة البوصلة الاقتصادية",
-     "u": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/20-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%87%D8%A7-%D9%88%D8%AA%D8%AE%D9%81%D9%8A%D8%B6-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-433105",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AALR",
-   "cat": "decisions",
-   "title": "20 يناير.. عمومية \"العامة لاستصلاح الأراضي\" تبحث استمرار الشركة - جريدة البورصة",
-   "d": "2026-12-28",
-   "pub": "جريدة البورصة",
-   "url": "https://alborsaanews.com/2026/12/28/2016513",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة البورصة",
-     "u": "https://alborsaanews.com/2026/12/28/2016513",
-     "via": "direct"
     }
    ]
   },
   {
    "t": "AALR",
    "cat": "company",
-   "title": "«العامة لاستصلاح الأراضي» تدعو لعموميتين في 20 يناير لمناقشة الاستمرارية وتعديل شروط الحضور | أموال الغد - اخبارك نت",
+   "title": "«العامة لاستصلاح الأراضي» تدعو لعموميتين في 20 يناير لمناقشة الاستمرارية وتعديل شروط الحضور - أموال الغد",
    "d": "2026-12-28",
-   "pub": "اخبارك نت",
-   "url": "https://www.akhbarak.net/news/details/49633860/4/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-20-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
+   "pub": "أموال الغد",
+   "url": "https://amwalalghad.com/2026/12/28/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D8%B9%D9%85%D9%88%D9%85/",
    "via": "direct",
    "pubs": [
     {
-     "n": "اخبارك نت",
-     "u": "https://www.akhbarak.net/news/details/49633860/4/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-20-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D9%84%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%AD%D8%B6%D9%88%D8%B1-%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%BA%D8%AF",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AALR",
-   "cat": "company",
-   "title": "العنوان : العامة لاستصلاح الاراضي و التنمية و التعمير (AALR.CA) - بيان من الشركةاسم الشركة: العامة لاستصلاح الاراضي و التنمية و التعميركود - مباشر",
-   "d": "2026-12-28",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/sa/now/announcements/4200846/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A-%D9%88-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1-AALR-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A-%D9%88-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1%D9%83%D9%88%D8%AF",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/news/sa/now/announcements/4200846/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A-%D9%88-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1-AALR-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A7%D8%B1%D8%A7%D8%B6%D9%8A-%D9%88-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88-%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1%D9%83%D9%88%D8%AF",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ZEOT",
-   "cat": "company",
-   "title": "العنوان : الزيوت المستخلصة ومنتجاتها (ZEOT.CA) - بيان من الشركةاسم الشركة: الزيوت المستخلصة ومنتجاتهاكود الترقيم الدولي: EGS38251C012 | مباشر - مباشر",
-   "d": "2026-12-27",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/1637459/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7-ZEOT-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS38251C012",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/1637459/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7-ZEOT-CA-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A9-%D9%88%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS38251C012",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "UPMS",
-   "cat": "company",
-   "title": "اسم الشركة : الاتحاد الصيدلي للخدمات الطبية والاستثماركود الترقيم الدولي : EGS3I1D1C015كود رويترز : UPMS.CAالقوائم المالية عن الف | مباشر - مباشر",
-   "d": "2026-12-27",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/1502757/%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS3I1D1C015%D9%83%D9%88%D8%AF-%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-UPMS-CA%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D9%81",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/1502757/%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A-%D9%84%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-EGS3I1D1C015%D9%83%D9%88%D8%AF-%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-UPMS-CA%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A7%D9%84%D9%81",
+     "n": "أموال الغد",
+     "u": "https://amwalalghad.com/2026/12/28/%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D8%B9%D9%85%D9%88%D9%85/",
      "via": "direct"
     }
    ]
@@ -1073,33 +1833,65 @@
    ]
   },
   {
-   "t": "ORWE",
+   "t": "SPMD",
    "cat": "company",
-   "title": "النساجون الشرقيون للسجاد (ORWE) - الصفقات | مباشر - مباشر",
+   "title": "تقارير إخبارية شركة سبيد ميديكال - معلومات مباشر - مباشر",
    "d": "2026-12-27",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/ORWE/time-and-sales",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/SPMD/news/analysis",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/ORWE/time-and-sales",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/SPMD/news/analysis",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "ROTO",
+   "cat": "company",
+   "title": "رواد السياحة (ROTO) - الإدارة | مباشر - مباشر",
+   "d": "2026-12-27",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/ROTO/management",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/ROTO/management",
      "via": "direct"
     }
    ]
   },
   {
    "t": "MBSC",
-   "cat": "decisions",
-   "title": "العنوان : مصر بنى سويف للاسمنت (MBSC.CA) قرار لجنة القيد بجلستها المنعقدة بتاريخ 29/06/2022اسم الشركة : مصر بنى سويف للاسمنتكود الترقيم الدو | مباشر - مباشر",
+   "cat": "company",
+   "title": "القوائم المالية مصر بنى سويف للأسمنت - معلومات مباشر - مباشر",
    "d": "2026-12-27",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/eg/now/announcements/1434808/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%85%D8%B5%D8%B1-%D8%A8%D9%86%D9%89-%D8%B3%D9%88%D9%8A%D9%81-%D9%84%D9%84%D8%A7%D8%B3%D9%85%D9%86%D8%AA-MBSC-CA-%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%A8%D8%AC%D9%84%D8%B3%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%82%D8%AF%D8%A9-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-29-06-2022%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A8%D9%86%D9%89-%D8%B3%D9%88%D9%8A%D9%81-%D9%84%D9%84%D8%A7%D8%B3%D9%85%D9%86%D8%AA%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/MBSC/financial-statements",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/news/eg/now/announcements/1434808/%D8%A7%D9%84%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%85%D8%B5%D8%B1-%D8%A8%D9%86%D9%89-%D8%B3%D9%88%D9%8A%D9%81-%D9%84%D9%84%D8%A7%D8%B3%D9%85%D9%86%D8%AA-MBSC-CA-%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-%D8%A8%D8%AC%D9%84%D8%B3%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%82%D8%AF%D8%A9-%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-29-06-2022%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A8%D9%86%D9%89-%D8%B3%D9%88%D9%8A%D9%81-%D9%84%D9%84%D8%A7%D8%B3%D9%85%D9%86%D8%AA%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AF%D9%88",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/MBSC/financial-statements",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "KRDI",
+   "cat": "company",
+   "title": "نهر الخير للتنمية والأستثمار الزراعى والخدمات البيئية (KRDI) - كبار الملاك | مباشر - مباشر",
+   "d": "2026-12-27",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/KRDI/major-shareholders",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/KRDI/major-shareholders",
      "via": "direct"
     }
    ]
@@ -1121,49 +1913,38 @@
    ]
   },
   {
-   "t": "ETEL",
+   "t": "GSSC",
    "cat": "company",
-   "title": "المصرية للاتصالات تتحول إلى مصدر للعملة الأجنبية - اليوم السابع",
+   "title": "العامة للصوامع والتخزين (GSSC) - مفكرة الشركات | مباشر - مباشر",
    "d": "2026-12-27",
-   "pub": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/12/27/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%AF%D8%B1-%D9%84%D9%84%D8%B9%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9/7670484",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/GSSC/calendar",
    "via": "direct",
    "pubs": [
     {
-     "n": "اليوم السابع",
-     "u": "https://www.youm7.com/story/2026/12/27/%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AA%D8%AD%D9%88%D9%84-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%AF%D8%B1-%D9%84%D9%84%D8%B9%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9/7670484",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/GSSC/calendar",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "ETEL",
-   "cat": "company",
-   "title": "«أهل مصر» تنعي والد الرئيس التنفيذي للشركة المصرية للاتصالات - أهل مصر",
+   "t": "ETRS",
+   "cat": "market",
+   "title": "المؤشرات المالية المصرية لخدمات النقل والتجارة (إيجيترانس نوسكو) - معلومات مباشر - مباشر",
    "d": "2026-12-27",
-   "pub": "أهل مصر",
-   "url": "https://ahlmasrnews.com/news/technology/13513315/%D8%A3%D9%87%D9%84-%D9%85%D8%B5%D8%B1-%D8%AA%D9%86%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/ETRS/ratios",
    "via": "direct",
    "pubs": [
     {
-     "n": "أهل مصر",
-     "u": "https://ahlmasrnews.com/news/technology/13513315/%D8%A3%D9%87%D9%84-%D9%85%D8%B5%D8%B1-%D8%AA%D9%86%D8%B9%D9%8A-%D9%88%D8%A7%D9%84%D8%AF-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA",
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/ETRS/ratios",
      "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ETEL",
-   "cat": "company",
-   "title": "«بوابة الأهرام» تنعى والد المهندس تامر المهدي الرئيس التنفيذي للمصرية للاتصالات - بوابة الأهرام",
-   "d": "2026-12-27",
-   "pub": "بوابة الأهرام",
-   "url": "https://gate.ahram.org.eg/News/6040976.aspx",
-   "via": "direct",
-   "pubs": [
+    },
     {
-     "n": "بوابة الأهرام",
-     "u": "https://gate.ahram.org.eg/News/6040976.aspx",
+     "n": "جريدة المال",
+     "u": "https://almalnews.com/tag/%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%C2%AB%D8%A5%D9%8A%D8%AC%D9%8A%D8%AA%D8%B1%D8%A7%D9%86%D8%B3-%E2%80%93/1/",
      "via": "direct"
     }
    ]
@@ -1361,6 +2142,59 @@
    ]
   },
   {
+   "t": "INEG",
+   "cat": "company",
+   "title": "«المجموعة المتكاملة للأعمال الهندسية» تتصدر تداولات سوق الشركات الصغيرة بنهاية الأسبوع - فيتو",
+   "d": "2026-12-25",
+   "pub": "فيتو",
+   "url": "https://www.vetogate.com/5798848",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "فيتو",
+     "u": "https://www.vetogate.com/5798848",
+     "via": "direct"
+    },
+    {
+     "n": "خبر صح",
+     "u": "https://watan.khabars7.com/358638/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AA%D8%B5%D8%AF%D8%B1-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "BONY",
+   "cat": "company",
+   "title": "البورصة تكشف عن السعر النهائي ونسبة التغطية للطرح الخاص لبنيان - آراب فاينانس",
+   "d": "2026-12-25",
+   "pub": "آراب فاينانس",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WZm9yUVQ0cGxPWUxsdVh3bDhkMFVTSlZlQ2t4X2FVS2p3RXpvbkFfSU1SYVVRUTVyLXF1S2tDQlR1Z0xOLU1vVEo4N1d3bXIzakZR?oc=5",
+   "via": "gn",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WZm9yUVQ0cGxPWUxsdVh3bDhkMFVTSlZlQ2t4X2FVS2p3RXpvbkFfSU1SYVVRUTVyLXF1S2tDQlR1Z0xOLU1vVEo4N1d3bXIzakZR?oc=5",
+     "via": "gn"
+    }
+   ]
+  },
+  {
+   "t": "ACGC",
+   "cat": "results",
+   "title": "16% ارتفاعًا في أرباح العربية لحليج الأقطان خلال 2022 - آراب فاينانس",
+   "d": "2026-12-25",
+   "pub": "آراب فاينانس",
+   "url": "https://www.arabfinance.com/ar/news/2869",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "آراب فاينانس",
+     "u": "https://www.arabfinance.com/ar/news/2869",
+     "via": "direct"
+    }
+   ]
+  },
+  {
    "t": "ZEOT",
    "cat": "company",
    "title": "الزيوت المستخلصة ومنتجاتها (ZEOT) - آراء المحللين | مباشر - مباشر",
@@ -1391,130 +2225,50 @@
      "via": "direct"
     },
     {
-     "n": "عالم المال",
-     "u": "https://alamalmal.net/article/946815/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B4%D8%AA%D8%B1%D9%8A-191-%D8%A3%D9%84%D9%81-%D8%B3%D9%87%D9%85",
-     "via": "direct"
-    },
-    {
      "n": "جريدة المال",
      "u": "https://almalnews.com/2157164/%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B4%D8%AA%D8%B1%D9%8A-243206-%D8%B3%D9%87%D9%85/",
      "via": "direct"
     },
     {
      "n": "مجلة البوصلة الاقتصادية",
-     "u": "http://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B4%D8%AA%D8%B1%D9%8A-115-%D8%A3%D9%84%D9%81-%D8%B3%D9%87%D9%85-%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-433204",
+     "u": "https://alboslanews.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D8%A7%D9%84/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B4%D8%AA%D8%B1%D9%8A-115-%D8%A3%D9%84%D9%81-%D8%B3%D9%87%D9%85-%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-433204",
+     "via": "direct"
+    },
+    {
+     "n": "عالم المال",
+     "u": "https://alamalmal.net/article/947007/%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B4%D8%AA%D8%B1%D9%8A-115-%D8%A3%D9%84%D9%81-%D8%B3%D9%87%D9%85",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "POUL",
+   "t": "RACC",
    "cat": "company",
-   "title": "القاهرة للدواجن (POUL) - التحليل الأساسي | مباشر - مباشر",
+   "title": "راية لخدمات مراكز الاتصالات (RACC) - الإستثمارات | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/POUL/fundamental-analysis",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/RACC/investments",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/POUL/fundamental-analysis",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/RACC/investments",
      "via": "direct"
     }
    ]
   },
   {
-   "t": "OCPH",
+   "t": "PRDC",
    "cat": "company",
-   "title": "اكتوبر فارما ش م م (OCPH) - بيانات الشركة | مباشر - مباشر",
+   "title": "بايونيرز بروبرتيز للتنمية العمرانية بي ار اي جروب (PRDC) - التقارير | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/OCPH/profile",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/PRDC/profile/reports",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/OCPH/profile",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "OCPH",
-   "cat": "company",
-   "title": "إجراءات اكتوبر فارما - معلومات مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/OCPH/corporate-action",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/OCPH/corporate-action",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "NIPH",
-   "cat": "company",
-   "title": "النيل للادوية والصناعات الكيماوية - النيل (NIPH) - التحليل الفني | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/NIPH/technical-analysis",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/NIPH/technical-analysis",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MPCO",
-   "cat": "company",
-   "title": "المنصورة للدواجن (MPCO) - الإدارة | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/MPCO/management",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/MPCO/management",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MPCO",
-   "cat": "market",
-   "title": "المؤشرات المالية المنصورة للدواجن - معلومات مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/MPCO/ratios",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/MPCO/ratios",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MPCO",
-   "cat": "decisions",
-   "title": "المنصورة للدواجن تقرر زيادة رأس المال - آراب فاينانس",
-   "d": "2026-12-24",
-   "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/news/26335",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/news/26335",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/PRDC/profile/reports",
      "via": "direct"
     }
    ]
@@ -1536,27 +2290,6 @@
    ]
   },
   {
-   "t": "KRDI",
-   "cat": "company",
-   "title": "نهر الخير للتنمية والأستثمار الزراعى والخدمات البيئية (KRDI) - التحليل الفني | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/KRDI/technical-analysis",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/KRDI/technical-analysis",
-     "via": "direct"
-    },
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/home/companyprofile/krdi",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "KORA",
    "cat": "company",
    "title": "قرة لمشروعات الطاقة والاستثمار (KORA) - التقارير | مباشر - مباشر",
@@ -1568,22 +2301,6 @@
     {
      "n": "مباشر",
      "u": "https://www.mubasher.info/markets/EGX/stocks/KORA/profile/reports",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ISMA",
-   "cat": "company",
-   "title": "الاسماعيلية مصر للدواجن (ISMA) - التحليل الأساسي | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/ISMA/fundamental-analysis",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/ISMA/fundamental-analysis",
      "via": "direct"
     }
    ]
@@ -1607,15 +2324,15 @@
   {
    "t": "INEG",
    "cat": "company",
-   "title": "المجموعة المتكاملة للاعمال الهندسية ش م م (INEG) - حديث السوق | مباشر - مباشر",
+   "title": "المجموعة المتكاملة للاعمال الهندسية ش م م (INEG) - المساهمين | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/INEG/market-talk",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/INEG/stake-holders",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/INEG/market-talk",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/INEG/stake-holders",
      "via": "direct"
     }
    ]
@@ -1642,38 +2359,17 @@
    ]
   },
   {
-   "t": "HBCO",
-   "cat": "company",
-   "title": "هيبكو للاستثمارات التجارية والتنمية العقارية (HBCO) - حركة السعر | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/HBCO/price-movement",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/HBCO/price-movement",
-     "via": "direct"
-    },
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/home/companyprofile/hbco",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "GTWL",
-   "cat": "market",
-   "title": "المؤشرات المالية جولدن تكس للاصواف - معلومات مباشر - مباشر",
+   "cat": "company",
+   "title": "جولدن تكس للاصواف (GTWL) - حركة السعر | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/GTWL/ratios",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/GTWL/price-movement",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/GTWL/ratios",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/GTWL/price-movement",
      "via": "direct"
     }
    ]
@@ -1695,70 +2391,6 @@
    ]
   },
   {
-   "t": "GGRN",
-   "cat": "company",
-   "title": "الدعم والمقاومة لسهم جو جرين للاستثمار الزراعي والتنمية - معلومات مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/GGRN/support-resistance",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/GGRN/support-resistance",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "FNAR",
-   "cat": "decisions",
-   "title": "16 يناير.. عمومية \"الفنار للمقاولات\" تناقش إضافة نشاط جديد - عالم المال",
-   "d": "2026-12-24",
-   "pub": "عالم المال",
-   "url": "https://alamalmal.net/article/946545/16-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A5%D8%B6%D8%A7%D9%81%D8%A9",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "عالم المال",
-     "u": "https://alamalmal.net/article/946545/16-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%B1-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A5%D8%B6%D8%A7%D9%81%D8%A9",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "FIRE",
-   "cat": "company",
-   "title": "الأولى للاستثمار والتنمية العقارية (FIRE) - التقسيم | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/FIRE/segmentation",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/FIRE/segmentation",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ETRS",
-   "cat": "results",
-   "title": "إعلانات أرباح المصرية لخدمات النقل والتجارة (إيجيترانس نوسكو) - معلومات مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/ETRS/earnings",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/ETRS/earnings",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "ELKA",
    "cat": "decisions",
    "title": "القاهرة للإسكان تُقر التقدم بعرض شراء لرفع حصتها لـ90% في المتحدة - آراب فاينانس",
@@ -1775,49 +2407,17 @@
    ]
   },
   {
-   "t": "EGCH",
-   "cat": "company",
-   "title": "القوائم المالية الصناعات الكيماوية المصرية - معلومات مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/EGCH/financial-statements",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/EGCH/financial-statements",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "EGAS",
-   "cat": "company",
-   "title": "غاز مصر تبحث فرص التعاون مع هيئة تنظيم البترول النيجيرية - بترونيوز",
-   "d": "2026-12-24",
-   "pub": "بترونيوز",
-   "url": "https://petro-news.com/184579",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "بترونيوز",
-     "u": "https://petro-news.com/184579",
-     "via": "direct"
-    }
-   ]
-  },
-  {
    "t": "EFID",
    "cat": "company",
-   "title": "ايديتا للصناعات الغذائية ش م م (EFID) - التقديرات | مباشر - مباشر",
+   "title": "ايديتا للصناعات الغذائية ش م م (EFID) - آراء المحللين | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/EFID/estimates",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/EFID/analyst-opinion",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/EFID/estimates",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/EFID/analyst-opinion",
      "via": "direct"
     }
    ]
@@ -1839,54 +2439,33 @@
    ]
   },
   {
+   "t": "DAPH",
+   "cat": "company",
+   "title": "التعمير والاستشارات الهندسية ش م م (DAPH) - مفكرة الشركات | مباشر - مباشر",
+   "d": "2026-12-24",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/DAPH/calendar",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/DAPH/calendar",
+     "via": "direct"
+    }
+   ]
+  },
+  {
    "t": "CPCI",
-   "cat": "company",
-   "title": "القاهرة للادوية والصناعات الكيماوية (CPCI) - التحليل الأساسي | مباشر - مباشر",
+   "cat": "decisions",
+   "title": "القاهرة للادوية والصناعات الكيماوية (CPCI) - إفصاحات القوائم المالية | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/CPCI/fundamental-analysis",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/CPCI/disclosures",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/CPCI/fundamental-analysis",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "COSG",
-   "cat": "company",
-   "title": "مساهم يرفع حصته في القاهرة للزيوت والصابون إلى 4.96% - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/news/21594706/%D9%85%D8%B3%D8%A7%D9%87%D9%85-%D9%8A%D8%B1%D9%81%D8%B9-%D8%AD%D8%B5%D8%AA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A5%D9%84%D9%89-4-96",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/news/21594706/%D9%85%D8%B3%D8%A7%D9%87%D9%85-%D9%8A%D8%B1%D9%81%D8%B9-%D8%AD%D8%B5%D8%AA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D8%B5%D8%A7%D8%A8%D9%88%D9%86-%D8%A5%D9%84%D9%89-4-96",
-     "via": "direct"
-    },
-    {
-     "n": "almotawwer.com",
-     "u": "https://almotawwer.com/stock-exchange-and-stocks/338808/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "COSG",
-   "cat": "company",
-   "title": "القاهرة للزيوت والصابون (COSG) - مفكرة الشركات | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/COSG/calendar",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/COSG/calendar",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/CPCI/disclosures",
      "via": "direct"
     }
    ]
@@ -1903,6 +2482,11 @@
     {
      "n": "Pioneers Misr",
      "u": "https://pioneersmisr.com/126388/",
+     "via": "direct"
+    },
+    {
+     "n": "almotawwer.com",
+     "u": "https://almotawwer.com/stock-exchange-and-stocks/338808/",
      "via": "direct"
     }
    ]
@@ -1926,15 +2510,31 @@
   {
    "t": "CEFM",
    "cat": "company",
-   "title": "مطاحن مصر الوسطى (CEFM) - التقارير | مباشر - مباشر",
+   "title": "مطاحن مصر الوسطى (CEFM) - التقارير البحثية | مباشر - مباشر",
    "d": "2026-12-24",
    "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/CEFM/profile/reports",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/CEFM/research-reports",
    "via": "direct",
    "pubs": [
     {
      "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/CEFM/profile/reports",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/CEFM/research-reports",
+     "via": "direct"
+    }
+   ]
+  },
+  {
+   "t": "CAED",
+   "cat": "company",
+   "title": "القاهرة للخدمات التعليمية (CAED) - كبار الملاك | مباشر - مباشر",
+   "d": "2026-12-24",
+   "pub": "مباشر",
+   "url": "https://www.mubasher.info/markets/EGX/stocks/CAED/major-shareholders",
+   "via": "direct",
+   "pubs": [
+    {
+     "n": "مباشر",
+     "u": "https://www.mubasher.info/markets/EGX/stocks/CAED/major-shareholders",
      "via": "direct"
     }
    ]
@@ -1942,47 +2542,15 @@
   {
    "t": "BONY",
    "cat": "company",
-   "title": "محافظ القاهرة يهنئ بطريرك الروم الأرثوذكس بعيد الميلاد ويؤكد: المصريون شركاء في بنيان واحد - صدى البلد",
+   "title": "عبدالله آل حامد: بالعزم قام اتحادنا.. وبالعزم علا بنياننا - الاتحاد للأخبار",
    "d": "2026-12-24",
-   "pub": "صدى البلد",
-   "url": "https://www.elbalad.news/7230971",
+   "pub": "الاتحاد للأخبار",
+   "url": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4713970/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A2%D9%84-%D8%AD%D8%A7%D9%85%D8%AF--%D8%A8%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%82%D8%A7%D9%85-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%86%D8%A7---%D9%88%D8%A8%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D8%B9%D9%84%D8%A7-%D8%A8%D9%86%D9%8A%D8%A7%D9%86%D9%86%D8%A7",
    "via": "direct",
    "pubs": [
     {
-     "n": "صدى البلد",
-     "u": "https://www.elbalad.news/7230971",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "BIGP",
-   "cat": "company",
-   "title": "بى اى جى للتجارة والاستثمار (BIGP) - بيانات الشركة | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/BIGP/profile",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/BIGP/profile",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AXPH",
-   "cat": "company",
-   "title": "الاسكندرية للادوية والصناعات الكيماوية (AXPH) - مقارنة الشركات | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/AXPH/companies-comparison",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/AXPH/companies-comparison",
+     "n": "الاتحاد للأخبار",
+     "u": "https://www.aletihad.ae/news/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/4713970/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A2%D9%84-%D8%AD%D8%A7%D9%85%D8%AF--%D8%A8%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D9%82%D8%A7%D9%85-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%86%D8%A7---%D9%88%D8%A8%D8%A7%D9%84%D8%B9%D8%B2%D9%85-%D8%B9%D9%84%D8%A7-%D8%A8%D9%86%D9%8A%D8%A7%D9%86%D9%86%D8%A7",
      "via": "direct"
     }
    ]
@@ -1999,378 +2567,6 @@
     {
      "n": "المصري اليوم",
      "u": "https://www.almasryalyoum.com/news/details/4446907",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AMOC",
-   "cat": "company",
-   "title": "الاسكندرية للزيوت المعدنية (AMOC) - بيانات الشركة | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/AMOC/profile",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/AMOC/profile",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AMOC",
-   "cat": "company",
-   "title": "إجراءات الاسكندرية للزيوت المعدنية (أموك) - معلومات مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/AMOC/corporate-action",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/AMOC/corporate-action",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AMES",
-   "cat": "company",
-   "title": "الاسكندرية للخدمات الطبية المركز الطبي الجديد - الإسكندرية ش.م.م (AMES) - الصفقات | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/AMES/time-and-sales",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/AMES/time-and-sales",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "AFMC",
-   "cat": "company",
-   "title": "مطاحن ومخابز الإسكندرية (AFMC) - بيانات الشركة | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/AFMC/profile",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/AFMC/profile",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ACGC",
-   "cat": "company",
-   "title": "العربية لحليج الأقطان (ACGC) - التحليل الأساسي | مباشر - مباشر",
-   "d": "2026-12-24",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/ACGC/fundamental-analysis",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/ACGC/fundamental-analysis",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "VERT",
-   "cat": "company",
-   "title": "فرتيكا للصناعة والتجارة (VERT) - الصفقات | مباشر - مباشر",
-   "d": "2026-12-23",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/VERT/time-and-sales",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/VERT/time-and-sales",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "SPMD",
-   "cat": "results",
-   "title": "الصحة تخسر والقطن يكسب.. سبيد ميديكال 61 مليون خسائر وحليج الأقطان 24 مليون أرباح - اليوم السابع",
-   "d": "2026-12-23",
-   "pub": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%AE%D8%B3%D8%B1-%D9%88%D8%A7%D9%84%D9%82%D8%B7%D9%86-%D9%8A%D9%83%D8%B3%D8%A8-%D8%B3%D8%A8%D9%8A%D8%AF-%D9%85%D9%8A%D8%AF%D9%8A%D9%83%D8%A7%D9%84-61-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D9%88%D8%AD%D9%84%D9%8A%D8%AC/7665589",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "اليوم السابع",
-     "u": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%AE%D8%B3%D8%B1-%D9%88%D8%A7%D9%84%D9%82%D8%B7%D9%86-%D9%8A%D9%83%D8%B3%D8%A8-%D8%B3%D8%A8%D9%8A%D8%AF-%D9%85%D9%8A%D8%AF%D9%8A%D9%83%D8%A7%D9%84-61-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D9%88%D8%AD%D9%84%D9%8A%D8%AC/7665589",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "SPMD",
-   "cat": "company",
-   "title": "خسائر سبيد ميديكال ترتفع إلى 61.4 مليون جنيه بأول 9 شهور من 2026 - https://www.youlyou.com/",
-   "d": "2026-12-23",
-   "pub": "https://www.youlyou.com/",
-   "url": "https://www.youlyou.com/126776",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "https://www.youlyou.com/",
-     "u": "https://www.youlyou.com/126776",
-     "via": "direct"
-    },
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2155841/%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%B3%D8%A8%D9%8A%D8%AF-%D9%85%D9%8A%D8%AF%D9%8A%D9%83%D8%A7%D9%84-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-61-4/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "SPMD",
-   "cat": "company",
-   "title": "سبيد ميديكال تعلن عن ارتفاع خسائرها إلى 61.4 مليون جنيه في أول 9 أشهر من 2026 - mltzm.com",
-   "d": "2026-12-23",
-   "pub": "mltzm.com",
-   "url": "https://www.mltzm.com/28449",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "mltzm.com",
-     "u": "https://www.mltzm.com/28449",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MPCO",
-   "cat": "results",
-   "title": "المنصورة للدواجن تخطط للتوسع في الإمارات وتحقيق قفزات قياسية في الأرباح - جريدة المال",
-   "d": "2026-12-23",
-   "pub": "جريدة المال",
-   "url": "https://almalnews.com/2155742/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AA%D8%AD%D9%82%D9%8A%D9%82/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2155742/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%AA%D8%AD%D9%82%D9%8A%D9%82/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MPCO",
-   "cat": "company",
-   "title": "المنصورة للدواجن تُبرم شراكة مع بن بطي والشرقية لإنشاء مزرعة في الإمارات - جريدة المال",
-   "d": "2026-12-23",
-   "pub": "جريدة المال",
-   "url": "https://almalnews.com/2155758/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D9%8F%D8%A8%D8%B1%D9%85-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D8%A8%D9%86-%D8%A8%D8%B7%D9%8A/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2155758/%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%AA%D9%8F%D8%A8%D8%B1%D9%85-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D8%A8%D9%86-%D8%A8%D8%B7%D9%8A/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "MOSC",
-   "cat": "company",
-   "title": "عميل يرفع نسبة مساهمته بالقاهرة للزيوت والصابون - آراب فاينانس",
-   "d": "2026-12-23",
-   "pub": "آراب فاينانس",
-   "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPbi10VDJRZjFvS29NSlp1a2RVa2YyNEJNWHNDWWhyenBYWE9CUTR3LVNINXZwWTlLMU5sVmpYSUx1WTJzeDdDYXlNS0Zma0ZjaTJzWUhvTmdUN2tLWmsxeWwtWVRodkZoaERXaVNZMHRmMHhKSFNPeGIyT0NrY3Y2NnpucFI2a3VkajVFWE5xb3kzSHdmeHNTQVhMcjJIUE5WUEE2SHRnaTNqSGFJM3pEYzd2VUpiMHBfc01mS2dTSGJ1Qk84b3JZVi1VN3hwNFlnZnVYQWZ4bXh4eG9MNE9tSU9mZ0Z0eERSdHc4NHRBVHFpVHNHM1FXc3NmemVxVzZLS3Jmc1BWT2huaUh4a0V2Y3VhdGdzTzBiWF9ockhkd2RzSnltTXpMVVVVbzRZRjl4b3pjOElyaU00SV9Tand3S1hWVV9GUExEM2U3aWh1eFpBYUxRU2pKMmFHMlZ0MElZd0JGcVlRd3ZKWWgyWkdZbm02UWh5YWlsdm56dXNLODBtUWpVTEdZQ1diSnJ6cGVhNGVkR3V2b3liNmZhT3gzT3dPN0Z6REhONDdR?oc=5",
-   "via": "gn",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPbi10VDJRZjFvS29NSlp1a2RVa2YyNEJNWHNDWWhyenBYWE9CUTR3LVNINXZwWTlLMU5sVmpYSUx1WTJzeDdDYXlNS0Zma0ZjaTJzWUhvTmdUN2tLWmsxeWwtWVRodkZoaERXaVNZMHRmMHhKSFNPeGIyT0NrY3Y2NnpucFI2a3VkajVFWE5xb3kzSHdmeHNTQVhMcjJIUE5WUEE2SHRnaTNqSGFJM3pEYzd2VUpiMHBfc01mS2dTSGJ1Qk84b3JZVi1VN3hwNFlnZnVYQWZ4bXh4eG9MNE9tSU9mZ0Z0eERSdHc4NHRBVHFpVHNHM1FXc3NmemVxVzZLS3Jmc1BWT2huaUh4a0V2Y3VhdGdzTzBiWF9ockhkd2RzSnltTXpMVVVVbzRZRjl4b3pjOElyaU00SV9Tand3S1hWVV9GUExEM2U3aWh1eFpBYUxRU2pKMmFHMlZ0MElZd0JGcVlRd3ZKWWgyWkdZbm02UWh5YWlsdm56dXNLODBtUWpVTEdZQ1diSnJ6cGVhNGVkR3V2b3liNmZhT3gzT3dPN0Z6REhONDdR?oc=5",
-     "via": "gn"
-    }
-   ]
-  },
-  {
-   "t": "MAAL",
-   "cat": "company",
-   "title": "مرسيليا المصرية الخليجية للاستثمار العقارى (MAAL) - التقسيم | مباشر - مباشر",
-   "d": "2026-12-23",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/MAAL/segmentation",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/MAAL/segmentation",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "KRDI",
-   "cat": "company",
-   "title": "بقيمة 24.9 مليون جنيه.. نهر الخير تتعاقد مع مديرية الشؤون الصحية بالقاهرة لمدة عام - جريدة المال",
-   "d": "2026-12-23",
-   "pub": "جريدة المال",
-   "url": "https://almalnews.com/2155757/%D8%A8%D9%82%D9%8A%D9%85%D8%A9-24-9-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "جريدة المال",
-     "u": "https://almalnews.com/2155757/%D8%A8%D9%82%D9%8A%D9%85%D8%A9-24-9-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1/",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "KRDI",
-   "cat": "company",
-   "title": "«نهر الخير» تتعاقد مع «صحة القاهرة» لتقديم خدمات النظافة بقيمة 24.99 مليون جنيه - أموال الغد",
-   "d": "2026-12-23",
-   "pub": "أموال الغد",
-   "url": "https://amwalalghad.com/2026/12/23/%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-%D8%AA%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D8%AA/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "أموال الغد",
-     "u": "https://amwalalghad.com/2026/12/23/%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-%D8%AA%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%84%D8%AA/",
-     "via": "direct"
-    },
-    {
-     "n": "جريدة البورصة",
-     "u": "https://alborsaanews.com/2026/12/23/2015615",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "INEG",
-   "cat": "company",
-   "title": "اكتتاب زيادة رأسمال المجموعة المتكاملة للأعمال الهندسية يُغطى 343.95 مرة - آراب فاينانس",
-   "d": "2026-12-23",
-   "pub": "آراب فاينانس",
-   "url": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%83%D8%AA%D8%AA%D8%A7%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://www.arabfinance.com/ar/news/newdetails/%D8%A7%D9%83%D8%AA%D8%AA%D8%A7%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B1%D8%A3%D8%B3%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "FIRE",
-   "cat": "company",
-   "title": "الأردن الأولى للإستثمار (FRST) - التحليل الأساسي | مباشر - مباشر",
-   "d": "2026-12-23",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/ASE/stocks/FRST/fundamental-analysis",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/ASE/stocks/FRST/fundamental-analysis",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "EFID",
-   "cat": "company",
-   "title": "إيديتا للصناعات الغذائية توقع اتفاقية تصنيع لدى الغير مع فيوتشر فودز للصناعات الغذائية - القاهرة 24",
-   "d": "2026-12-23",
-   "pub": "القاهرة 24",
-   "url": "https://www.cairo24.com/2552673",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "القاهرة 24",
-     "u": "https://www.cairo24.com/2552673",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "DAPH",
-   "cat": "company",
-   "title": "التعمير والاستشارات الهندسية ش م م (DAPH) - التقسيم | مباشر - مباشر",
-   "d": "2026-12-23",
-   "pub": "مباشر",
-   "url": "https://www.mubasher.info/markets/EGX/stocks/DAPH/segmentation",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "مباشر",
-     "u": "https://www.mubasher.info/markets/EGX/stocks/DAPH/segmentation",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "COSG",
-   "cat": "company",
-   "title": "عميل يرفع نسبة مساهمته بالقاهرة للزيوت والصابون - آراب فاينانس",
-   "d": "2026-12-23",
-   "pub": "آراب فاينانس",
-   "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPbi10VDJRZjFvS29NSlp1a2RVa2YyNEJNWHNDWWhyenBYWE9CUTR3LVNINXZwWTlLMU5sVmpYSUx1WTJzeDdDYXlNS0Zma0ZjaTJzWUhvTmdUN2tLWmsxeWwtWVRodkZoaERXaVNZMHRmMHhKSFNPeGIyT0NrY3Y2NnpucFI2a3VkajVFWE5xb3kzSHdmeHNTQVhMcjJIUE5WUEE2SHRnaTNqSGFJM3pEYzd2VUpiMHBfc01mS2dTSGJ1Qk84b3JZVi1VN3hwNFlnZnVYQWZ4bXh4eG9MNE9tSU9mZ0Z0eERSdHc4NHRBVHFpVHNHM1FXc3NmemVxVzZLS3Jmc1BWT2huaUh4a0V2Y3VhdGdzTzBiWF9ockhkd2RzSnltTXpMVVVVbzRZRjl4b3pjOElyaU00SV9Tand3S1hWVV9GUExEM2U3aWh1eFpBYUxRU2pKMmFHMlZ0MElZd0JGcVlRd3ZKWWgyWkdZbm02UWh5YWlsdm56dXNLODBtUWpVTEdZQ1diSnJ6cGVhNGVkR3V2b3liNmZhT3gzT3dPN0Z6REhONDdR?oc=5",
-   "via": "gn",
-   "pubs": [
-    {
-     "n": "آراب فاينانس",
-     "u": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPbi10VDJRZjFvS29NSlp1a2RVa2YyNEJNWHNDWWhyenBYWE9CUTR3LVNINXZwWTlLMU5sVmpYSUx1WTJzeDdDYXlNS0Zma0ZjaTJzWUhvTmdUN2tLWmsxeWwtWVRodkZoaERXaVNZMHRmMHhKSFNPeGIyT0NrY3Y2NnpucFI2a3VkajVFWE5xb3kzSHdmeHNTQVhMcjJIUE5WUEE2SHRnaTNqSGFJM3pEYzd2VUpiMHBfc01mS2dTSGJ1Qk84b3JZVi1VN3hwNFlnZnVYQWZ4bXh4eG9MNE9tSU9mZ0Z0eERSdHc4NHRBVHFpVHNHM1FXc3NmemVxVzZLS3Jmc1BWT2huaUh4a0V2Y3VhdGdzTzBiWF9ockhkd2RzSnltTXpMVVVVbzRZRjl4b3pjOElyaU00SV9Tand3S1hWVV9GUExEM2U3aWh1eFpBYUxRU2pKMmFHMlZ0MElZd0JGcVlRd3ZKWWgyWkdZbm02UWh5YWlsdm56dXNLODBtUWpVTEdZQ1diSnJ6cGVhNGVkR3V2b3liNmZhT3gzT3dPN0Z6REhONDdR?oc=5",
-     "via": "gn"
-    }
-   ]
-  },
-  {
-   "t": "ATQA",
-   "cat": "decisions",
-   "title": "مصر الوطنية للصلب عتاقة تحصد موافقة لإنتاج 500 ألف طن من البليت باستثمارات 725.3 مليون جنيه - https://www.youlyou.com/",
-   "d": "2026-12-23",
-   "pub": "https://www.youlyou.com/",
-   "url": "https://www.youlyou.com/126587",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "https://www.youlyou.com/",
-     "u": "https://www.youlyou.com/126587",
-     "via": "direct"
-    },
-    {
-     "n": "القاهرة 24",
-     "u": "https://www.cairo24.com/2552585",
-     "via": "direct"
-    }
-   ]
-  },
-  {
-   "t": "ATQA",
-   "cat": "company",
-   "title": "مصر الوطنية للصلب تحصل على رخصة لإنتاج البليت بقيمة 725.3 مليون جنيه - صحيفة اخبارنا",
-   "d": "2026-12-23",
-   "pub": "صحيفة اخبارنا",
-   "url": "https://www.akhbrna.ae/economy/msr-alwtnya-llslb-thsl-ala/",
-   "via": "direct",
-   "pubs": [
-    {
-     "n": "صحيفة اخبارنا",
-     "u": "https://www.akhbrna.ae/economy/msr-alwtnya-llslb-thsl-ala/",
-     "via": "direct"
-    },
-    {
-     "n": "بوابة الشروق",
-     "u": "https://www.shorouknews.com/mobile/news/view.aspx?cdate",
      "via": "direct"
     }
    ]
